@@ -1,0 +1,23 @@
+{
+  "started_at": "2026-12-07T07:15:07.069Z",
+  "finished_at": "2026-12-07T07:15:07.198Z",
+  "command": [
+    "node",
+    "scripts/reproduce-migration.mjs"
+  ],
+  "exit_code": 0
+}
+
+{
+  "kind": "isolated_reproduction",
+  "input": "the-bear",
+  "before": {
+    "sql": "SELECT 'the-bear' ~ '^[a-z0-9]+($1:-[a-z0-9]+)*$' AS accepted",
+    "accepted": false
+  },
+  "after": {
+    "sql": "SELECT 'the-bear' ~ '^[a-z0-9]+(-[a-z0-9]+)*$' AS accepted",
+    "accepted": true
+  },
+  "conclusion": "A literal question mark was parsed as a Knex placeholder inside a SQL regex. Capturing group avoids the collision."
+}

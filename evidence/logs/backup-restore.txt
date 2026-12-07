@@ -1,0 +1,151 @@
+{
+  "started_at": "2026-12-07T07:36:02.858Z",
+  "finished_at": "2026-12-07T07:36:05.114Z",
+  "command": [
+    "node",
+    "scripts/backup-restore.mjs"
+  ],
+  "exit_code": 0
+}
+
+{
+  "at": "2026-12-07T07:36:05.108Z",
+  "method": "pg_dump custom format + pg_restore into independent database",
+  "postgres": "PostgreSQL 17.9 on x86_64-apple-darwin24.6.0, compiled by Apple clang version 17.0.0 (clang-1700.6.3.2), 64-bit",
+  "tables": [
+    {
+      "table": "shows",
+      "source": {
+        "rows": 18,
+        "digest": "8c9fbfec56565edf673f70c450b3fbfc"
+      },
+      "restored": {
+        "rows": 18,
+        "digest": "8c9fbfec56565edf673f70c450b3fbfc"
+      },
+      "match": true
+    },
+    {
+      "table": "genres",
+      "source": {
+        "rows": 16,
+        "digest": "21deb8519ec19263141b4ad5ad30b14b"
+      },
+      "restored": {
+        "rows": 16,
+        "digest": "21deb8519ec19263141b4ad5ad30b14b"
+      },
+      "match": true
+    },
+    {
+      "table": "show_genres",
+      "source": {
+        "rows": 51,
+        "digest": "f127fbf16dd013f6413254973c0295d9"
+      },
+      "restored": {
+        "rows": 51,
+        "digest": "f127fbf16dd013f6413254973c0295d9"
+      },
+      "match": true
+    },
+    {
+      "table": "aliases",
+      "source": {
+        "rows": 54,
+        "digest": "a17ec3086efa34b6c8900b8f408365cd"
+      },
+      "restored": {
+        "rows": 54,
+        "digest": "a17ec3086efa34b6c8900b8f408365cd"
+      },
+      "match": true
+    },
+    {
+      "table": "seasons",
+      "source": {
+        "rows": 62,
+        "digest": "e84540f9446960955d85d5ddfb2d4e89"
+      },
+      "restored": {
+        "rows": 62,
+        "digest": "e84540f9446960955d85d5ddfb2d4e89"
+      },
+      "match": true
+    },
+    {
+      "table": "episodes",
+      "source": {
+        "rows": 516,
+        "digest": "423c8212280e637c47c68f6aca22e0dc"
+      },
+      "restored": {
+        "rows": 516,
+        "digest": "423c8212280e637c47c68f6aca22e0dc"
+      },
+      "match": true
+    },
+    {
+      "table": "users",
+      "source": {
+        "rows": 3,
+        "digest": "7058ecc5436145a1f37dcd539b24e14e"
+      },
+      "restored": {
+        "rows": 3,
+        "digest": "7058ecc5436145a1f37dcd539b24e14e"
+      },
+      "match": true
+    },
+    {
+      "table": "sessions",
+      "source": {
+        "rows": 0,
+        "digest": "d41d8cd98f00b204e9800998ecf8427e"
+      },
+      "restored": {
+        "rows": 0,
+        "digest": "d41d8cd98f00b204e9800998ecf8427e"
+      },
+      "match": true
+    },
+    {
+      "table": "library",
+      "source": {
+        "rows": 0,
+        "digest": "d41d8cd98f00b204e9800998ecf8427e"
+      },
+      "restored": {
+        "rows": 0,
+        "digest": "d41d8cd98f00b204e9800998ecf8427e"
+      },
+      "match": true
+    },
+    {
+      "table": "reactions",
+      "source": {
+        "rows": 0,
+        "digest": "d41d8cd98f00b204e9800998ecf8427e"
+      },
+      "restored": {
+        "rows": 0,
+        "digest": "d41d8cd98f00b204e9800998ecf8427e"
+      },
+      "match": true
+    },
+    {
+      "table": "audit_log",
+      "source": {
+        "rows": 0,
+        "digest": "d41d8cd98f00b204e9800998ecf8427e"
+      },
+      "restored": {
+        "rows": 0,
+        "digest": "d41d8cd98f00b204e9800998ecf8427e"
+      },
+      "match": true
+    }
+  ],
+  "allMatch": true,
+  "dumpBytes": 53773
+}

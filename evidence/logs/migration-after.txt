@@ -1,0 +1,11 @@
+{
+  "started_at": "2026-12-07T07:12:34.378Z",
+  "finished_at": "2026-12-07T07:12:34.473Z",
+  "command": [
+    "node",
+    "scripts/migrate.mjs"
+  ],
+  "exit_code": 0
+}
+
+{"event":"migrations_applied","files":["002_slug_constraint.mjs"],"runtimeRole":"season_runtime"}

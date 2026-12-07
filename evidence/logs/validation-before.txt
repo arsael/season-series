@@ -1,0 +1,97 @@
+{
+  "started_at": "2026-12-07T07:12:29.401Z",
+  "finished_at": "2026-12-07T07:12:29.502Z",
+  "command": [
+    "node",
+    "--test",
+    "tests/security.test.mjs"
+  ],
+  "exit_code": 1
+}
+
+✔ password is salted, can be verified and rejects a different password (30.547292ms)
+✔ tokens use 256 random bits and only their hash is persisted (0.443333ms)
+✔ integer rejects invalid input null (0.209083ms)
+✔ integer rejects invalid input true (0.034209ms)
+✔ integer rejects invalid input {} (0.0335ms)
+✖ integer rejects invalid input [] (0.242667ms)
+✖ integer rejects invalid input [2] (0.04275ms)
+✔ integer rejects invalid input "" (0.028791ms)
+✖ integer rejects invalid input " " (0.049834ms)
+✔ integer rejects invalid input undefined (0.071458ms)
+✔ integer rejects invalid input "1.5" (0.054708ms)
+✔ integer rejects invalid input -1 (0.031291ms)
+✔ integer rejects invalid input null (0.025209ms)
+✔ integer rejects invalid input null (0.029083ms)
+✔ integer accepts a bounded number or its unambiguous string representation (0.025333ms)
+✔ text has explicit type and length limits (0.05975ms)
+✔ cookie parsing does not require browser APIs (1.008708ms)
+✔ SQL wildcard characters are treated as literal search characters (0.102292ms)
+✔ catalog filter parameterizes untrusted search and genre values (0.122292ms)
+✔ unknown sort cannot become a SQL expression (0.038583ms)
+✔ private collection requires a session (0.035375ms)
+✔ page size is bounded (0.049125ms)
+ℹ tests 22
+ℹ suites 0
+ℹ pass 19
+ℹ fail 3
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 71.421375
+
+✖ failing tests:
+
+test at tests/security.test.mjs:16:86
+✖ integer rejects invalid input [] (0.242667ms)
+  AssertionError [ERR_ASSERTION]: Missing expected exception.
+      at TestContext.<anonymous> (<project>/tests/security.test.mjs:16:157)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1402:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:974:18)
+      at Test.postRun (node:internal/test_runner/test:1542:19)
+      at Test.run (node:internal/test_runner/test:1467:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:974:7) {
+    generatedMessage: false,
+    code: 'ERR_ASSERTION',
+    actual: undefined,
+    expected: /целое число/,
+    operator: 'throws',
+    diff: 'simple'
+  }
+
+test at tests/security.test.mjs:16:86
+✖ integer rejects invalid input [2] (0.04275ms)
+  AssertionError [ERR_ASSERTION]: Missing expected exception.
+      at TestContext.<anonymous> (<project>/tests/security.test.mjs:16:157)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1402:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:974:18)
+      at Test.postRun (node:internal/test_runner/test:1542:19)
+      at Test.run (node:internal/test_runner/test:1467:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:974:7) {
+    generatedMessage: false,
+    code: 'ERR_ASSERTION',
+    actual: undefined,
+    expected: /целое число/,
+    operator: 'throws',
+    diff: 'simple'
+  }
+
+test at tests/security.test.mjs:16:86
+✖ integer rejects invalid input " " (0.049834ms)
+  AssertionError [ERR_ASSERTION]: Missing expected exception.
+      at TestContext.<anonymous> (<project>/tests/security.test.mjs:16:157)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1402:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:974:18)
+      at Test.postRun (node:internal/test_runner/test:1542:19)
+      at Test.run (node:internal/test_runner/test:1467:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:974:7) {
+    generatedMessage: false,
+    code: 'ERR_ASSERTION',
+    actual: undefined,
+    expected: /целое число/,
+    operator: 'throws',
+    diff: 'simple'
+  }

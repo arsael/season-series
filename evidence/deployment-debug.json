@@ -1,0 +1,9 @@
+{
+  "observed_at": "2026-12-07T07:35:31Z",
+  "deployment": "8e18ee22-ed57-44d9-b587-75c2d7a8e7ac",
+  "request": "GET /api/health",
+  "status": 500,
+  "log": { "event": "request_error", "code": "TypeError", "message": "a is not a constructor" },
+  "cause": "pg-cloudflare exports an empty module unless the workerd export condition is enabled in the bundle resolver.",
+  "fix": "esbuild conditions: ['workerd']; verify real deployed health/catalog/auth requests afterwards."
+}

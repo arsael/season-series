@@ -40,7 +40,8 @@ export class HttpError extends Error {
 }
 
 export function integer(value, { min = 0, max = 1000000, name = 'Значение' } = {}) {
-  if (value === '' || value === null || typeof value === 'boolean' || !Number.isInteger(Number(value)) || Number(value) < min || Number(value) > max) {
+  const numericInput = typeof value === 'number' || (typeof value === 'string' && /^-?\d+$/.test(value));
+  if (!numericInput || !Number.isSafeInteger(Number(value)) || Number(value) < min || Number(value) > max) {
     throw new HttpError(400, `${name}: допустимо целое число от ${min} до ${max}`, 'invalid_number');
   }
   return Number(value);

@@ -1,0 +1,1104 @@
+{
+  "at": "2026-12-07T07:51:21.493Z",
+  "origin": "https://season-series.arsael.workers.dev",
+  "checks": 18,
+  "passed": true,
+  "durationSeconds": 23.746,
+  "records": [
+    {
+      "method": "GET",
+      "path": "/api/health",
+      "status": 200,
+      "data": {
+        "status": "ok",
+        "service": "season",
+        "database": "PostgreSQL",
+        "runtimeRole": "season_runtime",
+        "version": "PostgreSQL 17.12"
+      }
+    },
+    {
+      "method": "GET",
+      "path": "/api/meta",
+      "status": 200,
+      "data": {
+        "genres": [
+          {
+            "id": 11,
+            "name": "Food",
+            "count": 1
+          },
+          {
+            "id": 3,
+            "name": "Детектив",
+            "count": 3
+          },
+          {
+            "id": 1,
+            "name": "Драма",
+            "count": 15
+          },
+          {
+            "id": 22,
+            "name": "Исторический",
+            "count": 2
+          },
+          {
+            "id": 10,
+            "name": "Комедия",
+            "count": 3
+          },
+          {
+            "id": 27,
+            "name": "Криминал",
+            "count": 1
+          },
+          {
+            "id": 6,
+            "name": "Мистика",
+            "count": 1
+          },
+          {
+            "id": 13,
+            "name": "Приключения",
+            "count": 2
+          },
+          {
+            "id": 8,
+            "name": "Семейный",
+            "count": 1
+          },
+          {
+            "id": 48,
+            "name": "Спорт",
+            "count": 1
+          },
+          {
+            "id": 16,
+            "name": "Триллер",
+            "count": 5
+          },
+          {
+            "id": 20,
+            "name": "Ужасы",
+            "count": 2
+          },
+          {
+            "id": 2,
+            "name": "Фантастика",
+            "count": 8
+          },
+          {
+            "id": 14,
+            "name": "Фэнтези",
+            "count": 1
+          },
+          {
+            "id": 17,
+            "name": "Шпионский",
+            "count": 2
+          },
+          {
+            "id": 12,
+            "name": "Экшен",
+            "count": 3
+          }
+        ],
+        "statistics": {
+          "shows": 18,
+          "genres": 16,
+          "episodes": 516
+        }
+      }
+    },
+    {
+      "method": "GET",
+      "path": "/api/catalog?q=Severance",
+      "status": 200,
+      "data": {
+        "items": [
+          {
+            "id": 44933,
+            "slug": "severance",
+            "title": "Разделение",
+            "original_title": "Severance",
+            "summary": "Офисный сотрудник соглашается разделить воспоминания о работе и личной жизни. Странные события заставляют его искать ответ на вопрос: кем он становится по ту сторону лифта?",
+            "year": 2022,
+            "status": "running",
+            "country": "International",
+            "runtime": 49,
+            "age_limit": 18,
+            "rating": "7.7",
+            "image_url": "https://static.tvmaze.com/uploads/images/original_untouched/548/1371406.jpg",
+            "source_url": "https://www.tvmaze.com/shows/44933/severance",
+            "featured": true,
+            "created_at": "2026-12-07T07:33:03.306Z",
+            "updated_at": "2026-12-07T07:33:03.306Z",
+            "genres": [
+              "Детектив",
+              "Драма",
+              "Фантастика"
+            ],
+            "season_count": 2,
+            "episode_count": 19,
+            "library": null,
+            "reaction": null
+          }
+        ],
+        "total": 1,
+        "page": 1,
+        "limit": 18
+      }
+    },
+    {
+      "method": "GET",
+      "path": "/api/shows/severance",
+      "status": 200,
+      "data": {
+        "id": 44933,
+        "slug": "severance",
+        "title": "Разделение",
+        "original_title": "Severance",
+        "summary": "Офисный сотрудник соглашается разделить воспоминания о работе и личной жизни. Странные события заставляют его искать ответ на вопрос: кем он становится по ту сторону лифта?",
+        "year": 2022,
+        "status": "running",
+        "country": "International",
+        "runtime": 49,
+        "age_limit": 18,
+        "rating": "7.7",
+        "image_url": "https://static.tvmaze.com/uploads/images/original_untouched/548/1371406.jpg",
+        "source_url": "https://www.tvmaze.com/shows/44933/severance",
+        "featured": true,
+        "created_at": "2026-12-07T07:33:03.306Z",
+        "updated_at": "2026-12-07T07:33:03.306Z",
+        "genres": [
+          "Детектив",
+          "Драма",
+          "Фантастика"
+        ],
+        "season_count": 2,
+        "episode_count": 19,
+        "library": null,
+        "reaction": null,
+        "seasons": [
+          {
+            "number": 1,
+            "episodes": [
+              {
+                "season": 1,
+                "id": 1,
+                "number": 1,
+                "name": "Good News About Hell",
+                "airdate": "2022-02-18T00:00:00.000Z",
+                "runtime": 57
+              },
+              {
+                "season": 1,
+                "id": 2,
+                "number": 2,
+                "name": "Half Loop",
+                "airdate": "2022-02-18T00:00:00.000Z",
+                "runtime": 53
+              },
+              {
+                "season": 1,
+                "id": 3,
+                "number": 3,
+                "name": "In Perpetuity",
+                "airdate": "2022-02-25T00:00:00.000Z",
+                "runtime": 56
+              },
+              {
+                "season": 1,
+                "id": 4,
+                "number": 4,
+                "name": "The You You Are",
+                "airdate": "2022-03-04T00:00:00.000Z",
+                "runtime": 46
+              },
+              {
+                "season": 1,
+                "id": 5,
+                "number": 5,
+                "name": "The Grim Barbarity of Optics and Design",
+                "airdate": "2022-03-11T00:00:00.000Z",
+                "runtime": 43
+              },
+              {
+                "season": 1,
+                "id": 6,
+                "number": 6,
+                "name": "Hide and Seek",
+                "airdate": "2022-03-18T00:00:00.000Z",
+                "runtime": 40
+              },
+              {
+                "season": 1,
+                "id": 7,
+                "number": 7,
+                "name": "Defiant Jazz",
+                "airdate": "2022-03-25T00:00:00.000Z",
+                "runtime": 49
+              },
+              {
+                "season": 1,
+                "id": 8,
+                "number": 8,
+                "name": "What's for Dinner?",
+                "airdate": "2022-04-01T00:00:00.000Z",
+                "runtime": 46
+              },
+              {
+                "season": 1,
+                "id": 9,
+                "number": 9,
+                "name": "The We We Are",
+                "airdate": "2022-04-08T00:00:00.000Z",
+                "runtime": 40
+              }
+            ]
+          },
+          {
+            "number": 2,
+            "episodes": [
+              {
+                "season": 2,
+                "id": 10,
+                "number": 1,
+                "name": "Hello, Ms. Cobel",
+                "airdate": "2025-01-17T00:00:00.000Z",
+                "runtime": 48
+              },
+              {
+                "season": 2,
+                "id": 11,
+                "number": 2,
+                "name": "Goodbye, Mrs. Selvig",
+                "airdate": "2025-01-24T00:00:00.000Z",
+                "runtime": 46
+              },
+              {
+                "season": 2,
+                "id": 12,
+                "number": 3,
+                "name": "Who Is Alive?",
+                "airdate": "2025-01-31T00:00:00.000Z",
+                "runtime": 53
+              },
+              {
+                "season": 2,
+                "id": 13,
+                "number": 4,
+                "name": "Woe's Hollow",
+                "airdate": "2025-02-07T00:00:00.000Z",
+                "runtime": 50
+              },
+              {
+                "season": 2,
+                "id": 14,
+                "number": 5,
+                "name": "Trojan's Horse",
+                "airdate": "2025-02-14T00:00:00.000Z",
+                "runtime": 46
+              },
+              {
+                "season": 2,
+                "id": 15,
+                "number": 6,
+                "name": "Attila",
+                "airdate": "2025-02-21T00:00:00.000Z",
+                "runtime": 48
+              },
+              {
+                "season": 2,
+                "id": 16,
+                "number": 7,
+                "name": "Chikhai Bardo",
+                "airdate": "2025-02-28T00:00:00.000Z",
+                "runtime": 50
+              },
+              {
+                "season": 2,
+                "id": 17,
+                "number": 8,
+                "name": "Sweet Vitriol",
+                "airdate": "2025-03-07T00:00:00.000Z",
+                "runtime": 37
+              },
+              {
+                "season": 2,
+                "id": 18,
+                "number": 9,
+                "name": "The After Hours",
+                "airdate": "2025-03-14T00:00:00.000Z",
+                "runtime": 44
+              },
+              {
+                "season": 2,
+                "id": 19,
+                "number": 10,
+                "name": "Cold Harbor",
+                "airdate": "2025-03-21T00:00:00.000Z",
+                "runtime": 75
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "method": "POST",
+      "path": "/api/auth/login",
+      "status": 200,
+      "data": {
+        "user": {
+          "id": "60eaa7b3-b2fc-41c6-9079-a91e8a5e90b2",
+          "email": "viewer@season.example",
+          "name": "Алекс",
+          "role": "viewer"
+        }
+      }
+    },
+    {
+      "method": "PUT",
+      "path": "/api/me/library/44933",
+      "status": 200,
+      "data": {
+        "user_id": "60eaa7b3-b2fc-41c6-9079-a91e8a5e90b2",
+        "show_id": 44933,
+        "status": "watching",
+        "progress": 3,
+        "note": "Демо: остановился на третьей серии.",
+        "updated_at": "2026-12-07T07:51:04.815Z"
+      }
+    },
+    {
+      "method": "PUT",
+      "path": "/api/me/reactions/44933",
+      "status": 200,
+      "data": {
+        "show_id": 44933,
+        "value": 1
+      }
+    },
+    {
+      "method": "GET",
+      "path": "/api/shows/severance",
+      "status": 200,
+      "data": {
+        "id": 44933,
+        "slug": "severance",
+        "title": "Разделение",
+        "original_title": "Severance",
+        "summary": "Офисный сотрудник соглашается разделить воспоминания о работе и личной жизни. Странные события заставляют его искать ответ на вопрос: кем он становится по ту сторону лифта?",
+        "year": 2022,
+        "status": "running",
+        "country": "International",
+        "runtime": 49,
+        "age_limit": 18,
+        "rating": "7.7",
+        "image_url": "https://static.tvmaze.com/uploads/images/original_untouched/548/1371406.jpg",
+        "source_url": "https://www.tvmaze.com/shows/44933/severance",
+        "featured": true,
+        "created_at": "2026-12-07T07:33:03.306Z",
+        "updated_at": "2026-12-07T07:33:03.306Z",
+        "genres": [
+          "Детектив",
+          "Драма",
+          "Фантастика"
+        ],
+        "season_count": 2,
+        "episode_count": 19,
+        "library": {
+          "user_id": "60eaa7b3-b2fc-41c6-9079-a91e8a5e90b2",
+          "show_id": 44933,
+          "status": "watching",
+          "progress": 3,
+          "note": "Демо: остановился на третьей серии.",
+          "updated_at": "2026-12-07T07:51:04.815985+00:00"
+        },
+        "reaction": 1,
+        "seasons": [
+          {
+            "number": 1,
+            "episodes": [
+              {
+                "season": 1,
+                "id": 1,
+                "number": 1,
+                "name": "Good News About Hell",
+                "airdate": "2022-02-18T00:00:00.000Z",
+                "runtime": 57
+              },
+              {
+                "season": 1,
+                "id": 2,
+                "number": 2,
+                "name": "Half Loop",
+                "airdate": "2022-02-18T00:00:00.000Z",
+                "runtime": 53
+              },
+              {
+                "season": 1,
+                "id": 3,
+                "number": 3,
+                "name": "In Perpetuity",
+                "airdate": "2022-02-25T00:00:00.000Z",
+                "runtime": 56
+              },
+              {
+                "season": 1,
+                "id": 4,
+                "number": 4,
+                "name": "The You You Are",
+                "airdate": "2022-03-04T00:00:00.000Z",
+                "runtime": 46
+              },
+              {
+                "season": 1,
+                "id": 5,
+                "number": 5,
+                "name": "The Grim Barbarity of Optics and Design",
+                "airdate": "2022-03-11T00:00:00.000Z",
+                "runtime": 43
+              },
+              {
+                "season": 1,
+                "id": 6,
+                "number": 6,
+                "name": "Hide and Seek",
+                "airdate": "2022-03-18T00:00:00.000Z",
+                "runtime": 40
+              },
+              {
+                "season": 1,
+                "id": 7,
+                "number": 7,
+                "name": "Defiant Jazz",
+                "airdate": "2022-03-25T00:00:00.000Z",
+                "runtime": 49
+              },
+              {
+                "season": 1,
+                "id": 8,
+                "number": 8,
+                "name": "What's for Dinner?",
+                "airdate": "2022-04-01T00:00:00.000Z",
+                "runtime": 46
+              },
+              {
+                "season": 1,
+                "id": 9,
+                "number": 9,
+                "name": "The We We Are",
+                "airdate": "2022-04-08T00:00:00.000Z",
+                "runtime": 40
+              }
+            ]
+          },
+          {
+            "number": 2,
+            "episodes": [
+              {
+                "season": 2,
+                "id": 10,
+                "number": 1,
+                "name": "Hello, Ms. Cobel",
+                "airdate": "2025-01-17T00:00:00.000Z",
+                "runtime": 48
+              },
+              {
+                "season": 2,
+                "id": 11,
+                "number": 2,
+                "name": "Goodbye, Mrs. Selvig",
+                "airdate": "2025-01-24T00:00:00.000Z",
+                "runtime": 46
+              },
+              {
+                "season": 2,
+                "id": 12,
+                "number": 3,
+                "name": "Who Is Alive?",
+                "airdate": "2025-01-31T00:00:00.000Z",
+                "runtime": 53
+              },
+              {
+                "season": 2,
+                "id": 13,
+                "number": 4,
+                "name": "Woe's Hollow",
+                "airdate": "2025-02-07T00:00:00.000Z",
+                "runtime": 50
+              },
+              {
+                "season": 2,
+                "id": 14,
+                "number": 5,
+                "name": "Trojan's Horse",
+                "airdate": "2025-02-14T00:00:00.000Z",
+                "runtime": 46
+              },
+              {
+                "season": 2,
+                "id": 15,
+                "number": 6,
+                "name": "Attila",
+                "airdate": "2025-02-21T00:00:00.000Z",
+                "runtime": 48
+              },
+              {
+                "season": 2,
+                "id": 16,
+                "number": 7,
+                "name": "Chikhai Bardo",
+                "airdate": "2025-02-28T00:00:00.000Z",
+                "runtime": 50
+              },
+              {
+                "season": 2,
+                "id": 17,
+                "number": 8,
+                "name": "Sweet Vitriol",
+                "airdate": "2025-03-07T00:00:00.000Z",
+                "runtime": 37
+              },
+              {
+                "season": 2,
+                "id": 18,
+                "number": 9,
+                "name": "The After Hours",
+                "airdate": "2025-03-14T00:00:00.000Z",
+                "runtime": 44
+              },
+              {
+                "season": 2,
+                "id": 19,
+                "number": 10,
+                "name": "Cold Harbor",
+                "airdate": "2025-03-21T00:00:00.000Z",
+                "runtime": 75
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "method": "GET",
+      "path": "/api/catalog?collection=watching",
+      "status": 200,
+      "data": {
+        "items": [
+          {
+            "id": 44933,
+            "slug": "severance",
+            "title": "Разделение",
+            "original_title": "Severance",
+            "summary": "Офисный сотрудник соглашается разделить воспоминания о работе и личной жизни. Странные события заставляют его искать ответ на вопрос: кем он становится по ту сторону лифта?",
+            "year": 2022,
+            "status": "running",
+            "country": "International",
+            "runtime": 49,
+            "age_limit": 18,
+            "rating": "7.7",
+            "image_url": "https://static.tvmaze.com/uploads/images/original_untouched/548/1371406.jpg",
+            "source_url": "https://www.tvmaze.com/shows/44933/severance",
+            "featured": true,
+            "created_at": "2026-12-07T07:33:03.306Z",
+            "updated_at": "2026-12-07T07:33:03.306Z",
+            "genres": [
+              "Детектив",
+              "Драма",
+              "Фантастика"
+            ],
+            "season_count": 2,
+            "episode_count": 19,
+            "library": {
+              "user_id": "60eaa7b3-b2fc-41c6-9079-a91e8a5e90b2",
+              "show_id": 44933,
+              "status": "watching",
+              "progress": 3,
+              "note": "Демо: остановился на третьей серии.",
+              "updated_at": "2026-12-07T07:51:04.815985+00:00"
+            },
+            "reaction": 1
+          }
+        ],
+        "total": 1,
+        "page": 1,
+        "limit": 18
+      }
+    },
+    {
+      "method": "GET",
+      "path": "/api/shows/severance",
+      "status": 200,
+      "data": {
+        "id": 44933,
+        "slug": "severance",
+        "title": "Разделение",
+        "original_title": "Severance",
+        "summary": "Офисный сотрудник соглашается разделить воспоминания о работе и личной жизни. Странные события заставляют его искать ответ на вопрос: кем он становится по ту сторону лифта?",
+        "year": 2022,
+        "status": "running",
+        "country": "International",
+        "runtime": 49,
+        "age_limit": 18,
+        "rating": "7.7",
+        "image_url": "https://static.tvmaze.com/uploads/images/original_untouched/548/1371406.jpg",
+        "source_url": "https://www.tvmaze.com/shows/44933/severance",
+        "featured": true,
+        "created_at": "2026-12-07T07:33:03.306Z",
+        "updated_at": "2026-12-07T07:33:03.306Z",
+        "genres": [
+          "Детектив",
+          "Драма",
+          "Фантастика"
+        ],
+        "season_count": 2,
+        "episode_count": 19,
+        "library": null,
+        "reaction": null,
+        "seasons": [
+          {
+            "number": 1,
+            "episodes": [
+              {
+                "season": 1,
+                "id": 1,
+                "number": 1,
+                "name": "Good News About Hell",
+                "airdate": "2022-02-18T00:00:00.000Z",
+                "runtime": 57
+              },
+              {
+                "season": 1,
+                "id": 2,
+                "number": 2,
+                "name": "Half Loop",
+                "airdate": "2022-02-18T00:00:00.000Z",
+                "runtime": 53
+              },
+              {
+                "season": 1,
+                "id": 3,
+                "number": 3,
+                "name": "In Perpetuity",
+                "airdate": "2022-02-25T00:00:00.000Z",
+                "runtime": 56
+              },
+              {
+                "season": 1,
+                "id": 4,
+                "number": 4,
+                "name": "The You You Are",
+                "airdate": "2022-03-04T00:00:00.000Z",
+                "runtime": 46
+              },
+              {
+                "season": 1,
+                "id": 5,
+                "number": 5,
+                "name": "The Grim Barbarity of Optics and Design",
+                "airdate": "2022-03-11T00:00:00.000Z",
+                "runtime": 43
+              },
+              {
+                "season": 1,
+                "id": 6,
+                "number": 6,
+                "name": "Hide and Seek",
+                "airdate": "2022-03-18T00:00:00.000Z",
+                "runtime": 40
+              },
+              {
+                "season": 1,
+                "id": 7,
+                "number": 7,
+                "name": "Defiant Jazz",
+                "airdate": "2022-03-25T00:00:00.000Z",
+                "runtime": 49
+              },
+              {
+                "season": 1,
+                "id": 8,
+                "number": 8,
+                "name": "What's for Dinner?",
+                "airdate": "2022-04-01T00:00:00.000Z",
+                "runtime": 46
+              },
+              {
+                "season": 1,
+                "id": 9,
+                "number": 9,
+                "name": "The We We Are",
+                "airdate": "2022-04-08T00:00:00.000Z",
+                "runtime": 40
+              }
+            ]
+          },
+          {
+            "number": 2,
+            "episodes": [
+              {
+                "season": 2,
+                "id": 10,
+                "number": 1,
+                "name": "Hello, Ms. Cobel",
+                "airdate": "2025-01-17T00:00:00.000Z",
+                "runtime": 48
+              },
+              {
+                "season": 2,
+                "id": 11,
+                "number": 2,
+                "name": "Goodbye, Mrs. Selvig",
+                "airdate": "2025-01-24T00:00:00.000Z",
+                "runtime": 46
+              },
+              {
+                "season": 2,
+                "id": 12,
+                "number": 3,
+                "name": "Who Is Alive?",
+                "airdate": "2025-01-31T00:00:00.000Z",
+                "runtime": 53
+              },
+              {
+                "season": 2,
+                "id": 13,
+                "number": 4,
+                "name": "Woe's Hollow",
+                "airdate": "2025-02-07T00:00:00.000Z",
+                "runtime": 50
+              },
+              {
+                "season": 2,
+                "id": 14,
+                "number": 5,
+                "name": "Trojan's Horse",
+                "airdate": "2025-02-14T00:00:00.000Z",
+                "runtime": 46
+              },
+              {
+                "season": 2,
+                "id": 15,
+                "number": 6,
+                "name": "Attila",
+                "airdate": "2025-02-21T00:00:00.000Z",
+                "runtime": 48
+              },
+              {
+                "season": 2,
+                "id": 16,
+                "number": 7,
+                "name": "Chikhai Bardo",
+                "airdate": "2025-02-28T00:00:00.000Z",
+                "runtime": 50
+              },
+              {
+                "season": 2,
+                "id": 17,
+                "number": 8,
+                "name": "Sweet Vitriol",
+                "airdate": "2025-03-07T00:00:00.000Z",
+                "runtime": 37
+              },
+              {
+                "season": 2,
+                "id": 18,
+                "number": 9,
+                "name": "The After Hours",
+                "airdate": "2025-03-14T00:00:00.000Z",
+                "runtime": 44
+              },
+              {
+                "season": 2,
+                "id": 19,
+                "number": 10,
+                "name": "Cold Harbor",
+                "airdate": "2025-03-21T00:00:00.000Z",
+                "runtime": 75
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "method": "GET",
+      "path": "/api/editor/shows",
+      "status": 403,
+      "data": {
+        "code": "forbidden",
+        "message": "Этот раздел доступен редактору каталога",
+        "requestId": "e9f61348-c7df-43d2-b0b6-7db251bbfa0d"
+      }
+    },
+    {
+      "method": "PUT",
+      "path": "/api/me/library/44933",
+      "status": 422,
+      "data": {
+        "code": "constraint_violation",
+        "message": "Значение нарушает ограничения данных. Проверьте число эпизодов и остальные поля",
+        "requestId": "747f239a-2560-4883-b736-8dd560c97de7"
+      }
+    },
+    {
+      "method": "GET",
+      "path": "/api/shows/severance",
+      "status": 200,
+      "data": {
+        "id": 44933,
+        "slug": "severance",
+        "title": "Разделение",
+        "original_title": "Severance",
+        "summary": "Офисный сотрудник соглашается разделить воспоминания о работе и личной жизни. Странные события заставляют его искать ответ на вопрос: кем он становится по ту сторону лифта?",
+        "year": 2022,
+        "status": "running",
+        "country": "International",
+        "runtime": 49,
+        "age_limit": 18,
+        "rating": "7.7",
+        "image_url": "https://static.tvmaze.com/uploads/images/original_untouched/548/1371406.jpg",
+        "source_url": "https://www.tvmaze.com/shows/44933/severance",
+        "featured": true,
+        "created_at": "2026-12-07T07:33:03.306Z",
+        "updated_at": "2026-12-07T07:33:03.306Z",
+        "genres": [
+          "Детектив",
+          "Драма",
+          "Фантастика"
+        ],
+        "season_count": 2,
+        "episode_count": 19,
+        "library": {
+          "user_id": "60eaa7b3-b2fc-41c6-9079-a91e8a5e90b2",
+          "show_id": 44933,
+          "status": "watching",
+          "progress": 3,
+          "note": "Демо: остановился на третьей серии.",
+          "updated_at": "2026-12-07T07:51:04.815985+00:00"
+        },
+        "reaction": 1,
+        "seasons": [
+          {
+            "number": 1,
+            "episodes": [
+              {
+                "season": 1,
+                "id": 1,
+                "number": 1,
+                "name": "Good News About Hell",
+                "airdate": "2022-02-18T00:00:00.000Z",
+                "runtime": 57
+              },
+              {
+                "season": 1,
+                "id": 2,
+                "number": 2,
+                "name": "Half Loop",
+                "airdate": "2022-02-18T00:00:00.000Z",
+                "runtime": 53
+              },
+              {
+                "season": 1,
+                "id": 3,
+                "number": 3,
+                "name": "In Perpetuity",
+                "airdate": "2022-02-25T00:00:00.000Z",
+                "runtime": 56
+              },
+              {
+                "season": 1,
+                "id": 4,
+                "number": 4,
+                "name": "The You You Are",
+                "airdate": "2022-03-04T00:00:00.000Z",
+                "runtime": 46
+              },
+              {
+                "season": 1,
+                "id": 5,
+                "number": 5,
+                "name": "The Grim Barbarity of Optics and Design",
+                "airdate": "2022-03-11T00:00:00.000Z",
+                "runtime": 43
+              },
+              {
+                "season": 1,
+                "id": 6,
+                "number": 6,
+                "name": "Hide and Seek",
+                "airdate": "2022-03-18T00:00:00.000Z",
+                "runtime": 40
+              },
+              {
+                "season": 1,
+                "id": 7,
+                "number": 7,
+                "name": "Defiant Jazz",
+                "airdate": "2022-03-25T00:00:00.000Z",
+                "runtime": 49
+              },
+              {
+                "season": 1,
+                "id": 8,
+                "number": 8,
+                "name": "What's for Dinner?",
+                "airdate": "2022-04-01T00:00:00.000Z",
+                "runtime": 46
+              },
+              {
+                "season": 1,
+                "id": 9,
+                "number": 9,
+                "name": "The We We Are",
+                "airdate": "2022-04-08T00:00:00.000Z",
+                "runtime": 40
+              }
+            ]
+          },
+          {
+            "number": 2,
+            "episodes": [
+              {
+                "season": 2,
+                "id": 10,
+                "number": 1,
+                "name": "Hello, Ms. Cobel",
+                "airdate": "2025-01-17T00:00:00.000Z",
+                "runtime": 48
+              },
+              {
+                "season": 2,
+                "id": 11,
+                "number": 2,
+                "name": "Goodbye, Mrs. Selvig",
+                "airdate": "2025-01-24T00:00:00.000Z",
+                "runtime": 46
+              },
+              {
+                "season": 2,
+                "id": 12,
+                "number": 3,
+                "name": "Who Is Alive?",
+                "airdate": "2025-01-31T00:00:00.000Z",
+                "runtime": 53
+              },
+              {
+                "season": 2,
+                "id": 13,
+                "number": 4,
+                "name": "Woe's Hollow",
+                "airdate": "2025-02-07T00:00:00.000Z",
+                "runtime": 50
+              },
+              {
+                "season": 2,
+                "id": 14,
+                "number": 5,
+                "name": "Trojan's Horse",
+                "airdate": "2025-02-14T00:00:00.000Z",
+                "runtime": 46
+              },
+              {
+                "season": 2,
+                "id": 15,
+                "number": 6,
+                "name": "Attila",
+                "airdate": "2025-02-21T00:00:00.000Z",
+                "runtime": 48
+              },
+              {
+                "season": 2,
+                "id": 16,
+                "number": 7,
+                "name": "Chikhai Bardo",
+                "airdate": "2025-02-28T00:00:00.000Z",
+                "runtime": 50
+              },
+              {
+                "season": 2,
+                "id": 17,
+                "number": 8,
+                "name": "Sweet Vitriol",
+                "airdate": "2025-03-07T00:00:00.000Z",
+                "runtime": 37
+              },
+              {
+                "season": 2,
+                "id": 18,
+                "number": 9,
+                "name": "The After Hours",
+                "airdate": "2025-03-14T00:00:00.000Z",
+                "runtime": 44
+              },
+              {
+                "season": 2,
+                "id": 19,
+                "number": 10,
+                "name": "Cold Harbor",
+                "airdate": "2025-03-21T00:00:00.000Z",
+                "runtime": 75
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "method": "POST",
+      "path": "/api/auth/logout",
+      "status": 200,
+      "data": {
+        "signedOut": true
+      }
+    },
+    {
+      "method": "POST",
+      "path": "/api/auth/login",
+      "status": 200,
+      "data": {
+        "user": {
+          "id": "ade1a8b6-96c7-408b-8b58-cd5731536780",
+          "email": "editor@season.example",
+          "name": "Редактор",
+          "role": "editor"
+        }
+      }
+    },
+    {
+      "method": "PATCH",
+      "path": "/api/editor/shows/44933",
+      "status": 200,
+      "data": {
+        "id": 44933,
+        "slug": "severance",
+        "title": "Разделение",
+        "summary": "Офисный сотрудник соглашается разделить воспоминания о работе и личной жизни. Странные события заставляют его искать ответ на вопрос: кем он становится по ту сторону лифта?",
+        "age_limit": 18
+      }
+    },
+    {
+      "method": "POST",
+      "path": "/api/auth/logout",
+      "status": 200,
+      "data": {
+        "signedOut": true
+      }
+    },
+    {
+      "method": "GET",
+      "path": "/api/me/stats",
+      "status": 401,
+      "data": {
+        "code": "unauthorized",
+        "message": "Войдите, чтобы сохранить изменения",
+        "requestId": "66a7cd23-679c-425f-b1ac-1ba1cd55d422"
+      }
+    }
+  ]
+}

@@ -1,0 +1,104 @@
+{
+  "started_at": "2026-12-07T07:46:07.449Z",
+  "finished_at": "2026-12-07T07:46:08.218Z",
+  "command": [
+    "node",
+    "--experimental-test-coverage",
+    "--test",
+    "--test-concurrency=1",
+    "tests/security.test.mjs",
+    "tests/integration.test.mjs"
+  ],
+  "exit_code": 0
+}
+
+✔ health confirms PostgreSQL and a restricted runtime role (370.072125ms)
+✔ public catalogue contains actual seeded series (2.448833ms)
+✔ search resolves both Russian and original names (4.942417ms)
+✔ filters combine genre, year and rating (2.195208ms)
+✔ SQL injection search is a literal value and cannot destroy tables (2.105125ms)
+✔ SQL wildcard search does not unexpectedly match every title (2.313625ms)
+✔ pagination has stable disjoint boundaries (4.004042ms)
+✔ detail includes seasons and episodes in their actual order (0.114708ms)
+✔ unknown series returns a controlled 404 (1.846291ms)
+✔ invalid pagination returns a controlled 400 (1.328916ms)
+✔ unauthenticated personal writes return 401 (1.208834ms)
+✔ login sets HttpOnly and SameSite cookie (10.047ms)
+✔ incorrect password does not create a session (8.760291ms)
+✔ registration creates a viewer and prevents duplicate email (18.689417ms)
+✔ registration validates email and password length (1.3795ms)
+✔ origin mismatch is rejected before a database mutation (1.239334ms)
+✔ add and update personal collection are persisted (6.526042ms)
+✔ upsert does not duplicate a collection entry (3.524208ms)
+✔ progress update and private note survive a subsequent read (3.893292ms)
+✔ second user and anonymous visitors cannot read first user private data (3.825167ms)
+✔ second user cannot mutate the first users entry by sending an actor id (5.895417ms)
+✔ progress beyond the episode count is rejected by PostgreSQL and rolled back (4.967959ms)
+✔ completed state fills progress using the database trigger (1.846125ms)
+✔ notes exceeding the limit are rejected (1.186458ms)
+✔ unknown collection status is rejected (1.22ms)
+✔ foreign key prevents adding a nonexistent series (1.961333ms)
+✔ reaction is unique and can be changed or removed (9.18825ms)
+✔ concurrent identical reactions cannot create duplicate rows (14.019167ms)
+✔ viewer cannot open editor endpoints (1.227125ms)
+✔ editor can update a card and public read reflects it (4.181875ms)
+✔ database RLS is enabled and forced for both private tables (0.490125ms)
+✔ runtime role cannot read audit trail or create tables (1.033ms)
+✔ row-level security rejects direct cross-user insert even outside the API (2.542208ms)
+✔ database trigger writes a minimal audit event without note contents (0.312208ms)
+✔ collection statistics only describe the signed-in user (1.761ms)
+✔ remove only affects the current users collection (4.496458ms)
+✔ logout invalidates the session token (13.108333ms)
+✔ unknown API methods return a JSON 404 (0.658541ms)
+✔ password is salted, can be verified and rejects a different password (31.672292ms)
+✔ tokens use 256 random bits and only their hash is persisted (0.498959ms)
+✔ integer rejects invalid input null (0.292375ms)
+✔ integer rejects invalid input true (0.043125ms)
+✔ integer rejects invalid input {} (0.039917ms)
+✔ integer rejects invalid input [] (0.032125ms)
+✔ integer rejects invalid input [2] (0.036541ms)
+✔ integer rejects invalid input "" (0.045167ms)
+✔ integer rejects invalid input " " (0.0535ms)
+✔ integer rejects invalid input undefined (0.043167ms)
+✔ integer rejects invalid input "1.5" (0.026542ms)
+✔ integer rejects invalid input -1 (0.026875ms)
+✔ integer rejects invalid input null (0.021334ms)
+✔ integer rejects invalid input null (0.025875ms)
+✔ integer accepts a bounded number or its unambiguous string representation (0.028583ms)
+✔ text has explicit type and length limits (0.073875ms)
+✔ cookie parsing does not require browser APIs (0.408875ms)
+✔ SQL wildcard characters are treated as literal search characters (0.057625ms)
+✔ catalog filter parameterizes untrusted search and genre values (0.103833ms)
+✔ unknown sort cannot become a SQL expression (0.033708ms)
+✔ private collection requires a session (0.029209ms)
+✔ page size is bounded (0.028791ms)
+ℹ tests 60
+ℹ suites 0
+ℹ pass 60
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 712.354541
+ℹ start of coverage report
+ℹ -----------------------------------------------------------------------------
+ℹ file                         | line % | branch % | funcs % | uncovered lines
+ℹ -----------------------------------------------------------------------------
+ℹ db                           |        |          |         | 
+ℹ  migrations                  |        |          |         | 
+ℹ   001_initial.mjs            | 100.00 |   100.00 |   50.00 | 
+ℹ   002_slug_constraint.mjs    |  71.43 |   100.00 |   50.00 | 6-7
+ℹ   003_invoker_statistics.mjs |  66.67 |   100.00 |   50.00 | 5-6
+ℹ scripts                      |        |          |         | 
+ℹ  env.mjs                     | 100.00 |    83.33 |  100.00 | 
+ℹ  migrate.mjs                 | 100.00 |    33.33 |  100.00 | 
+ℹ  seed.mjs                    | 100.00 |    80.00 |  100.00 | 
+ℹ server                       |        |          |         | 
+ℹ  app.mjs                     |  98.41 |    85.00 |   92.00 | 39-40
+ℹ  catalog.mjs                 | 100.00 |    88.57 |  100.00 | 
+ℹ  database.mjs                | 100.00 |    95.00 |  100.00 | 
+ℹ  security.mjs                | 100.00 |    93.75 |  100.00 | 
+ℹ -----------------------------------------------------------------------------
+ℹ all files                    |  98.31 |    87.79 |   91.38 | 
+ℹ -----------------------------------------------------------------------------
+ℹ end of coverage report
