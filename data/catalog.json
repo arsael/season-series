@@ -1,0 +1,4120 @@
+{
+  "retrieved_at": "2026-12-07T07:07:39.144Z",
+  "source": "TVmaze API — https://www.tvmaze.com/api",
+  "license": "Metadata: CC BY-SA. Images belong to their respective owners; displayed from TVmaze CDN with source links.",
+  "shows": [
+    {
+      "id": 44933,
+      "title": "Разделение",
+      "slug": "severance",
+      "summary": "Офисный сотрудник соглашается разделить воспоминания о работе и личной жизни. Странные события заставляют его искать ответ на вопрос: кем он становится по ту сторону лифта?",
+      "original_title": "Severance",
+      "year": 2022,
+      "status": "running",
+      "country": "International",
+      "runtime": 49,
+      "age_limit": 18,
+      "rating": 7.7,
+      "image_url": "https://static.tvmaze.com/uploads/images/original_untouched/548/1371406.jpg",
+      "source_url": "https://www.tvmaze.com/shows/44933/severance",
+      "featured": true,
+      "genres": [
+        "Драма",
+        "Фантастика",
+        "Детектив"
+      ],
+      "aliases": [
+        "Severance",
+        "Разделение",
+        "severance"
+      ],
+      "episodes": [
+        {
+          "season": 1,
+          "number": 1,
+          "name": "Good News About Hell",
+          "airdate": "2022-02-18",
+          "runtime": 57
+        },
+        {
+          "season": 1,
+          "number": 2,
+          "name": "Half Loop",
+          "airdate": "2022-02-18",
+          "runtime": 53
+        },
+        {
+          "season": 1,
+          "number": 3,
+          "name": "In Perpetuity",
+          "airdate": "2022-02-25",
+          "runtime": 56
+        },
+        {
+          "season": 1,
+          "number": 4,
+          "name": "The You You Are",
+          "airdate": "2022-03-04",
+          "runtime": 46
+        },
+        {
+          "season": 1,
+          "number": 5,
+          "name": "The Grim Barbarity of Optics and Design",
+          "airdate": "2022-03-11",
+          "runtime": 43
+        },
+        {
+          "season": 1,
+          "number": 6,
+          "name": "Hide and Seek",
+          "airdate": "2022-03-18",
+          "runtime": 40
+        },
+        {
+          "season": 1,
+          "number": 7,
+          "name": "Defiant Jazz",
+          "airdate": "2022-03-25",
+          "runtime": 49
+        },
+        {
+          "season": 1,
+          "number": 8,
+          "name": "What's for Dinner?",
+          "airdate": "2022-04-01",
+          "runtime": 46
+        },
+        {
+          "season": 1,
+          "number": 9,
+          "name": "The We We Are",
+          "airdate": "2022-04-08",
+          "runtime": 40
+        },
+        {
+          "season": 2,
+          "number": 1,
+          "name": "Hello, Ms. Cobel",
+          "airdate": "2025-01-17",
+          "runtime": 48
+        },
+        {
+          "season": 2,
+          "number": 2,
+          "name": "Goodbye, Mrs. Selvig",
+          "airdate": "2025-01-24",
+          "runtime": 46
+        },
+        {
+          "season": 2,
+          "number": 3,
+          "name": "Who Is Alive?",
+          "airdate": "2025-01-31",
+          "runtime": 53
+        },
+        {
+          "season": 2,
+          "number": 4,
+          "name": "Woe's Hollow",
+          "airdate": "2025-02-07",
+          "runtime": 50
+        },
+        {
+          "season": 2,
+          "number": 5,
+          "name": "Trojan's Horse",
+          "airdate": "2025-02-14",
+          "runtime": 46
+        },
+        {
+          "season": 2,
+          "number": 6,
+          "name": "Attila",
+          "airdate": "2025-02-21",
+          "runtime": 48
+        },
+        {
+          "season": 2,
+          "number": 7,
+          "name": "Chikhai Bardo",
+          "airdate": "2025-02-28",
+          "runtime": 50
+        },
+        {
+          "season": 2,
+          "number": 8,
+          "name": "Sweet Vitriol",
+          "airdate": "2025-03-07",
+          "runtime": 37
+        },
+        {
+          "season": 2,
+          "number": 9,
+          "name": "The After Hours",
+          "airdate": "2025-03-14",
+          "runtime": 44
+        },
+        {
+          "season": 2,
+          "number": 10,
+          "name": "Cold Harbor",
+          "airdate": "2025-03-21",
+          "runtime": 75
+        }
+      ]
+    },
+    {
+      "id": 17861,
+      "title": "Тьма",
+      "slug": "dark",
+      "summary": "Исчезновение ребёнка связывает четыре семьи маленького немецкого города. Поиски постепенно раскрывают историю, в которой прошлое и будущее оказываются ближе, чем кажется.",
+      "original_title": "Dark",
+      "year": 2017,
+      "status": "ended",
+      "country": "International",
+      "runtime": 56,
+      "age_limit": 18,
+      "rating": 8.2,
+      "image_url": "https://static.tvmaze.com/uploads/images/original_untouched/504/1262352.jpg",
+      "source_url": "https://www.tvmaze.com/shows/17861/dark",
+      "featured": false,
+      "genres": [
+        "Драма",
+        "Фантастика",
+        "Мистика"
+      ],
+      "aliases": [
+        "Dark",
+        "Тьма",
+        "dark"
+      ],
+      "episodes": [
+        {
+          "season": 1,
+          "number": 1,
+          "name": "Geheimnisse",
+          "airdate": "2017-12-01",
+          "runtime": 52
+        },
+        {
+          "season": 1,
+          "number": 2,
+          "name": "Lügen",
+          "airdate": "2017-12-01",
+          "runtime": 45
+        },
+        {
+          "season": 1,
+          "number": 3,
+          "name": "Gestern und Heute",
+          "airdate": "2017-12-01",
+          "runtime": 46
+        },
+        {
+          "season": 1,
+          "number": 4,
+          "name": "Doppelleben",
+          "airdate": "2017-12-01",
+          "runtime": 48
+        },
+        {
+          "season": 1,
+          "number": 5,
+          "name": "Wahrheiten",
+          "airdate": "2017-12-01",
+          "runtime": 46
+        },
+        {
+          "season": 1,
+          "number": 6,
+          "name": "Sic Mundus Creatus Est",
+          "airdate": "2017-12-01",
+          "runtime": 51
+        },
+        {
+          "season": 1,
+          "number": 7,
+          "name": "Kreuzwege",
+          "airdate": "2017-12-01",
+          "runtime": 52
+        },
+        {
+          "season": 1,
+          "number": 8,
+          "name": "Was man sät, das wird man ernten",
+          "airdate": "2017-12-01",
+          "runtime": 50
+        },
+        {
+          "season": 1,
+          "number": 9,
+          "name": "Alles ist jetzt",
+          "airdate": "2017-12-01",
+          "runtime": 55
+        },
+        {
+          "season": 1,
+          "number": 10,
+          "name": "Alpha und Omega",
+          "airdate": "2017-12-01",
+          "runtime": 57
+        },
+        {
+          "season": 2,
+          "number": 1,
+          "name": "Anfänge und Enden",
+          "airdate": "2019-06-21",
+          "runtime": 54
+        },
+        {
+          "season": 2,
+          "number": 2,
+          "name": "Dunkle Materie",
+          "airdate": "2019-06-21",
+          "runtime": 55
+        },
+        {
+          "season": 2,
+          "number": 3,
+          "name": "Gespenster",
+          "airdate": "2019-06-21",
+          "runtime": 56
+        },
+        {
+          "season": 2,
+          "number": 4,
+          "name": "Die Reisenden",
+          "airdate": "2019-06-21",
+          "runtime": 61
+        },
+        {
+          "season": 2,
+          "number": 5,
+          "name": "Vom Suchen und Finden",
+          "airdate": "2019-06-21",
+          "runtime": 56
+        },
+        {
+          "season": 2,
+          "number": 6,
+          "name": "Ein unendlicher Kreis",
+          "airdate": "2019-06-21",
+          "runtime": 55
+        },
+        {
+          "season": 2,
+          "number": 7,
+          "name": "Der weiße Teufel",
+          "airdate": "2019-06-21",
+          "runtime": 58
+        },
+        {
+          "season": 2,
+          "number": 8,
+          "name": "Enden und Anfänge",
+          "airdate": "2019-06-21",
+          "runtime": 58
+        },
+        {
+          "season": 3,
+          "number": 1,
+          "name": "Déjà-vu",
+          "airdate": "2020-06-27",
+          "runtime": 62
+        },
+        {
+          "season": 3,
+          "number": 2,
+          "name": "Die Überlebende",
+          "airdate": "2020-06-27",
+          "runtime": 60
+        },
+        {
+          "season": 3,
+          "number": 3,
+          "name": "Adam und Eva",
+          "airdate": "2020-06-27",
+          "runtime": 57
+        },
+        {
+          "season": 3,
+          "number": 4,
+          "name": "Der Ursprung",
+          "airdate": "2020-06-27",
+          "runtime": 64
+        },
+        {
+          "season": 3,
+          "number": 5,
+          "name": "Leben und Tod",
+          "airdate": "2020-06-27",
+          "runtime": 64
+        },
+        {
+          "season": 3,
+          "number": 6,
+          "name": "Licht und Schatten",
+          "airdate": "2020-06-27",
+          "runtime": 59
+        },
+        {
+          "season": 3,
+          "number": 7,
+          "name": "Zwischen der Zeit",
+          "airdate": "2020-06-27",
+          "runtime": 69
+        },
+        {
+          "season": 3,
+          "number": 8,
+          "name": "Das Paradies",
+          "airdate": "2020-06-27",
+          "runtime": 73
+        }
+      ]
+    },
+    {
+      "id": 23470,
+      "title": "Наследники",
+      "slug": "succession",
+      "summary": "Влиятельная семья решает, кто получит контроль над медиаимперией. Каждое обещание превращается в сделку, а близкие отношения — в борьбу за власть.",
+      "original_title": "Succession",
+      "year": 2018,
+      "status": "ended",
+      "country": "United States",
+      "runtime": 63,
+      "age_limit": 18,
+      "rating": 7.5,
+      "image_url": "https://static.tvmaze.com/uploads/images/original_untouched/453/1134275.jpg",
+      "source_url": "https://www.tvmaze.com/shows/23470/succession",
+      "featured": false,
+      "genres": [
+        "Драма",
+        "Семейный"
+      ],
+      "aliases": [
+        "Succession",
+        "Наследники",
+        "succession"
+      ],
+      "episodes": [
+        {
+          "season": 1,
+          "number": 1,
+          "name": "Celebration",
+          "airdate": "2018-06-03",
+          "runtime": 61
+        },
+        {
+          "season": 1,
+          "number": 2,
+          "name": "Sh*t Show at the F**k Factory",
+          "airdate": "2018-06-10",
+          "runtime": 60
+        },
+        {
+          "season": 1,
+          "number": 3,
+          "name": "Lifeboats",
+          "airdate": "2018-06-17",
+          "runtime": 57
+        },
+        {
+          "season": 1,
+          "number": 4,
+          "name": "Sad Sack Wasp Trap",
+          "airdate": "2018-06-24",
+          "runtime": 60
+        },
+        {
+          "season": 1,
+          "number": 5,
+          "name": "I Went to Market",
+          "airdate": "2018-07-01",
+          "runtime": 56
+        },
+        {
+          "season": 1,
+          "number": 6,
+          "name": "Which Side Are You On?",
+          "airdate": "2018-07-08",
+          "runtime": 59
+        },
+        {
+          "season": 1,
+          "number": 7,
+          "name": "Austerlitz",
+          "airdate": "2018-07-15",
+          "runtime": 60
+        },
+        {
+          "season": 1,
+          "number": 8,
+          "name": "Prague",
+          "airdate": "2018-07-22",
+          "runtime": 57
+        },
+        {
+          "season": 1,
+          "number": 9,
+          "name": "Pre-Nuptial",
+          "airdate": "2018-07-29",
+          "runtime": 60
+        },
+        {
+          "season": 1,
+          "number": 10,
+          "name": "Nobody Is Ever Missing",
+          "airdate": "2018-08-05",
+          "runtime": 60
+        },
+        {
+          "season": 2,
+          "number": 1,
+          "name": "The Summer Palace",
+          "airdate": "2019-08-11",
+          "runtime": 60
+        },
+        {
+          "season": 2,
+          "number": 2,
+          "name": "Vaulter",
+          "airdate": "2019-08-18",
+          "runtime": 60
+        },
+        {
+          "season": 2,
+          "number": 3,
+          "name": "Hunting",
+          "airdate": "2019-08-25",
+          "runtime": 60
+        },
+        {
+          "season": 2,
+          "number": 4,
+          "name": "Safe Room",
+          "airdate": "2019-09-01",
+          "runtime": 60
+        },
+        {
+          "season": 2,
+          "number": 5,
+          "name": "Tern Haven",
+          "airdate": "2019-09-08",
+          "runtime": 60
+        },
+        {
+          "season": 2,
+          "number": 6,
+          "name": "Argestes",
+          "airdate": "2019-09-15",
+          "runtime": 60
+        },
+        {
+          "season": 2,
+          "number": 7,
+          "name": "Return",
+          "airdate": "2019-09-22",
+          "runtime": 60
+        },
+        {
+          "season": 2,
+          "number": 8,
+          "name": "Dundee",
+          "airdate": "2019-09-29",
+          "runtime": 60
+        },
+        {
+          "season": 2,
+          "number": 9,
+          "name": "DC",
+          "airdate": "2019-10-06",
+          "runtime": 60
+        },
+        {
+          "season": 2,
+          "number": 10,
+          "name": "This Is Not For Tears",
+          "airdate": "2019-10-13",
+          "runtime": 70
+        },
+        {
+          "season": 3,
+          "number": 1,
+          "name": "Secession",
+          "airdate": "2021-10-17",
+          "runtime": 61
+        },
+        {
+          "season": 3,
+          "number": 2,
+          "name": "Mass in Time of War",
+          "airdate": "2021-10-24",
+          "runtime": 63
+        },
+        {
+          "season": 3,
+          "number": 3,
+          "name": "The Disruption",
+          "airdate": "2021-10-31",
+          "runtime": 60
+        },
+        {
+          "season": 3,
+          "number": 4,
+          "name": "Lion in the Meadow",
+          "airdate": "2021-11-07",
+          "runtime": 60
+        },
+        {
+          "season": 3,
+          "number": 5,
+          "name": "Retired Janitors of Idaho",
+          "airdate": "2021-11-14",
+          "runtime": 63
+        },
+        {
+          "season": 3,
+          "number": 6,
+          "name": "What It Takes",
+          "airdate": "2021-11-21",
+          "runtime": 61
+        },
+        {
+          "season": 3,
+          "number": 7,
+          "name": "Too Much Birthday",
+          "airdate": "2021-11-28",
+          "runtime": 61
+        },
+        {
+          "season": 3,
+          "number": 8,
+          "name": "Chiantishire",
+          "airdate": "2021-12-05",
+          "runtime": 67
+        },
+        {
+          "season": 3,
+          "number": 9,
+          "name": "All the Bells Say",
+          "airdate": "2021-12-12",
+          "runtime": 67
+        },
+        {
+          "season": 4,
+          "number": 1,
+          "name": "The Munsters",
+          "airdate": "2023-03-26",
+          "runtime": 65
+        },
+        {
+          "season": 4,
+          "number": 2,
+          "name": "Rehearsal",
+          "airdate": "2023-04-02",
+          "runtime": 60
+        },
+        {
+          "season": 4,
+          "number": 3,
+          "name": "Connor's Wedding",
+          "airdate": "2023-04-09",
+          "runtime": 65
+        },
+        {
+          "season": 4,
+          "number": 4,
+          "name": "Honeymoon States",
+          "airdate": "2023-04-16",
+          "runtime": 61
+        },
+        {
+          "season": 4,
+          "number": 5,
+          "name": "Kill List",
+          "airdate": "2023-04-23",
+          "runtime": 62
+        },
+        {
+          "season": 4,
+          "number": 6,
+          "name": "Living+",
+          "airdate": "2023-04-30",
+          "runtime": 65
+        },
+        {
+          "season": 4,
+          "number": 7,
+          "name": "Tailgate Party",
+          "airdate": "2023-05-07",
+          "runtime": 65
+        },
+        {
+          "season": 4,
+          "number": 8,
+          "name": "America Decides",
+          "airdate": "2023-05-14",
+          "runtime": 67
+        },
+        {
+          "season": 4,
+          "number": 9,
+          "name": "Church and State",
+          "airdate": "2023-05-21",
+          "runtime": 76
+        },
+        {
+          "season": 4,
+          "number": 10,
+          "name": "With Open Eyes",
+          "airdate": "2023-05-28",
+          "runtime": 90
+        }
+      ]
+    },
+    {
+      "id": 54198,
+      "title": "Медведь",
+      "slug": "the-bear",
+      "summary": "Молодой шеф возвращается в Чикаго, чтобы управлять семейной закусочной. Вместе с командой ему предстоит изменить кухню и научиться слышать друг друга.",
+      "original_title": "The Bear",
+      "year": 2022,
+      "status": "ended",
+      "country": "United States",
+      "runtime": 35,
+      "age_limit": 18,
+      "rating": 7.3,
+      "image_url": "https://static.tvmaze.com/uploads/images/original_untouched/629/1574642.jpg",
+      "source_url": "https://www.tvmaze.com/shows/54198/the-bear",
+      "featured": false,
+      "genres": [
+        "Драма",
+        "Комедия",
+        "Food"
+      ],
+      "aliases": [
+        "The Bear",
+        "Медведь",
+        "the bear"
+      ],
+      "episodes": [
+        {
+          "season": 1,
+          "number": 1,
+          "name": "System",
+          "airdate": "2022-06-23",
+          "runtime": 28
+        },
+        {
+          "season": 1,
+          "number": 2,
+          "name": "Hands",
+          "airdate": "2022-06-23",
+          "runtime": 31
+        },
+        {
+          "season": 1,
+          "number": 3,
+          "name": "Brigade",
+          "airdate": "2022-06-23",
+          "runtime": 29
+        },
+        {
+          "season": 1,
+          "number": 4,
+          "name": "Dogs",
+          "airdate": "2022-06-23",
+          "runtime": 30
+        },
+        {
+          "season": 1,
+          "number": 5,
+          "name": "Sheridan",
+          "airdate": "2022-06-23",
+          "runtime": 25
+        },
+        {
+          "season": 1,
+          "number": 6,
+          "name": "Ceres",
+          "airdate": "2022-06-23",
+          "runtime": 31
+        },
+        {
+          "season": 1,
+          "number": 7,
+          "name": "Review",
+          "airdate": "2022-06-23",
+          "runtime": 20
+        },
+        {
+          "season": 1,
+          "number": 8,
+          "name": "Braciole",
+          "airdate": "2022-06-23",
+          "runtime": 48
+        },
+        {
+          "season": 2,
+          "number": 1,
+          "name": "Beef",
+          "airdate": "2023-06-22",
+          "runtime": 29
+        },
+        {
+          "season": 2,
+          "number": 2,
+          "name": "Pasta",
+          "airdate": "2023-06-22",
+          "runtime": 30
+        },
+        {
+          "season": 2,
+          "number": 3,
+          "name": "Sundae",
+          "airdate": "2023-06-22",
+          "runtime": 26
+        },
+        {
+          "season": 2,
+          "number": 4,
+          "name": "Honeydew",
+          "airdate": "2023-06-22",
+          "runtime": 30
+        },
+        {
+          "season": 2,
+          "number": 5,
+          "name": "Pop",
+          "airdate": "2023-06-22",
+          "runtime": 33
+        },
+        {
+          "season": 2,
+          "number": 6,
+          "name": "Fishes",
+          "airdate": "2023-06-22",
+          "runtime": 66
+        },
+        {
+          "season": 2,
+          "number": 7,
+          "name": "Forks",
+          "airdate": "2023-06-22",
+          "runtime": 35
+        },
+        {
+          "season": 2,
+          "number": 8,
+          "name": "Bolognese",
+          "airdate": "2023-06-22",
+          "runtime": 32
+        },
+        {
+          "season": 2,
+          "number": 9,
+          "name": "Omelette",
+          "airdate": "2023-06-22",
+          "runtime": 39
+        },
+        {
+          "season": 2,
+          "number": 10,
+          "name": "The Bear",
+          "airdate": "2023-06-22",
+          "runtime": 41
+        },
+        {
+          "season": 3,
+          "number": 1,
+          "name": "Tomorrow",
+          "airdate": "2024-06-26",
+          "runtime": 37
+        },
+        {
+          "season": 3,
+          "number": 2,
+          "name": "Next",
+          "airdate": "2024-06-26",
+          "runtime": 27
+        },
+        {
+          "season": 3,
+          "number": 3,
+          "name": "Doors",
+          "airdate": "2024-06-26",
+          "runtime": 30
+        },
+        {
+          "season": 3,
+          "number": 4,
+          "name": "Violet",
+          "airdate": "2024-06-26",
+          "runtime": 33
+        },
+        {
+          "season": 3,
+          "number": 5,
+          "name": "Children",
+          "airdate": "2024-06-26",
+          "runtime": 34
+        },
+        {
+          "season": 3,
+          "number": 6,
+          "name": "Napkins",
+          "airdate": "2024-06-26",
+          "runtime": 33
+        },
+        {
+          "season": 3,
+          "number": 7,
+          "name": "Legacy",
+          "airdate": "2024-06-26",
+          "runtime": 29
+        },
+        {
+          "season": 3,
+          "number": 8,
+          "name": "Ice Chips",
+          "airdate": "2024-06-26",
+          "runtime": 40
+        },
+        {
+          "season": 3,
+          "number": 9,
+          "name": "Apologies",
+          "airdate": "2024-06-26",
+          "runtime": 43
+        },
+        {
+          "season": 3,
+          "number": 10,
+          "name": "Forever",
+          "airdate": "2024-06-26",
+          "runtime": 43
+        },
+        {
+          "season": 4,
+          "number": 1,
+          "name": "Groundhogs",
+          "airdate": "2025-06-25",
+          "runtime": 32
+        },
+        {
+          "season": 4,
+          "number": 2,
+          "name": "Soubise",
+          "airdate": "2025-06-25",
+          "runtime": 31
+        },
+        {
+          "season": 4,
+          "number": 3,
+          "name": "Scallop",
+          "airdate": "2025-06-25",
+          "runtime": 37
+        },
+        {
+          "season": 4,
+          "number": 4,
+          "name": "Worms",
+          "airdate": "2025-06-25",
+          "runtime": 32
+        },
+        {
+          "season": 4,
+          "number": 5,
+          "name": "Replicants",
+          "airdate": "2025-06-25",
+          "runtime": 33
+        },
+        {
+          "season": 4,
+          "number": 6,
+          "name": "Sophie",
+          "airdate": "2025-06-25",
+          "runtime": 29
+        },
+        {
+          "season": 4,
+          "number": 7,
+          "name": "Bears",
+          "airdate": "2025-06-25",
+          "runtime": 69
+        },
+        {
+          "season": 4,
+          "number": 8,
+          "name": "Green",
+          "airdate": "2025-06-25",
+          "runtime": 36
+        },
+        {
+          "season": 4,
+          "number": 9,
+          "name": "Tonnato",
+          "airdate": "2025-06-25",
+          "runtime": 38
+        },
+        {
+          "season": 4,
+          "number": 10,
+          "name": "Goodbye",
+          "airdate": "2025-06-25",
+          "runtime": 34
+        },
+        {
+          "season": 5,
+          "number": 1,
+          "name": "Soda",
+          "airdate": "2026-06-25",
+          "runtime": 21
+        },
+        {
+          "season": 5,
+          "number": 2,
+          "name": "Lamb",
+          "airdate": "2026-06-25",
+          "runtime": 25
+        },
+        {
+          "season": 5,
+          "number": 3,
+          "name": "Mint",
+          "airdate": "2026-06-25",
+          "runtime": 23
+        },
+        {
+          "season": 5,
+          "number": 4,
+          "name": "Ribs",
+          "airdate": "2026-06-25",
+          "runtime": 39
+        },
+        {
+          "season": 5,
+          "number": 5,
+          "name": "Raspberries",
+          "airdate": "2026-06-25",
+          "runtime": 28
+        },
+        {
+          "season": 5,
+          "number": 6,
+          "name": "Focaccia",
+          "airdate": "2026-06-25",
+          "runtime": 28
+        },
+        {
+          "season": 5,
+          "number": 7,
+          "name": "Caramel",
+          "airdate": "2026-06-25",
+          "runtime": 52
+        },
+        {
+          "season": 5,
+          "number": 8,
+          "name": "The Original Beef of Chicagoland",
+          "airdate": "2026-06-25",
+          "runtime": 61
+        }
+      ]
+    },
+    {
+      "id": 55138,
+      "title": "Аркейн",
+      "slug": "arcane",
+      "summary": "Две сестры оказываются по разные стороны конфликта между богатым городом и его подземным соседом. Технологии, политика и личные решения меняют судьбы обоих миров.",
+      "original_title": "Arcane: League of Legends",
+      "year": 2021,
+      "status": "ended",
+      "country": "International",
+      "runtime": 41,
+      "age_limit": 16,
+      "rating": 8.5,
+      "image_url": "https://static.tvmaze.com/uploads/images/original_untouched/536/1340287.jpg",
+      "source_url": "https://www.tvmaze.com/shows/55138/arcane-league-of-legends",
+      "featured": false,
+      "genres": [
+        "Экшен",
+        "Приключения",
+        "Фэнтези"
+      ],
+      "aliases": [
+        "Arcane: League of Legends",
+        "Аркейн",
+        "arcane"
+      ],
+      "episodes": [
+        {
+          "season": 1,
+          "number": 1,
+          "name": "Welcome to the Playground",
+          "airdate": "2021-11-06",
+          "runtime": 43
+        },
+        {
+          "season": 1,
+          "number": 2,
+          "name": "Some Mysteries Are Better Left Unsolved",
+          "airdate": "2021-11-06",
+          "runtime": 41
+        },
+        {
+          "season": 1,
+          "number": 3,
+          "name": "The Base Violence Necessary for Change",
+          "airdate": "2021-11-06",
+          "runtime": 44
+        },
+        {
+          "season": 1,
+          "number": 4,
+          "name": "Happy Progress Day!",
+          "airdate": "2021-11-13",
+          "runtime": 41
+        },
+        {
+          "season": 1,
+          "number": 5,
+          "name": "Everybody Wants to Be My Enemy",
+          "airdate": "2021-11-13",
+          "runtime": 41
+        },
+        {
+          "season": 1,
+          "number": 6,
+          "name": "When These Walls Come Tumbling Down",
+          "airdate": "2021-11-13",
+          "runtime": 42
+        },
+        {
+          "season": 1,
+          "number": 7,
+          "name": "The Boy Savior",
+          "airdate": "2021-11-20",
+          "runtime": 40
+        },
+        {
+          "season": 1,
+          "number": 8,
+          "name": "Oil and Water",
+          "airdate": "2021-11-20",
+          "runtime": 40
+        },
+        {
+          "season": 1,
+          "number": 9,
+          "name": "The Monster You Created",
+          "airdate": "2021-11-20",
+          "runtime": 41
+        },
+        {
+          "season": 2,
+          "number": 1,
+          "name": "Heavy Is the Crown",
+          "airdate": "2024-11-09",
+          "runtime": 40
+        },
+        {
+          "season": 2,
+          "number": 2,
+          "name": "Watch It All Burn",
+          "airdate": "2024-11-09",
+          "runtime": 39
+        },
+        {
+          "season": 2,
+          "number": 3,
+          "name": "Finally Got the Name Right",
+          "airdate": "2024-11-09",
+          "runtime": 40
+        },
+        {
+          "season": 2,
+          "number": 4,
+          "name": "Paint the Town Blue",
+          "airdate": "2024-11-16",
+          "runtime": 39
+        },
+        {
+          "season": 2,
+          "number": 5,
+          "name": "Blisters and Bedrock",
+          "airdate": "2024-11-16",
+          "runtime": 42
+        },
+        {
+          "season": 2,
+          "number": 6,
+          "name": "The Message Hidden Within the Pattern",
+          "airdate": "2024-11-16",
+          "runtime": 39
+        },
+        {
+          "season": 2,
+          "number": 7,
+          "name": "Pretend Like It's the First Time",
+          "airdate": "2024-11-23",
+          "runtime": 41
+        },
+        {
+          "season": 2,
+          "number": 8,
+          "name": "Killing Is a Cycle",
+          "airdate": "2024-11-23",
+          "runtime": 40
+        },
+        {
+          "season": 2,
+          "number": 9,
+          "name": "The Dirt Under Your Nails",
+          "airdate": "2024-11-23",
+          "runtime": 50
+        }
+      ]
+    },
+    {
+      "id": 52341,
+      "title": "Андор",
+      "slug": "andor",
+      "summary": "Обычный человек постепенно становится участником сопротивления. История о цене выбора, доверии и маленьких поступках, из которых складывается большое восстание.",
+      "original_title": "Andor",
+      "year": 2022,
+      "status": "ended",
+      "country": "International",
+      "runtime": 48,
+      "age_limit": 16,
+      "rating": 7.9,
+      "image_url": "https://static.tvmaze.com/uploads/images/original_untouched/564/1411766.jpg",
+      "source_url": "https://www.tvmaze.com/shows/52341/andor",
+      "featured": false,
+      "genres": [
+        "Фантастика",
+        "Триллер",
+        "Шпионский"
+      ],
+      "aliases": [
+        "Andor",
+        "Андор",
+        "andor"
+      ],
+      "episodes": [
+        {
+          "season": 1,
+          "number": 1,
+          "name": "Kassa",
+          "airdate": "2022-09-21",
+          "runtime": 39
+        },
+        {
+          "season": 1,
+          "number": 2,
+          "name": "That Would Be Me",
+          "airdate": "2022-09-21",
+          "runtime": 36
+        },
+        {
+          "season": 1,
+          "number": 3,
+          "name": "Reckoning",
+          "airdate": "2022-09-21",
+          "runtime": 40
+        },
+        {
+          "season": 1,
+          "number": 4,
+          "name": "Aldhani",
+          "airdate": "2022-09-28",
+          "runtime": 47
+        },
+        {
+          "season": 1,
+          "number": 5,
+          "name": "The Axe Forgets",
+          "airdate": "2022-10-05",
+          "runtime": 43
+        },
+        {
+          "season": 1,
+          "number": 6,
+          "name": "The Eye",
+          "airdate": "2022-10-12",
+          "runtime": 51
+        },
+        {
+          "season": 1,
+          "number": 7,
+          "name": "Announcement",
+          "airdate": "2022-10-19",
+          "runtime": 50
+        },
+        {
+          "season": 1,
+          "number": 8,
+          "name": "Narkina 5",
+          "airdate": "2022-10-26",
+          "runtime": 53
+        },
+        {
+          "season": 1,
+          "number": 9,
+          "name": "Nobody's Listening!",
+          "airdate": "2022-11-02",
+          "runtime": 47
+        },
+        {
+          "season": 1,
+          "number": 10,
+          "name": "One Way Out",
+          "airdate": "2022-11-09",
+          "runtime": 43
+        },
+        {
+          "season": 1,
+          "number": 11,
+          "name": "Daughter of Ferrix",
+          "airdate": "2022-11-16",
+          "runtime": 43
+        },
+        {
+          "season": 1,
+          "number": 12,
+          "name": "Rix Road",
+          "airdate": "2022-11-23",
+          "runtime": 54
+        },
+        {
+          "season": 2,
+          "number": 1,
+          "name": "One Year Later",
+          "airdate": "2025-04-22",
+          "runtime": 51
+        },
+        {
+          "season": 2,
+          "number": 2,
+          "name": "Sagrona Teema",
+          "airdate": "2025-04-22",
+          "runtime": 44
+        },
+        {
+          "season": 2,
+          "number": 3,
+          "name": "Harvest",
+          "airdate": "2025-04-22",
+          "runtime": 53
+        },
+        {
+          "season": 2,
+          "number": 4,
+          "name": "Ever Been to Ghorman?",
+          "airdate": "2025-04-29",
+          "runtime": 54
+        },
+        {
+          "season": 2,
+          "number": 5,
+          "name": "I Have Friends Everywhere",
+          "airdate": "2025-04-29",
+          "runtime": 54
+        },
+        {
+          "season": 2,
+          "number": 6,
+          "name": "What a Festive Evening",
+          "airdate": "2025-04-29",
+          "runtime": 54
+        },
+        {
+          "season": 2,
+          "number": 7,
+          "name": "Messenger",
+          "airdate": "2025-05-06",
+          "runtime": 46
+        },
+        {
+          "season": 2,
+          "number": 8,
+          "name": "Who Are You?",
+          "airdate": "2025-05-06",
+          "runtime": 50
+        },
+        {
+          "season": 2,
+          "number": 9,
+          "name": "Welcome to the Rebellion",
+          "airdate": "2025-05-06",
+          "runtime": 60
+        },
+        {
+          "season": 2,
+          "number": 10,
+          "name": "Make It Stop",
+          "airdate": "2025-05-13",
+          "runtime": 50
+        },
+        {
+          "season": 2,
+          "number": 11,
+          "name": "Who Else Knows?",
+          "airdate": "2025-05-13",
+          "runtime": 45
+        },
+        {
+          "season": 2,
+          "number": 12,
+          "name": "Jedha, Kyber, Erso",
+          "airdate": "2025-05-13",
+          "runtime": 50
+        }
+      ]
+    },
+    {
+      "id": 46562,
+      "title": "Одни из нас",
+      "slug": "the-last-of-us",
+      "summary": "Контрабандист сопровождает подростка через изменившуюся Америку. Дорога сталкивает их с чужими правилами и превращает вынужденное партнёрство в близость.",
+      "original_title": "The Last of Us",
+      "year": 2023,
+      "status": "running",
+      "country": "United States",
+      "runtime": 61,
+      "age_limit": 18,
+      "rating": 7.9,
+      "image_url": "https://static.tvmaze.com/uploads/images/original_untouched/563/1409008.jpg",
+      "source_url": "https://www.tvmaze.com/shows/46562/the-last-of-us",
+      "featured": false,
+      "genres": [
+        "Драма",
+        "Экшен",
+        "Ужасы"
+      ],
+      "aliases": [
+        "The Last of Us",
+        "Одни из нас",
+        "the last of us"
+      ],
+      "episodes": [
+        {
+          "season": 1,
+          "number": 1,
+          "name": "When You're Lost in the Darkness",
+          "airdate": "2023-01-15",
+          "runtime": 85
+        },
+        {
+          "season": 1,
+          "number": 2,
+          "name": "Infected",
+          "airdate": "2023-01-22",
+          "runtime": 56
+        },
+        {
+          "season": 1,
+          "number": 3,
+          "name": "Long, Long Time",
+          "airdate": "2023-01-29",
+          "runtime": 81
+        },
+        {
+          "season": 1,
+          "number": 4,
+          "name": "Please Hold to My Hand",
+          "airdate": "2023-02-05",
+          "runtime": 50
+        },
+        {
+          "season": 1,
+          "number": 5,
+          "name": "Endure and Survive",
+          "airdate": "2023-02-12",
+          "runtime": 61
+        },
+        {
+          "season": 1,
+          "number": 6,
+          "name": "Kin",
+          "airdate": "2023-02-19",
+          "runtime": 62
+        },
+        {
+          "season": 1,
+          "number": 7,
+          "name": "Left Behind",
+          "airdate": "2023-02-26",
+          "runtime": 60
+        },
+        {
+          "season": 1,
+          "number": 8,
+          "name": "When We Are in Need",
+          "airdate": "2023-03-05",
+          "runtime": 60
+        },
+        {
+          "season": 1,
+          "number": 9,
+          "name": "Look for the Light",
+          "airdate": "2023-03-12",
+          "runtime": 46
+        },
+        {
+          "season": 2,
+          "number": 1,
+          "name": "Future Days",
+          "airdate": "2025-04-13",
+          "runtime": 62
+        },
+        {
+          "season": 2,
+          "number": 2,
+          "name": "Through the Valley",
+          "airdate": "2025-04-20",
+          "runtime": 60
+        },
+        {
+          "season": 2,
+          "number": 3,
+          "name": "The Path",
+          "airdate": "2025-04-27",
+          "runtime": 60
+        },
+        {
+          "season": 2,
+          "number": 4,
+          "name": "Day One",
+          "airdate": "2025-05-04",
+          "runtime": 60
+        },
+        {
+          "season": 2,
+          "number": 5,
+          "name": "Feel Her Love",
+          "airdate": "2025-05-11",
+          "runtime": 50
+        },
+        {
+          "season": 2,
+          "number": 6,
+          "name": "The Price",
+          "airdate": "2025-05-18",
+          "runtime": 60
+        },
+        {
+          "season": 2,
+          "number": 7,
+          "name": "Convergence",
+          "airdate": "2025-05-25",
+          "runtime": 55
+        }
+      ]
+    },
+    {
+      "id": 30770,
+      "title": "Чернобыль",
+      "slug": "chernobyl",
+      "summary": "После аварии на атомной станции учёные, инженеры и спасатели пытаются остановить катастрофу. В центре истории — ответственность, человеческая смелость и цена сокрытия правды.",
+      "original_title": "Chernobyl",
+      "year": 2019,
+      "status": "ended",
+      "country": "United States",
+      "runtime": 70,
+      "age_limit": 18,
+      "rating": 8.9,
+      "image_url": "https://static.tvmaze.com/uploads/images/original_untouched/193/482599.jpg",
+      "source_url": "https://www.tvmaze.com/shows/30770/chernobyl",
+      "featured": false,
+      "genres": [
+        "Драма",
+        "Исторический"
+      ],
+      "aliases": [
+        "Chernobyl",
+        "Чернобыль",
+        "chernobyl"
+      ],
+      "episodes": [
+        {
+          "season": 1,
+          "number": 1,
+          "name": "1:23:45",
+          "airdate": "2019-05-06",
+          "runtime": 65
+        },
+        {
+          "season": 1,
+          "number": 2,
+          "name": "Please Remain Calm",
+          "airdate": "2019-05-13",
+          "runtime": 70
+        },
+        {
+          "season": 1,
+          "number": 3,
+          "name": "Open Wide, O Earth",
+          "airdate": "2019-05-20",
+          "runtime": 66
+        },
+        {
+          "season": 1,
+          "number": 4,
+          "name": "The Happiness of All Mankind",
+          "airdate": "2019-05-27",
+          "runtime": 71
+        },
+        {
+          "season": 1,
+          "number": 5,
+          "name": "Vichnaya Pamyat",
+          "airdate": "2019-06-03",
+          "runtime": 78
+        }
+      ]
+    },
+    {
+      "id": 1825,
+      "title": "Пространство",
+      "slug": "the-expanse",
+      "summary": "В освоенной Солнечной системе исчезновение женщины запускает расследование. Экипаж корабля оказывается между политическими интересами Земли, Марса и жителей пояса астероидов.",
+      "original_title": "The Expanse",
+      "year": 2015,
+      "status": "ended",
+      "country": "International",
+      "runtime": 55,
+      "age_limit": 16,
+      "rating": 8.7,
+      "image_url": "https://static.tvmaze.com/uploads/images/original_untouched/445/1114081.jpg",
+      "source_url": "https://www.tvmaze.com/shows/1825/the-expanse",
+      "featured": false,
+      "genres": [
+        "Фантастика",
+        "Триллер",
+        "Детектив"
+      ],
+      "aliases": [
+        "The Expanse",
+        "Пространство",
+        "the expanse"
+      ],
+      "episodes": [
+        {
+          "season": 1,
+          "number": 1,
+          "name": "Dulcinea",
+          "airdate": "2015-12-14",
+          "runtime": 60
+        },
+        {
+          "season": 1,
+          "number": 2,
+          "name": "The Big Empty",
+          "airdate": "2015-12-15",
+          "runtime": 60
+        },
+        {
+          "season": 1,
+          "number": 3,
+          "name": "Remember the Cant",
+          "airdate": "2015-12-22",
+          "runtime": 60
+        },
+        {
+          "season": 1,
+          "number": 4,
+          "name": "CQB",
+          "airdate": "2015-12-29",
+          "runtime": 60
+        },
+        {
+          "season": 1,
+          "number": 5,
+          "name": "Back to the Butcher",
+          "airdate": "2016-01-05",
+          "runtime": 60
+        },
+        {
+          "season": 1,
+          "number": 6,
+          "name": "Rock Bottom",
+          "airdate": "2016-01-12",
+          "runtime": 60
+        },
+        {
+          "season": 1,
+          "number": 7,
+          "name": "Windmills",
+          "airdate": "2016-01-19",
+          "runtime": 60
+        },
+        {
+          "season": 1,
+          "number": 8,
+          "name": "Salvage",
+          "airdate": "2016-01-26",
+          "runtime": 60
+        },
+        {
+          "season": 1,
+          "number": 9,
+          "name": "Critical Mass",
+          "airdate": "2016-02-02",
+          "runtime": 60
+        },
+        {
+          "season": 1,
+          "number": 10,
+          "name": "Leviathan Wakes",
+          "airdate": "2016-02-02",
+          "runtime": 60
+        },
+        {
+          "season": 2,
+          "number": 1,
+          "name": "Safe",
+          "airdate": "2017-02-01",
+          "runtime": 60
+        },
+        {
+          "season": 2,
+          "number": 2,
+          "name": "Doors & Corners",
+          "airdate": "2017-02-01",
+          "runtime": 60
+        },
+        {
+          "season": 2,
+          "number": 3,
+          "name": "Static",
+          "airdate": "2017-02-08",
+          "runtime": 60
+        },
+        {
+          "season": 2,
+          "number": 4,
+          "name": "Godspeed",
+          "airdate": "2017-02-15",
+          "runtime": 60
+        },
+        {
+          "season": 2,
+          "number": 5,
+          "name": "Home",
+          "airdate": "2017-02-22",
+          "runtime": 60
+        },
+        {
+          "season": 2,
+          "number": 6,
+          "name": "Paradigm Shift",
+          "airdate": "2017-03-01",
+          "runtime": 60
+        },
+        {
+          "season": 2,
+          "number": 7,
+          "name": "The Seventh Man",
+          "airdate": "2017-03-08",
+          "runtime": 60
+        },
+        {
+          "season": 2,
+          "number": 8,
+          "name": "Pyre",
+          "airdate": "2017-03-15",
+          "runtime": 60
+        },
+        {
+          "season": 2,
+          "number": 9,
+          "name": "The Weeping Somnambulist",
+          "airdate": "2017-03-22",
+          "runtime": 60
+        },
+        {
+          "season": 2,
+          "number": 10,
+          "name": "Cascade",
+          "airdate": "2017-03-29",
+          "runtime": 60
+        },
+        {
+          "season": 2,
+          "number": 11,
+          "name": "Here There Be Dragons",
+          "airdate": "2017-04-05",
+          "runtime": 60
+        },
+        {
+          "season": 2,
+          "number": 12,
+          "name": "The Monster and the Rocket",
+          "airdate": "2017-04-12",
+          "runtime": 60
+        },
+        {
+          "season": 2,
+          "number": 13,
+          "name": "Caliban's War",
+          "airdate": "2017-04-19",
+          "runtime": 60
+        },
+        {
+          "season": 3,
+          "number": 1,
+          "name": "Fight or Flight",
+          "airdate": "2018-04-11",
+          "runtime": 60
+        },
+        {
+          "season": 3,
+          "number": 2,
+          "name": "IFF",
+          "airdate": "2018-04-18",
+          "runtime": 60
+        },
+        {
+          "season": 3,
+          "number": 3,
+          "name": "Assured Destruction",
+          "airdate": "2018-04-25",
+          "runtime": 60
+        },
+        {
+          "season": 3,
+          "number": 4,
+          "name": "Reload",
+          "airdate": "2018-05-02",
+          "runtime": 60
+        },
+        {
+          "season": 3,
+          "number": 5,
+          "name": "Triple Point",
+          "airdate": "2018-05-09",
+          "runtime": 60
+        },
+        {
+          "season": 3,
+          "number": 6,
+          "name": "Immolation",
+          "airdate": "2018-05-16",
+          "runtime": 60
+        },
+        {
+          "season": 3,
+          "number": 7,
+          "name": "Delta-V",
+          "airdate": "2018-05-23",
+          "runtime": 60
+        },
+        {
+          "season": 3,
+          "number": 8,
+          "name": "It Reaches Out",
+          "airdate": "2018-05-30",
+          "runtime": 60
+        },
+        {
+          "season": 3,
+          "number": 9,
+          "name": "Intransigence",
+          "airdate": "2018-06-06",
+          "runtime": 60
+        },
+        {
+          "season": 3,
+          "number": 10,
+          "name": "Dandelion Sky",
+          "airdate": "2018-06-13",
+          "runtime": 60
+        },
+        {
+          "season": 3,
+          "number": 11,
+          "name": "Fallen World",
+          "airdate": "2018-06-20",
+          "runtime": 60
+        },
+        {
+          "season": 3,
+          "number": 12,
+          "name": "Congregation",
+          "airdate": "2018-06-27",
+          "runtime": 45
+        },
+        {
+          "season": 3,
+          "number": 13,
+          "name": "Abaddon's Gate",
+          "airdate": "2018-06-27",
+          "runtime": 45
+        },
+        {
+          "season": 4,
+          "number": 1,
+          "name": "New Terra",
+          "airdate": "2019-12-13",
+          "runtime": 49
+        },
+        {
+          "season": 4,
+          "number": 2,
+          "name": "Jetsam",
+          "airdate": "2019-12-13",
+          "runtime": 48
+        },
+        {
+          "season": 4,
+          "number": 3,
+          "name": "Subduction",
+          "airdate": "2019-12-13",
+          "runtime": 46
+        },
+        {
+          "season": 4,
+          "number": 4,
+          "name": "Retrograde",
+          "airdate": "2019-12-13",
+          "runtime": 44
+        },
+        {
+          "season": 4,
+          "number": 5,
+          "name": "Oppressor",
+          "airdate": "2019-12-13",
+          "runtime": 45
+        },
+        {
+          "season": 4,
+          "number": 6,
+          "name": "Displacement",
+          "airdate": "2019-12-13",
+          "runtime": 49
+        },
+        {
+          "season": 4,
+          "number": 7,
+          "name": "A Shot in the Dark",
+          "airdate": "2019-12-13",
+          "runtime": 44
+        },
+        {
+          "season": 4,
+          "number": 8,
+          "name": "The One-Eyed Man",
+          "airdate": "2019-12-13",
+          "runtime": 53
+        },
+        {
+          "season": 4,
+          "number": 9,
+          "name": "Saeculum",
+          "airdate": "2019-12-13",
+          "runtime": 43
+        },
+        {
+          "season": 4,
+          "number": 10,
+          "name": "Cibola Burn",
+          "airdate": "2019-12-13",
+          "runtime": 49
+        },
+        {
+          "season": 5,
+          "number": 1,
+          "name": "Exodus",
+          "airdate": "2020-12-16",
+          "runtime": 52
+        },
+        {
+          "season": 5,
+          "number": 2,
+          "name": "Churn",
+          "airdate": "2020-12-16",
+          "runtime": 52
+        },
+        {
+          "season": 5,
+          "number": 3,
+          "name": "Mother",
+          "airdate": "2020-12-16",
+          "runtime": 52
+        },
+        {
+          "season": 5,
+          "number": 4,
+          "name": "Gaugamela",
+          "airdate": "2020-12-23",
+          "runtime": 46
+        },
+        {
+          "season": 5,
+          "number": 5,
+          "name": "Down and Out",
+          "airdate": "2020-12-30",
+          "runtime": 49
+        },
+        {
+          "season": 5,
+          "number": 6,
+          "name": "Tribes",
+          "airdate": "2021-01-06",
+          "runtime": 51
+        },
+        {
+          "season": 5,
+          "number": 7,
+          "name": "Oyedeng",
+          "airdate": "2021-01-13",
+          "runtime": 48
+        },
+        {
+          "season": 5,
+          "number": 8,
+          "name": "Hard Vacuum",
+          "airdate": "2021-01-20",
+          "runtime": 54
+        },
+        {
+          "season": 5,
+          "number": 9,
+          "name": "Winnipesaukee",
+          "airdate": "2021-01-27",
+          "runtime": 52
+        },
+        {
+          "season": 5,
+          "number": 10,
+          "name": "Nemesis Games",
+          "airdate": "2021-02-03",
+          "runtime": 56
+        },
+        {
+          "season": 6,
+          "number": 1,
+          "name": "Strange Dogs",
+          "airdate": "2021-12-10",
+          "runtime": 47
+        },
+        {
+          "season": 6,
+          "number": 2,
+          "name": "Azure Dragon",
+          "airdate": "2021-12-17",
+          "runtime": 44
+        },
+        {
+          "season": 6,
+          "number": 3,
+          "name": "Force Projection",
+          "airdate": "2021-12-24",
+          "runtime": 45
+        },
+        {
+          "season": 6,
+          "number": 4,
+          "name": "Redoubt",
+          "airdate": "2021-12-31",
+          "runtime": 47
+        },
+        {
+          "season": 6,
+          "number": 5,
+          "name": "Why We Fight",
+          "airdate": "2022-01-07",
+          "runtime": 48
+        },
+        {
+          "season": 6,
+          "number": 6,
+          "name": "Babylon's Ashes",
+          "airdate": "2022-01-14",
+          "runtime": 64
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "title": "Настоящий детектив",
+      "slug": "true-detective",
+      "summary": "Антология криминальных расследований, в которых улики переплетаются с личными историями детективов. Каждый сезон предлагает новое дело и собственную атмосферу.",
+      "original_title": "True Detective",
+      "year": 2014,
+      "status": "running",
+      "country": "United States",
+      "runtime": 63,
+      "age_limit": 18,
+      "rating": 8.1,
+      "image_url": "https://static.tvmaze.com/uploads/images/original_untouched/490/1226764.jpg",
+      "source_url": "https://www.tvmaze.com/shows/5/true-detective",
+      "featured": false,
+      "genres": [
+        "Драма",
+        "Криминал",
+        "Триллер"
+      ],
+      "aliases": [
+        "True Detective",
+        "Настоящий детектив",
+        "true detective"
+      ],
+      "episodes": [
+        {
+          "season": 1,
+          "number": 1,
+          "name": "The Long Bright Dark",
+          "airdate": "2014-01-12",
+          "runtime": 60
+        },
+        {
+          "season": 1,
+          "number": 2,
+          "name": "Seeing Things",
+          "airdate": "2014-01-19",
+          "runtime": 60
+        },
+        {
+          "season": 1,
+          "number": 3,
+          "name": "The Locked Room",
+          "airdate": "2014-01-26",
+          "runtime": 60
+        },
+        {
+          "season": 1,
+          "number": 4,
+          "name": "Who Goes There",
+          "airdate": "2014-02-09",
+          "runtime": 60
+        },
+        {
+          "season": 1,
+          "number": 5,
+          "name": "The Secret Fate of All Life",
+          "airdate": "2014-02-16",
+          "runtime": 60
+        },
+        {
+          "season": 1,
+          "number": 6,
+          "name": "Haunted Houses",
+          "airdate": "2014-02-23",
+          "runtime": 60
+        },
+        {
+          "season": 1,
+          "number": 7,
+          "name": "After You've Gone",
+          "airdate": "2014-03-02",
+          "runtime": 60
+        },
+        {
+          "season": 1,
+          "number": 8,
+          "name": "Form and Void",
+          "airdate": "2014-03-09",
+          "runtime": 60
+        },
+        {
+          "season": 2,
+          "number": 1,
+          "name": "The Western Book of the Dead",
+          "airdate": "2015-06-21",
+          "runtime": 60
+        },
+        {
+          "season": 2,
+          "number": 2,
+          "name": "Night Finds You",
+          "airdate": "2015-06-28",
+          "runtime": 60
+        },
+        {
+          "season": 2,
+          "number": 3,
+          "name": "Maybe Tomorrow",
+          "airdate": "2015-07-05",
+          "runtime": 60
+        },
+        {
+          "season": 2,
+          "number": 4,
+          "name": "Down Will Come",
+          "airdate": "2015-07-12",
+          "runtime": 60
+        },
+        {
+          "season": 2,
+          "number": 5,
+          "name": "Other Lives",
+          "airdate": "2015-07-19",
+          "runtime": 60
+        },
+        {
+          "season": 2,
+          "number": 6,
+          "name": "Church in Ruins",
+          "airdate": "2015-07-26",
+          "runtime": 60
+        },
+        {
+          "season": 2,
+          "number": 7,
+          "name": "Black Maps and Motel Rooms",
+          "airdate": "2015-08-02",
+          "runtime": 60
+        },
+        {
+          "season": 2,
+          "number": 8,
+          "name": "Omega Station",
+          "airdate": "2015-08-09",
+          "runtime": 90
+        },
+        {
+          "season": 3,
+          "number": 1,
+          "name": "The Great War and Modern Memory",
+          "airdate": "2019-01-13",
+          "runtime": 60
+        },
+        {
+          "season": 3,
+          "number": 2,
+          "name": "Kiss Tomorrow Goodbye",
+          "airdate": "2019-01-13",
+          "runtime": 60
+        },
+        {
+          "season": 3,
+          "number": 3,
+          "name": "The Big Never",
+          "airdate": "2019-01-20",
+          "runtime": 60
+        },
+        {
+          "season": 3,
+          "number": 4,
+          "name": "The Hour and the Day",
+          "airdate": "2019-01-27",
+          "runtime": 67
+        },
+        {
+          "season": 3,
+          "number": 5,
+          "name": "If You Have Ghosts",
+          "airdate": "2019-02-03",
+          "runtime": 60
+        },
+        {
+          "season": 3,
+          "number": 6,
+          "name": "Hunters in the Dark",
+          "airdate": "2019-02-10",
+          "runtime": 60
+        },
+        {
+          "season": 3,
+          "number": 7,
+          "name": "The Final Country",
+          "airdate": "2019-02-17",
+          "runtime": 60
+        },
+        {
+          "season": 3,
+          "number": 8,
+          "name": "Now Am Found",
+          "airdate": "2019-02-24",
+          "runtime": 76
+        },
+        {
+          "season": 4,
+          "number": 1,
+          "name": "Night Country: Part 1",
+          "airdate": "2024-01-14",
+          "runtime": 61
+        },
+        {
+          "season": 4,
+          "number": 2,
+          "name": "Night Country: Part 2",
+          "airdate": "2024-01-21",
+          "runtime": 65
+        },
+        {
+          "season": 4,
+          "number": 3,
+          "name": "Night Country: Part 3",
+          "airdate": "2024-01-28",
+          "runtime": 61
+        },
+        {
+          "season": 4,
+          "number": 4,
+          "name": "Night Country: Part 4",
+          "airdate": "2024-02-04",
+          "runtime": 65
+        },
+        {
+          "season": 4,
+          "number": 5,
+          "name": "Night Country: Part 5",
+          "airdate": "2024-02-11",
+          "runtime": 63
+        },
+        {
+          "season": 4,
+          "number": 6,
+          "name": "Night Country: Part 6",
+          "airdate": "2024-02-18",
+          "runtime": 80
+        }
+      ]
+    },
+    {
+      "id": 45039,
+      "title": "Медленные лошади",
+      "slug": "slow-horses",
+      "summary": "Сотрудники британской разведки, отправленные в отдел для провинившихся, неожиданно получают шанс вернуться в игру. Их методы столь же своеобразны, как и руководитель.",
+      "original_title": "Slow Horses",
+      "year": 2022,
+      "status": "running",
+      "country": "International",
+      "runtime": 46,
+      "age_limit": 18,
+      "rating": 8.1,
+      "image_url": "https://static.tvmaze.com/uploads/images/original_untouched/641/1604425.jpg",
+      "source_url": "https://www.tvmaze.com/shows/45039/slow-horses",
+      "featured": false,
+      "genres": [
+        "Драма",
+        "Триллер",
+        "Шпионский"
+      ],
+      "aliases": [
+        "Slow Horses",
+        "Медленные лошади",
+        "slow horses"
+      ],
+      "episodes": [
+        {
+          "season": 1,
+          "number": 1,
+          "name": "Failure's Contagious",
+          "airdate": "2022-04-01",
+          "runtime": 53
+        },
+        {
+          "season": 1,
+          "number": 2,
+          "name": "Work Drinks",
+          "airdate": "2022-04-01",
+          "runtime": 48
+        },
+        {
+          "season": 1,
+          "number": 3,
+          "name": "Bad Tradecraft",
+          "airdate": "2022-04-08",
+          "runtime": 41
+        },
+        {
+          "season": 1,
+          "number": 4,
+          "name": "Visiting Hours",
+          "airdate": "2022-04-15",
+          "runtime": 43
+        },
+        {
+          "season": 1,
+          "number": 5,
+          "name": "Fiasco",
+          "airdate": "2022-04-22",
+          "runtime": 42
+        },
+        {
+          "season": 1,
+          "number": 6,
+          "name": "Follies",
+          "airdate": "2022-04-29",
+          "runtime": 53
+        },
+        {
+          "season": 2,
+          "number": 1,
+          "name": "Last Stop",
+          "airdate": "2022-12-02",
+          "runtime": 44
+        },
+        {
+          "season": 2,
+          "number": 2,
+          "name": "From Upshott with Love",
+          "airdate": "2022-12-02",
+          "runtime": 49
+        },
+        {
+          "season": 2,
+          "number": 3,
+          "name": "Drinking Games",
+          "airdate": "2022-12-09",
+          "runtime": 53
+        },
+        {
+          "season": 2,
+          "number": 4,
+          "name": "Cicada",
+          "airdate": "2022-12-16",
+          "runtime": 45
+        },
+        {
+          "season": 2,
+          "number": 5,
+          "name": "Boardroom Politics",
+          "airdate": "2022-12-23",
+          "runtime": 41
+        },
+        {
+          "season": 2,
+          "number": 6,
+          "name": "Old Scores",
+          "airdate": "2022-12-30",
+          "runtime": 44
+        },
+        {
+          "season": 3,
+          "number": 1,
+          "name": "Strange Games",
+          "airdate": "2023-11-29",
+          "runtime": 44
+        },
+        {
+          "season": 3,
+          "number": 2,
+          "name": "Hard Lessons",
+          "airdate": "2023-11-29",
+          "runtime": 41
+        },
+        {
+          "season": 3,
+          "number": 3,
+          "name": "Negotiating With Tigers",
+          "airdate": "2023-12-06",
+          "runtime": 44
+        },
+        {
+          "season": 3,
+          "number": 4,
+          "name": "Uninvited Guests",
+          "airdate": "2023-12-13",
+          "runtime": 45
+        },
+        {
+          "season": 3,
+          "number": 5,
+          "name": "Cleaning Up",
+          "airdate": "2023-12-20",
+          "runtime": 41
+        },
+        {
+          "season": 3,
+          "number": 6,
+          "name": "Footprints",
+          "airdate": "2023-12-27",
+          "runtime": 45
+        },
+        {
+          "season": 4,
+          "number": 1,
+          "name": "Identity Theft",
+          "airdate": "2024-09-04",
+          "runtime": 43
+        },
+        {
+          "season": 4,
+          "number": 2,
+          "name": "A Stranger Comes to Town",
+          "airdate": "2024-09-11",
+          "runtime": 46
+        },
+        {
+          "season": 4,
+          "number": 3,
+          "name": "Penny for Your Thoughts",
+          "airdate": "2024-09-18",
+          "runtime": 46
+        },
+        {
+          "season": 4,
+          "number": 4,
+          "name": "Returns",
+          "airdate": "2024-09-25",
+          "runtime": 42
+        },
+        {
+          "season": 4,
+          "number": 5,
+          "name": "Grave Danger",
+          "airdate": "2024-10-02",
+          "runtime": 40
+        },
+        {
+          "season": 4,
+          "number": 6,
+          "name": "Hello Goodbye",
+          "airdate": "2024-10-09",
+          "runtime": 52
+        },
+        {
+          "season": 5,
+          "number": 1,
+          "name": "Bad Dates",
+          "airdate": "2025-09-24",
+          "runtime": 45
+        },
+        {
+          "season": 5,
+          "number": 2,
+          "name": "Incommunicado",
+          "airdate": "2025-10-01",
+          "runtime": 47
+        },
+        {
+          "season": 5,
+          "number": 3,
+          "name": "Tall Tales",
+          "airdate": "2025-10-08",
+          "runtime": 39
+        },
+        {
+          "season": 5,
+          "number": 4,
+          "name": "Missiles",
+          "airdate": "2025-10-15",
+          "runtime": 39
+        },
+        {
+          "season": 5,
+          "number": 5,
+          "name": "Circus",
+          "airdate": "2025-10-22",
+          "runtime": 44
+        },
+        {
+          "season": 5,
+          "number": 6,
+          "name": "Scars",
+          "airdate": "2025-10-29",
+          "runtime": 51
+        },
+        {
+          "season": 6,
+          "number": 1,
+          "name": "Circle of Life",
+          "airdate": "2026-09-16",
+          "runtime": 48
+        },
+        {
+          "season": 6,
+          "number": 2,
+          "name": "Daddy Issues",
+          "airdate": "2026-09-23",
+          "runtime": 47
+        },
+        {
+          "season": 6,
+          "number": 3,
+          "name": "Resurrection",
+          "airdate": "2026-09-30",
+          "runtime": 49
+        },
+        {
+          "season": 6,
+          "number": 4,
+          "name": "Lost and Found",
+          "airdate": "2026-10-07",
+          "runtime": 50
+        },
+        {
+          "season": 6,
+          "number": 5,
+          "name": "Sayonara",
+          "airdate": "2026-10-14",
+          "runtime": 47
+        },
+        {
+          "season": 6,
+          "number": 6,
+          "name": "Judgment Day",
+          "airdate": "2026-10-21",
+          "runtime": 62
+        }
+      ]
+    },
+    {
+      "id": 51394,
+      "title": "Белый лотос",
+      "slug": "the-white-lotus",
+      "summary": "Гости роскошного курорта приезжают за идеальным отдыхом. За несколько дней привилегии, недоговорённости и личные конфликты нарушают безмятежную картинку.",
+      "original_title": "The White Lotus",
+      "year": 2021,
+      "status": "running",
+      "country": "United States",
+      "runtime": 64,
+      "age_limit": 18,
+      "rating": 7,
+      "image_url": "https://static.tvmaze.com/uploads/images/original_untouched/557/1393876.jpg",
+      "source_url": "https://www.tvmaze.com/shows/51394/the-white-lotus",
+      "featured": false,
+      "genres": [
+        "Драма",
+        "Комедия"
+      ],
+      "aliases": [
+        "The White Lotus",
+        "Белый лотос",
+        "the white lotus"
+      ],
+      "episodes": [
+        {
+          "season": 1,
+          "number": 1,
+          "name": "Arrivals",
+          "airdate": "2021-07-11",
+          "runtime": 54
+        },
+        {
+          "season": 1,
+          "number": 2,
+          "name": "New Day",
+          "airdate": "2021-07-18",
+          "runtime": 57
+        },
+        {
+          "season": 1,
+          "number": 3,
+          "name": "Mysterious Monkeys",
+          "airdate": "2021-07-25",
+          "runtime": 59
+        },
+        {
+          "season": 1,
+          "number": 4,
+          "name": "Recentering",
+          "airdate": "2021-08-01",
+          "runtime": 59
+        },
+        {
+          "season": 1,
+          "number": 5,
+          "name": "The Lotus-Eaters",
+          "airdate": "2021-08-08",
+          "runtime": 61
+        },
+        {
+          "season": 1,
+          "number": 6,
+          "name": "Departures",
+          "airdate": "2021-08-15",
+          "runtime": 66
+        },
+        {
+          "season": 2,
+          "number": 1,
+          "name": "Ciao",
+          "airdate": "2022-10-30",
+          "runtime": 62
+        },
+        {
+          "season": 2,
+          "number": 2,
+          "name": "Italian Dream",
+          "airdate": "2022-11-06",
+          "runtime": 60
+        },
+        {
+          "season": 2,
+          "number": 3,
+          "name": "Bull Elephants",
+          "airdate": "2022-11-13",
+          "runtime": 63
+        },
+        {
+          "season": 2,
+          "number": 4,
+          "name": "In the Sandbox",
+          "airdate": "2022-11-20",
+          "runtime": 63
+        },
+        {
+          "season": 2,
+          "number": 5,
+          "name": "That's Amore",
+          "airdate": "2022-11-27",
+          "runtime": 63
+        },
+        {
+          "season": 2,
+          "number": 6,
+          "name": "Abductions",
+          "airdate": "2022-12-04",
+          "runtime": 65
+        },
+        {
+          "season": 2,
+          "number": 7,
+          "name": "Arrivederci",
+          "airdate": "2022-12-11",
+          "runtime": 80
+        },
+        {
+          "season": 3,
+          "number": 1,
+          "name": "Same Spirits, New Forms",
+          "airdate": "2025-02-16",
+          "runtime": 62
+        },
+        {
+          "season": 3,
+          "number": 2,
+          "name": "Special Treatments",
+          "airdate": "2025-02-23",
+          "runtime": 63
+        },
+        {
+          "season": 3,
+          "number": 3,
+          "name": "The Meaning of Dreams",
+          "airdate": "2025-03-02",
+          "runtime": 60
+        },
+        {
+          "season": 3,
+          "number": 4,
+          "name": "Hide or Seek",
+          "airdate": "2025-03-09",
+          "runtime": 62
+        },
+        {
+          "season": 3,
+          "number": 5,
+          "name": "Full-Moon Party",
+          "airdate": "2025-03-16",
+          "runtime": 62
+        },
+        {
+          "season": 3,
+          "number": 6,
+          "name": "Denials",
+          "airdate": "2025-03-23",
+          "runtime": 66
+        },
+        {
+          "season": 3,
+          "number": 7,
+          "name": "Killer Instincts",
+          "airdate": "2025-03-30",
+          "runtime": 61
+        },
+        {
+          "season": 3,
+          "number": 8,
+          "name": "Amor Fati",
+          "airdate": "2025-04-06",
+          "runtime": 90
+        }
+      ]
+    },
+    {
+      "id": 2993,
+      "title": "Очень странные дела",
+      "slug": "stranger-things",
+      "summary": "В американском городке пропадает мальчик. Друзья начинают поиски и встречают девочку с необычными способностями, секретную лабораторию и мир по ту сторону привычной реальности.",
+      "original_title": "Stranger Things",
+      "year": 2016,
+      "status": "ended",
+      "country": "International",
+      "runtime": 65,
+      "age_limit": 16,
+      "rating": 8.4,
+      "image_url": "https://static.tvmaze.com/uploads/images/original_untouched/595/1489169.jpg",
+      "source_url": "https://www.tvmaze.com/shows/2993/stranger-things",
+      "featured": false,
+      "genres": [
+        "Драма",
+        "Ужасы",
+        "Фантастика"
+      ],
+      "aliases": [
+        "Stranger Things",
+        "Очень странные дела",
+        "stranger things"
+      ],
+      "episodes": [
+        {
+          "season": 1,
+          "number": 1,
+          "name": "Chapter One: The Vanishing of Will Byers",
+          "airdate": "2016-07-15",
+          "runtime": 49
+        },
+        {
+          "season": 1,
+          "number": 2,
+          "name": "Chapter Two: The Weirdo on Maple Street",
+          "airdate": "2016-07-15",
+          "runtime": 56
+        },
+        {
+          "season": 1,
+          "number": 3,
+          "name": "Chapter Three: Holly, Jolly",
+          "airdate": "2016-07-15",
+          "runtime": 52
+        },
+        {
+          "season": 1,
+          "number": 4,
+          "name": "Chapter Four: The Body",
+          "airdate": "2016-07-15",
+          "runtime": 51
+        },
+        {
+          "season": 1,
+          "number": 5,
+          "name": "Chapter Five: The Flea and the Acrobat",
+          "airdate": "2016-07-15",
+          "runtime": 53
+        },
+        {
+          "season": 1,
+          "number": 6,
+          "name": "Chapter Six: The Monster",
+          "airdate": "2016-07-15",
+          "runtime": 47
+        },
+        {
+          "season": 1,
+          "number": 7,
+          "name": "Chapter Seven: The Bathtub",
+          "airdate": "2016-07-15",
+          "runtime": 42
+        },
+        {
+          "season": 1,
+          "number": 8,
+          "name": "Chapter Eight: The Upside Down",
+          "airdate": "2016-07-15",
+          "runtime": 55
+        },
+        {
+          "season": 2,
+          "number": 1,
+          "name": "Chapter One: MADMAX",
+          "airdate": "2017-10-27",
+          "runtime": 48
+        },
+        {
+          "season": 2,
+          "number": 2,
+          "name": "Chapter Two: Trick or Treat, Freak",
+          "airdate": "2017-10-27",
+          "runtime": 56
+        },
+        {
+          "season": 2,
+          "number": 3,
+          "name": "Chapter Three: The Pollywog",
+          "airdate": "2017-10-27",
+          "runtime": 51
+        },
+        {
+          "season": 2,
+          "number": 4,
+          "name": "Chapter Four: Will the Wise",
+          "airdate": "2017-10-27",
+          "runtime": 46
+        },
+        {
+          "season": 2,
+          "number": 5,
+          "name": "Chapter Five: Dig Dug",
+          "airdate": "2017-10-27",
+          "runtime": 58
+        },
+        {
+          "season": 2,
+          "number": 6,
+          "name": "Chapter Six: The Spy",
+          "airdate": "2017-10-27",
+          "runtime": 52
+        },
+        {
+          "season": 2,
+          "number": 7,
+          "name": "Chapter Seven: The Lost Sister",
+          "airdate": "2017-10-27",
+          "runtime": 46
+        },
+        {
+          "season": 2,
+          "number": 8,
+          "name": "Chapter Eight: The Mind Flayer",
+          "airdate": "2017-10-27",
+          "runtime": 48
+        },
+        {
+          "season": 2,
+          "number": 9,
+          "name": "Chapter Nine: The Gate",
+          "airdate": "2017-10-27",
+          "runtime": 62
+        },
+        {
+          "season": 3,
+          "number": 1,
+          "name": "Chapter One: Suzie, Do You Copy?",
+          "airdate": "2019-07-04",
+          "runtime": 51
+        },
+        {
+          "season": 3,
+          "number": 2,
+          "name": "Chapter Two: The Mall Rats",
+          "airdate": "2019-07-04",
+          "runtime": 50
+        },
+        {
+          "season": 3,
+          "number": 3,
+          "name": "Chapter Three: The Case of the Missing Lifeguard",
+          "airdate": "2019-07-04",
+          "runtime": 50
+        },
+        {
+          "season": 3,
+          "number": 4,
+          "name": "Chapter Four: The Sauna Test",
+          "airdate": "2019-07-04",
+          "runtime": 53
+        },
+        {
+          "season": 3,
+          "number": 5,
+          "name": "Chapter Five: The Flayed",
+          "airdate": "2019-07-04",
+          "runtime": 52
+        },
+        {
+          "season": 3,
+          "number": 6,
+          "name": "Chapter Six: E Pluribus Unum",
+          "airdate": "2019-07-04",
+          "runtime": 60
+        },
+        {
+          "season": 3,
+          "number": 7,
+          "name": "Chapter Seven: The Bite",
+          "airdate": "2019-07-04",
+          "runtime": 55
+        },
+        {
+          "season": 3,
+          "number": 8,
+          "name": "Chapter Eight: The Battle of Starcourt",
+          "airdate": "2019-07-04",
+          "runtime": 78
+        },
+        {
+          "season": 4,
+          "number": 1,
+          "name": "Chapter One: The Hellfire Club",
+          "airdate": "2022-05-27",
+          "runtime": 78
+        },
+        {
+          "season": 4,
+          "number": 2,
+          "name": "Chapter Two: Vecna's Curse",
+          "airdate": "2022-05-27",
+          "runtime": 77
+        },
+        {
+          "season": 4,
+          "number": 3,
+          "name": "Chapter Three: The Monster and the Superhero",
+          "airdate": "2022-05-27",
+          "runtime": 63
+        },
+        {
+          "season": 4,
+          "number": 4,
+          "name": "Chapter Four: Dear Billy",
+          "airdate": "2022-05-27",
+          "runtime": 79
+        },
+        {
+          "season": 4,
+          "number": 5,
+          "name": "Chapter Five: The Nina Project",
+          "airdate": "2022-05-27",
+          "runtime": 75
+        },
+        {
+          "season": 4,
+          "number": 6,
+          "name": "Chapter Six: The Dive",
+          "airdate": "2022-05-27",
+          "runtime": 73
+        },
+        {
+          "season": 4,
+          "number": 7,
+          "name": "Chapter Seven: The Massacre at Hawkins Lab",
+          "airdate": "2022-05-27",
+          "runtime": 100
+        },
+        {
+          "season": 4,
+          "number": 8,
+          "name": "Chapter Eight: Papa",
+          "airdate": "2022-07-01",
+          "runtime": 86
+        },
+        {
+          "season": 4,
+          "number": 9,
+          "name": "Chapter Nine: The Piggyback",
+          "airdate": "2022-07-01",
+          "runtime": 142
+        },
+        {
+          "season": 5,
+          "number": 1,
+          "name": "Chapter One: The Crawl",
+          "airdate": "2025-11-26",
+          "runtime": 71
+        },
+        {
+          "season": 5,
+          "number": 2,
+          "name": "Chapter Two: The Vanishing of Holly Wheeler",
+          "airdate": "2025-11-26",
+          "runtime": 57
+        },
+        {
+          "season": 5,
+          "number": 3,
+          "name": "Chapter Three: The Turnbow Trap",
+          "airdate": "2025-11-26",
+          "runtime": 69
+        },
+        {
+          "season": 5,
+          "number": 4,
+          "name": "Chapter Four: Sorcerer",
+          "airdate": "2025-11-26",
+          "runtime": 86
+        },
+        {
+          "season": 5,
+          "number": 5,
+          "name": "Chapter Five: Shock Jock",
+          "airdate": "2025-12-25",
+          "runtime": 68
+        },
+        {
+          "season": 5,
+          "number": 6,
+          "name": "Chapter Six: Escape from Camazotz",
+          "airdate": "2025-12-25",
+          "runtime": 75
+        },
+        {
+          "season": 5,
+          "number": 7,
+          "name": "Chapter Seven: The Bridge",
+          "airdate": "2025-12-25",
+          "runtime": 66
+        },
+        {
+          "season": 5,
+          "number": 8,
+          "name": "Chapter Eight: The Rightside Up",
+          "airdate": "2025-12-31",
+          "runtime": 128
+        }
+      ]
+    },
+    {
+      "id": 37336,
+      "title": "Сёгун",
+      "slug": "shogun",
+      "summary": "Английский мореплаватель оказывается в Японии на пороге большой войны. Встреча с местным правителем и переводчицей втягивает его в сложную борьбу за власть.",
+      "original_title": "Shōgun",
+      "year": 2024,
+      "status": "running",
+      "country": "United States",
+      "runtime": 59,
+      "age_limit": 18,
+      "rating": 8.5,
+      "image_url": "https://static.tvmaze.com/uploads/images/original_untouched/506/1265637.jpg",
+      "source_url": "https://www.tvmaze.com/shows/37336/shogun",
+      "featured": false,
+      "genres": [
+        "Драма",
+        "Приключения",
+        "Исторический"
+      ],
+      "aliases": [
+        "Shōgun",
+        "Сёгун",
+        "shogun"
+      ],
+      "episodes": [
+        {
+          "season": 1,
+          "number": 1,
+          "name": "Anjin",
+          "airdate": "2024-02-27",
+          "runtime": 70
+        },
+        {
+          "season": 1,
+          "number": 2,
+          "name": "Servants of Two Masters",
+          "airdate": "2024-02-27",
+          "runtime": 58
+        },
+        {
+          "season": 1,
+          "number": 3,
+          "name": "Tomorrow Is Tomorrow",
+          "airdate": "2024-03-05",
+          "runtime": 53
+        },
+        {
+          "season": 1,
+          "number": 4,
+          "name": "The Eightfold Fence",
+          "airdate": "2024-03-12",
+          "runtime": 56
+        },
+        {
+          "season": 1,
+          "number": 5,
+          "name": "Broken to the Fist",
+          "airdate": "2024-03-19",
+          "runtime": 57
+        },
+        {
+          "season": 1,
+          "number": 6,
+          "name": "Ladies of the Willow World",
+          "airdate": "2024-03-26",
+          "runtime": 57
+        },
+        {
+          "season": 1,
+          "number": 7,
+          "name": "A Stick of Time",
+          "airdate": "2024-04-02",
+          "runtime": 54
+        },
+        {
+          "season": 1,
+          "number": 8,
+          "name": "The Abyss of Life",
+          "airdate": "2024-04-09",
+          "runtime": 58
+        },
+        {
+          "season": 1,
+          "number": 9,
+          "name": "Crimson Sky",
+          "airdate": "2024-04-16",
+          "runtime": 60
+        },
+        {
+          "season": 1,
+          "number": 10,
+          "name": "A Dream of a Dream",
+          "airdate": "2024-04-23",
+          "runtime": 62
+        }
+      ]
+    },
+    {
+      "id": 49041,
+      "title": "Фоллаут",
+      "slug": "fallout",
+      "summary": "Жительница подземного убежища впервые выходит на поверхность после ядерной войны. Мир пустоши заставляет её пересмотреть всё, чему учили дома.",
+      "original_title": "Fallout",
+      "year": 2024,
+      "status": "running",
+      "country": "International",
+      "runtime": 57,
+      "age_limit": 18,
+      "rating": 7.9,
+      "image_url": "https://static.tvmaze.com/uploads/images/original_untouched/599/1499142.jpg",
+      "source_url": "https://www.tvmaze.com/shows/49041/fallout",
+      "featured": false,
+      "genres": [
+        "Драма",
+        "Экшен",
+        "Фантастика"
+      ],
+      "aliases": [
+        "Fallout",
+        "Фоллаут",
+        "fallout"
+      ],
+      "episodes": [
+        {
+          "season": 1,
+          "number": 1,
+          "name": "The End",
+          "airdate": "2024-04-10",
+          "runtime": 75
+        },
+        {
+          "season": 1,
+          "number": 2,
+          "name": "The Target",
+          "airdate": "2024-04-10",
+          "runtime": 65
+        },
+        {
+          "season": 1,
+          "number": 3,
+          "name": "The Head",
+          "airdate": "2024-04-10",
+          "runtime": 57
+        },
+        {
+          "season": 1,
+          "number": 4,
+          "name": "The Ghouls",
+          "airdate": "2024-04-10",
+          "runtime": 49
+        },
+        {
+          "season": 1,
+          "number": 5,
+          "name": "The Past",
+          "airdate": "2024-04-10",
+          "runtime": 45
+        },
+        {
+          "season": 1,
+          "number": 6,
+          "name": "The Trap",
+          "airdate": "2024-04-10",
+          "runtime": 61
+        },
+        {
+          "season": 1,
+          "number": 7,
+          "name": "The Radio",
+          "airdate": "2024-04-10",
+          "runtime": 61
+        },
+        {
+          "season": 1,
+          "number": 8,
+          "name": "The Beginning",
+          "airdate": "2024-04-10",
+          "runtime": 62
+        },
+        {
+          "season": 2,
+          "number": 1,
+          "name": "The Innovator",
+          "airdate": "2025-12-16",
+          "runtime": 62
+        },
+        {
+          "season": 2,
+          "number": 2,
+          "name": "The Golden Rule",
+          "airdate": "2025-12-24",
+          "runtime": 58
+        },
+        {
+          "season": 2,
+          "number": 3,
+          "name": "The Profligate",
+          "airdate": "2025-12-31",
+          "runtime": 55
+        },
+        {
+          "season": 2,
+          "number": 4,
+          "name": "The Demon in the Snow",
+          "airdate": "2026-01-07",
+          "runtime": 49
+        },
+        {
+          "season": 2,
+          "number": 5,
+          "name": "The Wrangler",
+          "airdate": "2026-01-14",
+          "runtime": 57
+        },
+        {
+          "season": 2,
+          "number": 6,
+          "name": "The Other Player",
+          "airdate": "2026-01-21",
+          "runtime": 51
+        },
+        {
+          "season": 2,
+          "number": 7,
+          "name": "The Handoff",
+          "airdate": "2026-01-27",
+          "runtime": 51
+        },
+        {
+          "season": 2,
+          "number": 8,
+          "name": "The Strip",
+          "airdate": "2026-02-03",
+          "runtime": 56
+        }
+      ]
+    },
+    {
+      "id": 38052,
+      "title": "Укрытие",
+      "slug": "silo",
+      "summary": "Люди живут в гигантском подземном сооружении и не знают, что случилось с внешним миром. Инженер начинает расследование, способное изменить привычный порядок.",
+      "original_title": "Silo",
+      "year": 2023,
+      "status": "running",
+      "country": "International",
+      "runtime": 51,
+      "age_limit": 16,
+      "rating": 8,
+      "image_url": "https://static.tvmaze.com/uploads/images/original_untouched/631/1577677.jpg",
+      "source_url": "https://www.tvmaze.com/shows/38052/silo",
+      "featured": false,
+      "genres": [
+        "Драма",
+        "Фантастика",
+        "Детектив"
+      ],
+      "aliases": [
+        "Silo",
+        "Укрытие",
+        "silo"
+      ],
+      "episodes": [
+        {
+          "season": 1,
+          "number": 1,
+          "name": "Freedom Day",
+          "airdate": "2023-05-05",
+          "runtime": 59
+        },
+        {
+          "season": 1,
+          "number": 2,
+          "name": "Holston’s Pick",
+          "airdate": "2023-05-05",
+          "runtime": 47
+        },
+        {
+          "season": 1,
+          "number": 3,
+          "name": "Machines",
+          "airdate": "2023-05-12",
+          "runtime": 62
+        },
+        {
+          "season": 1,
+          "number": 4,
+          "name": "Truth",
+          "airdate": "2023-05-19",
+          "runtime": 45
+        },
+        {
+          "season": 1,
+          "number": 5,
+          "name": "The Janitor’s Boy",
+          "airdate": "2023-05-26",
+          "runtime": 50
+        },
+        {
+          "season": 1,
+          "number": 6,
+          "name": "The Relic",
+          "airdate": "2023-06-02",
+          "runtime": 50
+        },
+        {
+          "season": 1,
+          "number": 7,
+          "name": "The Flamekeepers",
+          "airdate": "2023-06-09",
+          "runtime": 47
+        },
+        {
+          "season": 1,
+          "number": 8,
+          "name": "Hanna",
+          "airdate": "2023-06-16",
+          "runtime": 43
+        },
+        {
+          "season": 1,
+          "number": 9,
+          "name": "The Getaway",
+          "airdate": "2023-06-23",
+          "runtime": 43
+        },
+        {
+          "season": 1,
+          "number": 10,
+          "name": "Outside",
+          "airdate": "2023-06-30",
+          "runtime": 44
+        },
+        {
+          "season": 2,
+          "number": 1,
+          "name": "The Engineer",
+          "airdate": "2024-11-15",
+          "runtime": 45
+        },
+        {
+          "season": 2,
+          "number": 2,
+          "name": "Order",
+          "airdate": "2024-11-22",
+          "runtime": 41
+        },
+        {
+          "season": 2,
+          "number": 3,
+          "name": "Solo",
+          "airdate": "2024-11-27",
+          "runtime": 54
+        },
+        {
+          "season": 2,
+          "number": 4,
+          "name": "The Harmonium",
+          "airdate": "2024-12-06",
+          "runtime": 55
+        },
+        {
+          "season": 2,
+          "number": 5,
+          "name": "Descent",
+          "airdate": "2024-12-13",
+          "runtime": 49
+        },
+        {
+          "season": 2,
+          "number": 6,
+          "name": "Barricades",
+          "airdate": "2024-12-20",
+          "runtime": 43
+        },
+        {
+          "season": 2,
+          "number": 7,
+          "name": "The Dive",
+          "airdate": "2024-12-27",
+          "runtime": 51
+        },
+        {
+          "season": 2,
+          "number": 8,
+          "name": "The Book of Quinn",
+          "airdate": "2025-01-03",
+          "runtime": 48
+        },
+        {
+          "season": 2,
+          "number": 9,
+          "name": "The Safeguard",
+          "airdate": "2025-01-10",
+          "runtime": 60
+        },
+        {
+          "season": 2,
+          "number": 10,
+          "name": "Into the Fire",
+          "airdate": "2025-01-17",
+          "runtime": 59
+        },
+        {
+          "season": 3,
+          "number": 1,
+          "name": "Who Are You?",
+          "airdate": "2026-07-03",
+          "runtime": 52
+        },
+        {
+          "season": 3,
+          "number": 2,
+          "name": "It's All Good",
+          "airdate": "2026-07-10",
+          "runtime": 52
+        },
+        {
+          "season": 3,
+          "number": 3,
+          "name": "A Dark Web",
+          "airdate": "2026-07-17",
+          "runtime": 49
+        },
+        {
+          "season": 3,
+          "number": 4,
+          "name": "Whatever You Do, Don't Go Home",
+          "airdate": "2026-07-24",
+          "runtime": 48
+        },
+        {
+          "season": 3,
+          "number": 5,
+          "name": "Memory",
+          "airdate": "2026-07-31",
+          "runtime": 53
+        },
+        {
+          "season": 3,
+          "number": 6,
+          "name": "The Drive",
+          "airdate": "2026-08-07",
+          "runtime": 54
+        },
+        {
+          "season": 3,
+          "number": 7,
+          "name": "Radio",
+          "airdate": "2026-08-14",
+          "runtime": 55
+        },
+        {
+          "season": 3,
+          "number": 8,
+          "name": "Gray Goo",
+          "airdate": "2026-08-21",
+          "runtime": 56
+        },
+        {
+          "season": 3,
+          "number": 9,
+          "name": "Farewell",
+          "airdate": "2026-08-28",
+          "runtime": 62
+        },
+        {
+          "season": 3,
+          "number": 10,
+          "name": "Troy",
+          "airdate": "2026-09-04",
+          "runtime": 60
+        }
+      ]
+    },
+    {
+      "id": 44458,
+      "title": "Тед Лассо",
+      "slug": "ted-lasso",
+      "summary": "Американский тренер приезжает руководить английским футбольным клубом. Ему недостаёт знания правил, но хватает любопытства и желания помочь людям стать командой.",
+      "original_title": "Ted Lasso",
+      "year": 2020,
+      "status": "running",
+      "country": "International",
+      "runtime": 43,
+      "age_limit": 16,
+      "rating": 8.1,
+      "image_url": "https://static.tvmaze.com/uploads/images/original_untouched/634/1585930.jpg",
+      "source_url": "https://www.tvmaze.com/shows/44458/ted-lasso",
+      "featured": false,
+      "genres": [
+        "Драма",
+        "Комедия",
+        "Спорт"
+      ],
+      "aliases": [
+        "Ted Lasso",
+        "Тед Лассо",
+        "ted lasso"
+      ],
+      "episodes": [
+        {
+          "season": 1,
+          "number": 1,
+          "name": "Pilot",
+          "airdate": "2020-08-14",
+          "runtime": 31
+        },
+        {
+          "season": 1,
+          "number": 2,
+          "name": "Biscuits",
+          "airdate": "2020-08-14",
+          "runtime": 29
+        },
+        {
+          "season": 1,
+          "number": 3,
+          "name": "Trent Crimm: The Independent",
+          "airdate": "2020-08-14",
+          "runtime": 30
+        },
+        {
+          "season": 1,
+          "number": 4,
+          "name": "For the Children",
+          "airdate": "2020-08-21",
+          "runtime": 34
+        },
+        {
+          "season": 1,
+          "number": 5,
+          "name": "Tan Lines",
+          "airdate": "2020-08-28",
+          "runtime": 31
+        },
+        {
+          "season": 1,
+          "number": 6,
+          "name": "Two Aces",
+          "airdate": "2020-09-04",
+          "runtime": 32
+        },
+        {
+          "season": 1,
+          "number": 7,
+          "name": "Make Rebecca Great Again",
+          "airdate": "2020-09-11",
+          "runtime": 32
+        },
+        {
+          "season": 1,
+          "number": 8,
+          "name": "The Diamond Dogs",
+          "airdate": "2020-09-18",
+          "runtime": 30
+        },
+        {
+          "season": 1,
+          "number": 9,
+          "name": "All Apologies",
+          "airdate": "2020-09-25",
+          "runtime": 31
+        },
+        {
+          "season": 1,
+          "number": 10,
+          "name": "The Hope That Kills You",
+          "airdate": "2020-10-02",
+          "runtime": 34
+        },
+        {
+          "season": 2,
+          "number": 1,
+          "name": "Goodbye Earl",
+          "airdate": "2021-07-23",
+          "runtime": 34
+        },
+        {
+          "season": 2,
+          "number": 2,
+          "name": "Lavender",
+          "airdate": "2021-07-30",
+          "runtime": 33
+        },
+        {
+          "season": 2,
+          "number": 3,
+          "name": "Do the Right-est Thing",
+          "airdate": "2021-08-06",
+          "runtime": 36
+        },
+        {
+          "season": 2,
+          "number": 4,
+          "name": "Carol of the Bells",
+          "airdate": "2021-08-13",
+          "runtime": 30
+        },
+        {
+          "season": 2,
+          "number": 5,
+          "name": "Rainbow",
+          "airdate": "2021-08-20",
+          "runtime": 38
+        },
+        {
+          "season": 2,
+          "number": 6,
+          "name": "The Signal",
+          "airdate": "2021-08-27",
+          "runtime": 35
+        },
+        {
+          "season": 2,
+          "number": 7,
+          "name": "Headspace",
+          "airdate": "2021-09-03",
+          "runtime": 35
+        },
+        {
+          "season": 2,
+          "number": 8,
+          "name": "Man City",
+          "airdate": "2021-09-10",
+          "runtime": 45
+        },
+        {
+          "season": 2,
+          "number": 9,
+          "name": "Beard After Hours",
+          "airdate": "2021-09-17",
+          "runtime": 43
+        },
+        {
+          "season": 2,
+          "number": 10,
+          "name": "No Weddings and a Funeral",
+          "airdate": "2021-09-24",
+          "runtime": 46
+        },
+        {
+          "season": 2,
+          "number": 11,
+          "name": "Midnight Train to Royston",
+          "airdate": "2021-10-01",
+          "runtime": 42
+        },
+        {
+          "season": 2,
+          "number": 12,
+          "name": "Inverting the Pyramid of Success",
+          "airdate": "2021-10-08",
+          "runtime": 49
+        },
+        {
+          "season": 3,
+          "number": 1,
+          "name": "Smells Like Mean Spirit",
+          "airdate": "2023-03-15",
+          "runtime": 43
+        },
+        {
+          "season": 3,
+          "number": 2,
+          "name": "(I Don't Want to Go to) Chelsea",
+          "airdate": "2023-03-22",
+          "runtime": 47
+        },
+        {
+          "season": 3,
+          "number": 3,
+          "name": "4-5-1",
+          "airdate": "2023-03-29",
+          "runtime": 47
+        },
+        {
+          "season": 3,
+          "number": 4,
+          "name": "Big Week",
+          "airdate": "2023-04-05",
+          "runtime": 49
+        },
+        {
+          "season": 3,
+          "number": 5,
+          "name": "Signs",
+          "airdate": "2023-04-12",
+          "runtime": 50
+        },
+        {
+          "season": 3,
+          "number": 6,
+          "name": "Sunflowers",
+          "airdate": "2023-04-19",
+          "runtime": 63
+        },
+        {
+          "season": 3,
+          "number": 7,
+          "name": "The Strings That Bind Us",
+          "airdate": "2023-04-26",
+          "runtime": 58
+        },
+        {
+          "season": 3,
+          "number": 8,
+          "name": "We'll Never Have Paris",
+          "airdate": "2023-05-03",
+          "runtime": 54
+        },
+        {
+          "season": 3,
+          "number": 9,
+          "name": "La Locker Room Aux Folles",
+          "airdate": "2023-05-10",
+          "runtime": 44
+        },
+        {
+          "season": 3,
+          "number": 10,
+          "name": "International Break",
+          "airdate": "2023-05-17",
+          "runtime": 64
+        },
+        {
+          "season": 3,
+          "number": 11,
+          "name": "Mom City",
+          "airdate": "2023-05-24",
+          "runtime": 69
+        },
+        {
+          "season": 3,
+          "number": 12,
+          "name": "So Long, Farewell",
+          "airdate": "2023-05-31",
+          "runtime": 75
+        },
+        {
+          "season": 4,
+          "number": 1,
+          "name": "Home",
+          "airdate": "2026-08-05",
+          "runtime": 42
+        },
+        {
+          "season": 4,
+          "number": 2,
+          "name": "Curiouser and Curiouser!",
+          "airdate": "2026-08-12",
+          "runtime": 47
+        },
+        {
+          "season": 4,
+          "number": 3,
+          "name": "Richmond's Got Talent",
+          "airdate": "2026-08-19",
+          "runtime": 46
+        },
+        {
+          "season": 4,
+          "number": 4,
+          "name": "Greyhounds' Day Off",
+          "airdate": "2026-08-26",
+          "runtime": 44
+        },
+        {
+          "season": 4,
+          "number": 5,
+          "name": "Riches of Embarrassment",
+          "airdate": "2026-09-02",
+          "runtime": 48
+        },
+        {
+          "season": 4,
+          "number": 6,
+          "name": "Don't Jump Around Much Anymore",
+          "airdate": "2026-09-09",
+          "runtime": 46
+        },
+        {
+          "season": 4,
+          "number": 7,
+          "name": "Yes & Baby",
+          "airdate": "2026-09-16",
+          "runtime": 41
+        },
+        {
+          "season": 4,
+          "number": 8,
+          "name": "Follow the Anger",
+          "airdate": "2026-09-23",
+          "runtime": 51
+        },
+        {
+          "season": 4,
+          "number": 9,
+          "name": "Mae Rides the Bus",
+          "airdate": "2026-09-30",
+          "runtime": 43
+        },
+        {
+          "season": 4,
+          "number": 10,
+          "name": "Being Alive",
+          "airdate": "2026-10-07",
+          "runtime": 55
+        }
+      ]
+    },
+    {
+      "id": 305,
+      "title": "Чёрное зеркало",
+      "slug": "black-mirror",
+      "summary": "Независимые истории исследуют отношения человека и технологий. Знакомые желания и привычки получают неожиданное продолжение в мирах, которые кажутся почти сегодняшними.",
+      "original_title": "Black Mirror",
+      "year": 2011,
+      "status": "running",
+      "country": "International",
+      "runtime": 62,
+      "age_limit": 18,
+      "rating": 8.4,
+      "image_url": "https://static.tvmaze.com/uploads/images/original_untouched/564/1411764.jpg",
+      "source_url": "https://www.tvmaze.com/shows/305/black-mirror",
+      "featured": false,
+      "genres": [
+        "Драма",
+        "Фантастика",
+        "Триллер"
+      ],
+      "aliases": [
+        "Black Mirror",
+        "Чёрное зеркало",
+        "black mirror"
+      ],
+      "episodes": [
+        {
+          "season": 1,
+          "number": 1,
+          "name": "The National Anthem",
+          "airdate": "2011-12-04",
+          "runtime": 60
+        },
+        {
+          "season": 1,
+          "number": 2,
+          "name": "Fifteen Million Merits",
+          "airdate": "2011-12-11",
+          "runtime": 90
+        },
+        {
+          "season": 1,
+          "number": 3,
+          "name": "The Entire History of You",
+          "airdate": "2011-12-18",
+          "runtime": 60
+        },
+        {
+          "season": 2,
+          "number": 1,
+          "name": "Be Right Back",
+          "airdate": "2013-02-11",
+          "runtime": 60
+        },
+        {
+          "season": 2,
+          "number": 2,
+          "name": "White Bear",
+          "airdate": "2013-02-18",
+          "runtime": 60
+        },
+        {
+          "season": 2,
+          "number": 3,
+          "name": "The Waldo Moment",
+          "airdate": "2013-02-25",
+          "runtime": 60
+        },
+        {
+          "season": 3,
+          "number": 1,
+          "name": "Nosedive",
+          "airdate": "2016-10-21",
+          "runtime": 63
+        },
+        {
+          "season": 3,
+          "number": 2,
+          "name": "Playtest",
+          "airdate": "2016-10-21",
+          "runtime": 57
+        },
+        {
+          "season": 3,
+          "number": 3,
+          "name": "Shut Up and Dance",
+          "airdate": "2016-10-21",
+          "runtime": 52
+        },
+        {
+          "season": 3,
+          "number": 4,
+          "name": "San Junipero",
+          "airdate": "2016-10-21",
+          "runtime": 61
+        },
+        {
+          "season": 3,
+          "number": 5,
+          "name": "Men Against Fire",
+          "airdate": "2016-10-21",
+          "runtime": 60
+        },
+        {
+          "season": 3,
+          "number": 6,
+          "name": "Hated in the Nation",
+          "airdate": "2016-10-21",
+          "runtime": 89
+        },
+        {
+          "season": 4,
+          "number": 1,
+          "name": "USS Callister",
+          "airdate": "2017-12-29",
+          "runtime": 76
+        },
+        {
+          "season": 4,
+          "number": 2,
+          "name": "Arkangel",
+          "airdate": "2017-12-29",
+          "runtime": 52
+        },
+        {
+          "season": 4,
+          "number": 3,
+          "name": "Crocodile",
+          "airdate": "2017-12-29",
+          "runtime": 59
+        },
+        {
+          "season": 4,
+          "number": 4,
+          "name": "Hang the DJ",
+          "airdate": "2017-12-29",
+          "runtime": 52
+        },
+        {
+          "season": 4,
+          "number": 5,
+          "name": "Metalhead",
+          "airdate": "2017-12-29",
+          "runtime": 41
+        },
+        {
+          "season": 4,
+          "number": 6,
+          "name": "Black Museum",
+          "airdate": "2017-12-29",
+          "runtime": 69
+        },
+        {
+          "season": 5,
+          "number": 1,
+          "name": "Striking Vipers",
+          "airdate": "2019-06-05",
+          "runtime": 61
+        },
+        {
+          "season": 5,
+          "number": 2,
+          "name": "Smithereens",
+          "airdate": "2019-06-05",
+          "runtime": 70
+        },
+        {
+          "season": 5,
+          "number": 3,
+          "name": "Rachel, Jack and Ashley, Too",
+          "airdate": "2019-06-05",
+          "runtime": 67
+        },
+        {
+          "season": 6,
+          "number": 1,
+          "name": "Joan Is Awful",
+          "airdate": "2023-06-15",
+          "runtime": 56
+        },
+        {
+          "season": 6,
+          "number": 2,
+          "name": "Loch Henry",
+          "airdate": "2023-06-15",
+          "runtime": 56
+        },
+        {
+          "season": 6,
+          "number": 3,
+          "name": "Beyond the Sea",
+          "airdate": "2023-06-15",
+          "runtime": 80
+        },
+        {
+          "season": 6,
+          "number": 4,
+          "name": "Mazey Day",
+          "airdate": "2023-06-15",
+          "runtime": 42
+        },
+        {
+          "season": 6,
+          "number": 5,
+          "name": "Demon 79",
+          "airdate": "2023-06-15",
+          "runtime": 75
+        },
+        {
+          "season": 7,
+          "number": 1,
+          "name": "Common People",
+          "airdate": "2025-04-10",
+          "runtime": 57
+        },
+        {
+          "season": 7,
+          "number": 2,
+          "name": "Bête Noire",
+          "airdate": "2025-04-10",
+          "runtime": 50
+        },
+        {
+          "season": 7,
+          "number": 3,
+          "name": "Hotel Reverie",
+          "airdate": "2025-04-10",
+          "runtime": 77
+        },
+        {
+          "season": 7,
+          "number": 4,
+          "name": "Plaything",
+          "airdate": "2025-04-10",
+          "runtime": 46
+        },
+        {
+          "season": 7,
+          "number": 5,
+          "name": "Eulogy",
+          "airdate": "2025-04-10",
+          "runtime": 47
+        },
+        {
+          "season": 7,
+          "number": 6,
+          "name": "USS Callister: Into Infinity",
+          "airdate": "2025-04-10",
+          "runtime": 90
+        }
+      ]
+    }
+  ]
+}
