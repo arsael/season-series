@@ -44,7 +44,8 @@ test("public gateway forwards same-origin session and returns HttpOnly cookie", 
         method: "POST",
         headers: {
           Origin: origin,
-          Cookie: "season_session=previous",
+          Cookie: `season_session=${"a".repeat(64)}; platform_session=private`,
+          "oai-authenticated-user-email": "private@example.invalid",
           "Content-Type": "application/json",
         },
         body: "{}",
@@ -59,7 +60,11 @@ test("public gateway forwards same-origin session and returns HttpOnly cookie", 
       forwarded.headers.get("origin"),
       "https://season-series.arsael.workers.dev",
     );
-    assert.equal(forwarded.headers.get("cookie"), "season_session=previous");
+    assert.equal(
+      forwarded.headers.get("cookie"),
+      `season_session=${"a".repeat(64)}`,
+    );
+    assert.equal(forwarded.headers.get("oai-authenticated-user-email"), null);
     assert.match(response.headers.get("set-cookie"), /HttpOnly/);
     assert.equal(response.headers.get("cache-control"), "no-store");
   } finally {

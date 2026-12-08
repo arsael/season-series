@@ -25,8 +25,17 @@ export default {
           },
           { status: 403 },
         );
-      const headers = new Headers(request.headers);
-      headers.delete("host");
+      const headers = new Headers();
+      for (const name of ["content-type", "accept"]) {
+        const value = request.headers.get(name);
+        if (value) headers.set(name, value);
+      }
+      const session = request.headers
+        .get("cookie")
+        ?.split(";")
+        .map((value) => value.trim())
+        .find((value) => /^season_session=[a-f0-9]{64}$/.test(value));
+      if (session) headers.set("cookie", session);
       // The visitor's Origin is checked before the trusted server-to-server hop.
       if (origin) headers.set("origin", upstream);
       const target = new URL(url.pathname + url.search, upstream);
@@ -42,7 +51,11 @@ export default {
             redirect: "manual",
           }),
         );
-        const resultHeaders = new Headers(response.headers);
+        const resultHeaders = new Headers();
+        for (const name of ["content-type", "set-cookie", "x-request-id"]) {
+          const value = response.headers.get(name);
+          if (value) resultHeaders.set(name, value);
+        }
         resultHeaders.set("Cache-Control", "no-store");
         for (const [name, value] of Object.entries(security))
           resultHeaders.set(name, value);

@@ -12,7 +12,7 @@
     "db:migrate": "node scripts/migrate.mjs",
     "db:seed": "node scripts/seed.mjs",
     "test": "node --test --test-concurrency=1 tests/*.test.mjs",
-    "test:coverage": "node --experimental-test-coverage --test-coverage-exclude=\".runtime/**\" --test --test-concurrency=1 tests/*.test.mjs",
+    "test:coverage": "node --experimental-test-coverage --test-coverage-exclude=\".runtime/**\" --test-coverage-exclude=\"tests/**\" --test --test-concurrency=1 tests/*.test.mjs",
     "lint": "eslint .",
     "check": "npm run lint && npm run test:coverage",
     "evidence": "node scripts/collect-evidence.mjs",
