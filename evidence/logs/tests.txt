@@ -1,86 +1,72 @@
-{
-  "started_at": "2026-12-07T08:59:19.108Z",
-  "finished_at": "2026-12-07T08:59:19.854Z",
-  "command": [
-    "node",
-    "--experimental-test-coverage",
-    "--test-coverage-exclude=.runtime/**",
-    "--test-coverage-exclude=tests/**",
-    "--test",
-    "--test-concurrency=1",
-    "tests/security.test.mjs",
-    "tests/integration.test.mjs",
-    "tests/gateway.test.mjs"
-  ],
-  "exit_code": 0
-}
+> season-series-practice@1.0.0 test:coverage
+> node --experimental-test-coverage --test-coverage-exclude=".runtime/**" --test-coverage-exclude="tests/**" --test --test-concurrency=1 tests/*.test.mjs
 
-✔ public gateway rejects foreign-origin writes before contacting backend (10.8705ms)
-✔ public gateway forwards same-origin session and returns HttpOnly cookie (0.509333ms)
-✔ public gateway preserves query parameters and read responses (0.625958ms)
-✔ public gateway sanitizes upstream connection failures (0.192708ms)
-✔ static delivery has CSP, ETag and a bodyless HEAD (0.222166ms)
-✔ cached JPEG is delivered as binary and unknown assets return 404 (1.369167ms)
-✔ health confirms PostgreSQL and a restricted runtime role (319.188166ms)
-✔ public catalogue contains actual seeded series (2.310667ms)
-✔ search resolves both Russian and original names (4.005792ms)
-✔ filters combine genre, year and rating (2.75125ms)
-✔ SQL injection search is a literal value and cannot destroy tables (2.336375ms)
-✔ SQL wildcard search does not unexpectedly match every title (1.835792ms)
-✔ pagination has stable disjoint boundaries (3.091167ms)
-✔ detail includes seasons and episodes in their actual order (0.089334ms)
-✔ unknown series returns a controlled 404 (1.542375ms)
-✔ invalid pagination returns a controlled 400 (1.286584ms)
-✔ unauthenticated personal writes return 401 (0.912791ms)
-✔ login sets HttpOnly and SameSite cookie (9.187833ms)
-✔ incorrect password does not create a session (9.107292ms)
-✔ registration creates a viewer and prevents duplicate email (17.88475ms)
-✔ registration validates email and password length (1.224375ms)
-✔ origin mismatch is rejected before a database mutation (0.99475ms)
-✔ add and update personal collection are persisted (5.728333ms)
-✔ upsert does not duplicate a collection entry (3.133209ms)
-✔ progress update and private note survive a subsequent read (2.971208ms)
-✔ second user and anonymous visitors cannot read first user private data (3.170292ms)
-✔ second user cannot mutate the first users entry by sending an actor id (6.706041ms)
-✔ progress beyond the episode count is rejected by PostgreSQL and rolled back (4.653291ms)
-✔ completed state fills progress using the database trigger (1.551625ms)
-✔ notes exceeding the limit are rejected (1.286375ms)
-✔ unknown collection status is rejected (1.386833ms)
-✔ foreign key prevents adding a nonexistent series (1.86675ms)
-✔ reaction is unique and can be changed or removed (9.329583ms)
-✔ concurrent identical reactions cannot create duplicate rows (14.381ms)
-✔ viewer cannot open editor endpoints (1.191667ms)
-✔ editor can update a card and public read reflects it (4.253417ms)
-✔ database RLS is enabled and forced for both private tables (0.532542ms)
-✔ runtime role cannot read audit trail or create tables (1.080125ms)
-✔ row-level security rejects direct cross-user insert even outside the API (2.20325ms)
-✔ database trigger writes a minimal audit event without note contents (0.273875ms)
-✔ collection statistics only describe the signed-in user (1.694042ms)
-✔ remove only affects the current users collection (4.61075ms)
-✔ logout invalidates the session token (12.657708ms)
-✔ unknown API methods return a JSON 404 (0.906084ms)
-✔ password is salted, can be verified and rejects a different password (31.409334ms)
-✔ tokens use 256 random bits and only their hash is persisted (0.457583ms)
-✔ integer rejects invalid input null (0.297084ms)
-✔ integer rejects invalid input true (0.038791ms)
-✔ integer rejects invalid input {} (0.035834ms)
-✔ integer rejects invalid input [] (0.0265ms)
-✔ integer rejects invalid input [2] (0.034166ms)
-✔ integer rejects invalid input "" (0.042708ms)
-✔ integer rejects invalid input " " (0.051959ms)
-✔ integer rejects invalid input undefined (0.045416ms)
-✔ integer rejects invalid input "1.5" (0.022458ms)
-✔ integer rejects invalid input -1 (0.026125ms)
-✔ integer rejects invalid input null (0.019708ms)
-✔ integer rejects invalid input null (0.027625ms)
-✔ integer accepts a bounded number or its unambiguous string representation (0.033458ms)
-✔ text has explicit type and length limits (0.065125ms)
-✔ cookie parsing does not require browser APIs (0.429125ms)
-✔ SQL wildcard characters are treated as literal search characters (0.077625ms)
-✔ catalog filter parameterizes untrusted search and genre values (0.1285ms)
-✔ unknown sort cannot become a SQL expression (0.04125ms)
-✔ private collection requires a session (0.036833ms)
-✔ page size is bounded (0.032667ms)
+✔ public gateway rejects foreign-origin writes before contacting backend (11.709291ms)
+✔ public gateway forwards same-origin session and returns HttpOnly cookie (0.536291ms)
+✔ public gateway preserves query parameters and read responses (0.663333ms)
+✔ public gateway sanitizes upstream connection failures (0.259292ms)
+✔ static delivery has CSP, ETag and a bodyless HEAD (0.322792ms)
+✔ cached JPEG is delivered as binary and unknown assets return 404 (1.322833ms)
+✔ health confirms PostgreSQL and a restricted runtime role (376.28975ms)
+✔ public catalogue contains actual seeded series (2.1395ms)
+✔ search resolves both Russian and original names (3.134208ms)
+✔ filters combine genre, year and rating (1.732375ms)
+✔ SQL injection search is a literal value and cannot destroy tables (1.744958ms)
+✔ SQL wildcard search does not unexpectedly match every title (1.368875ms)
+✔ pagination has stable disjoint boundaries (2.597584ms)
+✔ detail includes seasons and episodes in their actual order (0.086083ms)
+✔ unknown series returns a controlled 404 (1.538791ms)
+✔ invalid pagination returns a controlled 400 (1.004ms)
+✔ unauthenticated personal writes return 401 (0.809958ms)
+✔ login sets HttpOnly and SameSite cookie (9.027459ms)
+✔ incorrect password does not create a session (8.832709ms)
+✔ registration creates a viewer and prevents duplicate email (16.486542ms)
+✔ registration validates email and password length (1.096083ms)
+✔ origin mismatch is rejected before a database mutation (0.897166ms)
+✔ add and update personal collection are persisted (5.017917ms)
+✔ upsert does not duplicate a collection entry (3.020792ms)
+✔ progress update and private note survive a subsequent read (2.922667ms)
+✔ second user and anonymous visitors cannot read first user private data (2.696958ms)
+✔ second user cannot mutate the first users entry by sending an actor id (5.107833ms)
+✔ progress beyond the episode count is rejected by PostgreSQL and rolled back (4.109458ms)
+✔ completed state fills progress using the database trigger (1.347208ms)
+✔ notes exceeding the limit are rejected (0.964542ms)
+✔ unknown collection status is rejected (1.055792ms)
+✔ foreign key prevents adding a nonexistent series (1.237917ms)
+✔ reaction is unique and can be changed or removed (7.702417ms)
+✔ concurrent identical reactions cannot create duplicate rows (12.147875ms)
+✔ viewer cannot open editor endpoints (0.934917ms)
+✔ editor can update a card and public read reflects it (3.52675ms)
+✔ database RLS is enabled and forced for both private tables (0.41025ms)
+✔ runtime role cannot read audit trail or create tables (1.004875ms)
+✔ row-level security rejects direct cross-user insert even outside the API (1.79225ms)
+✔ database trigger writes a minimal audit event without note contents (0.213583ms)
+✔ collection statistics only describe the signed-in user (1.310667ms)
+✔ remove only affects the current users collection (3.853625ms)
+✔ logout invalidates the session token (11.318458ms)
+✔ unknown API methods return a JSON 404 (0.715458ms)
+✔ password is salted, can be verified and rejects a different password (31.348708ms)
+✔ tokens use 256 random bits and only their hash is persisted (0.496166ms)
+✔ integer rejects invalid input null (0.210625ms)
+✔ integer rejects invalid input true (0.029041ms)
+✔ integer rejects invalid input {} (0.028916ms)
+✔ integer rejects invalid input [] (0.022542ms)
+✔ integer rejects invalid input [2] (0.0285ms)
+✔ integer rejects invalid input "" (0.039833ms)
+✔ integer rejects invalid input " " (0.050458ms)
+✔ integer rejects invalid input undefined (0.031667ms)
+✔ integer rejects invalid input "1.5" (0.022167ms)
+✔ integer rejects invalid input -1 (0.025042ms)
+✔ integer rejects invalid input null (0.020708ms)
+✔ integer rejects invalid input null (0.023833ms)
+✔ integer accepts a bounded number or its unambiguous string representation (0.069334ms)
+✔ text has explicit type and length limits (0.067166ms)
+✔ cookie parsing does not require browser APIs (0.383458ms)
+✔ SQL wildcard characters are treated as literal search characters (0.054875ms)
+✔ catalog filter parameterizes untrusted search and genre values (0.098209ms)
+✔ unknown sort cannot become a SQL expression (0.032625ms)
+✔ private collection requires a session (0.029958ms)
+✔ page size is bounded (0.02825ms)
 ℹ tests 66
 ℹ suites 0
 ℹ pass 66
@@ -88,7 +74,7 @@
 ℹ cancelled 0
 ℹ skipped 0
 ℹ todo 0
-ℹ duration_ms 697.032208
+ℹ duration_ms 742.525
 ℹ start of coverage report
 ℹ ---------------------------------------------------------------------------------------------------------
 ℹ file                         | line % | branch % | funcs % | uncovered lines
@@ -107,8 +93,8 @@
 ℹ  catalog.mjs                 |  95.68 |    88.24 |  100.00 | 53-56 70-71
 ℹ  database.mjs                | 100.00 |    95.00 |  100.00 | 
 ℹ  security.mjs                | 100.00 |    93.75 |  100.00 | 
-ℹ  site-worker.mjs             | 100.00 |   100.00 |  100.00 | 
+ℹ  site-worker.mjs             | 100.00 |    97.67 |  100.00 | 
 ℹ ---------------------------------------------------------------------------------------------------------
-ℹ all files                    |  94.47 |    89.60 |   91.67 | 
+ℹ all files                    |  94.55 |    89.72 |   91.94 | 
 ℹ ---------------------------------------------------------------------------------------------------------
 ℹ end of coverage report

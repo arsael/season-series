@@ -52,7 +52,7 @@ npm run db:backup
 
 ## Документация и примеры
 
-[Архитектура](docs/ARCHITECTURE.md), [модели БД](docs/DATABASE.md), [Use Case](docs/USE_CASES.md), [API](docs/API.md), [отладка](docs/DEBUGGING.md), [инспектирование](docs/CODE_REVIEW.md), [тестирование](docs/TESTING.md), [деплой](docs/DEPLOYMENT.md). Реальные журналы, снимки экранов и [asciinema до двух минут](evidence/demo.cast) находятся в `evidence/`. [Открыть запись в браузере](https://retired.invalid/demo/). 
+[Архитектура](docs/ARCHITECTURE.md), [модели БД](docs/DATABASE.md), [Use Case](docs/USE_CASES.md), [API](docs/API.md), [отладка](docs/DEBUGGING.md), [инспектирование](docs/CODE_REVIEW.md), [тестирование](docs/TESTING.md), [безопасность](docs/SECURITY.md), [деплой](docs/DEPLOYMENT.md). Реальные журналы, снимки экранов и [запись asciinema](evidence/demo.cast) перечислены в [evidence](evidence/README.md). [Открыть запись в браузере](https://retired.invalid/demo/).
 
 ## Качество
 
