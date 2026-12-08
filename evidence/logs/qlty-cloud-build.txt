@@ -1,0 +1,122 @@
+qlty-runner 0.1.0 linux-x64 (unknown unknown)
+================================================================
+Workflow: Analyze Branch Workflow
+Started: 2026-12-07T11:34:34.[REDACTED]+00:00
+================================================================
+→ Install Qlty CLI
+  | ERR /opt/runner/actions/install-qlty:196: DeprecationWarning: Python 3.14 will, by default, filter extracted tar archives and reject files or modify their metadata. Use the filter argument to control this behavior.
+  | ERR   tar.extractall(temp_dir)
+  | Installing Qlty CLI...
+  | Detected platform: x86_64-unknown-linux-gnu
+  | Downloading Qlty CLI from https://qlty-releases.s3.amazonaws.com/qlty/pre-release/qlty-x86_64-unknown-linux-gnu.tar.xz...
+  | Verifying archive authenticity...
+  | ✓ Archive verification successful
+  | Extracting archive...
+  | ✓ Qlty CLI installed to /home/runner/.qlty/bin/qlty
+  | Verifying installation...
+  | 2026-12-07T11:34:39Z INFO [T1] qlty (8.2 MB): Executing command: qlty version --no-upgrade-check
+  | qlty 0.677.0 linux-x64 (a72102a 2026-12-02)
+  | 2026-12-07T11:34:39Z INFO [T1] qlty (8.2 MB): Command executed successfully in 0.01s: qlty version --no-upgrade-check
+  | 
+  | ✓ Qlty CLI installed successfully
+  | ✓ Added /home/runner/.qlty/bin to PATH for subsequent steps
+✓ Install Qlty CLI completed in 5.2s
+→ Checkout code
+  | ERR From https://github.com/arsael/season-series
+  | ERR  * [new branch]      main       -> origin/main
+  | ERR Switched to a new branch 'main'
+  | branch 'main' set up to track 'origin/main'.
+  | Initializing Git repository...
+  | No credentials provided, using public access...
+  | ✓ Git initialization complete
+  | Fetching from remote...
+  | Fetching branch: main
+  | Checking out: git checkout main
+  | git rev-parse HEAD is: 466235ce981ba6c3587d08bbeae0b8f0db401314
+  | Recursively updating submodules...
+  | ✓ Submodules recursively updated
+  | ✓ Checkout complete
+✓ Checkout code completed in 0.3s
+○ Download config from S3 skipped (condition not met: if: ${{ vars.settings.qlty.configUrl }})
+→ Initialize config
+  | Configuration already exists at .qlty/qlty.toml
+  | ✓ Configuration check complete
+✓ Initialize config completed in 0.0s
+→ Fetch sources
+  | 2026-12-07T11:34:39Z INFO [T1] qlty (8.2 MB): Executing command: qlty sources fetch
+  | 2026-12-07T11:34:39Z INFO [T1] qlty (8.2 MB): Command executed successfully in 0.07s: qlty sources fetch
+✓ Fetch sources completed in 0.2s
+→ Validate config
+  | 2026-12-07T11:34:40Z INFO [T1] qlty (8.2 MB): Executing command: qlty config validate
+  | 2026-12-07T11:34:40Z WARN [T1] qlty_config::config (8.3 MB): No default source defined in qlty.toml.
+  | 2026-12-07T11:34:40Z INFO [T1] qlty (8.2 MB): Command executed successfully in 0.01s: qlty config validate
+✓ Validate config completed in 0.0s
+→ Install tools
+  | ERR ✔ No issues
+  | ERR 
+  | Installing analysis tools...
+  | Note: No upstream branch specified, will install tools for all files
+  | Running: qlty check --install-only --skip-source-fetch --all
+  | 2026-12-07T11:34:40Z INFO [T1] qlty (8.2 MB): Executing command: qlty check --install-only --skip-source-fetch --all
+  | 2026-12-07T11:34:40Z WARN [T1] qlty_config::config (8.3 MB): No default source defined in qlty.toml.
+  | 2026-12-07T11:34:40Z INFO [T1] qlty_check::planner (8.4 MB): Found 4 CPUs, setting max threads to 4
+  | 2026-12-07T11:34:40Z INFO [T1] qlty_check::planner (8.4 MB): Planned 0 invocations (0 cache hits) in 0.02s
+  | 2026-12-07T11:34:40Z INFO [T1] qlty_check::executor (8.4 MB): All 0 install tasks ran in 0.00s
+  | 2026-12-07T11:34:40Z INFO [T1] qlty_check::processor (8.4 MB): Processed 0 issue results in 0.00s
+  | 2026-12-07T11:34:40Z INFO [T1] qlty (8.3 MB): Command executed successfully in 0.05s: qlty check --install-only --skip-source-fetch --all
+  | 
+  | ✓ Analysis tools installed successfully
+✓ Install tools completed in 0.1s
+→ Cleanup git credentials
+  | ✓ Local git config cleaned
+  | ✓ GIT_SSH_COMMAND unset
+  | ✓ Credentials cleanup complete
+✓ Cleanup git credentials completed in 0.1s
+→ Run build
+  | 2026-12-07T11:34:40Z INFO [T1] qlty (8.2 MB): Executing command: qlty build
+  | 2026-12-07T11:34:40Z WARN [T1] qlty_config::config (8.3 MB): No default source defined in qlty.toml.
+  | 2026-12-07T11:34:40Z INFO [T1] qlty::commands::build (8.3 MB): Starting build: 01a25047-fc95-7517-88ee-5123420a7429
+  | 2026-12-07T11:34:40Z INFO [T1] qlty::commands::build (8.3 MB): Identifying workspace files...
+  | 2026-12-07T11:34:40Z INFO [T9] qlty::commands::build (8.8 MB): Checking structure of 41 files... 
+  | 2026-12-07T11:34:40Z INFO [T10] qlty::commands::build (8.8 MB): Computing metrics for 41 files...
+  | 2026-12-07T11:34:40Z INFO [T8] qlty::commands::build (8.8 MB): Looking for duplication across all files... 
+  | 2026-12-07T11:34:40Z INFO [T11] qlty::commands::build (8.8 MB): Running plugins...
+  | 2026-12-07T11:34:40Z WARN [T11] qlty_config::config (9.1 MB): No default source defined in qlty.toml.
+  | 2026-12-07T11:34:40Z INFO [T11] qlty_check::planner (9.2 MB): Found 4 CPUs, setting max threads to 4
+  | 2026-12-07T11:34:40Z INFO [T11] qlty_check::planner (9.2 MB): Planned 0 invocations (0 cache hits) in 0.01s
+  | 2026-12-07T11:34:41Z INFO [T11] qlty_check::executor (12.8 MB): All 0 install tasks ran in 1.49s
+  | 2026-12-07T11:34:41Z INFO [T11] qlty_check::executor (12.8 MB): No invocations to run, skipping all runtimes.
+  | 2026-12-07T11:34:41Z INFO [T11] qlty_check::executor (12.8 MB): Executed 0 invocations in 0.00s
+  | 2026-12-07T11:34:41Z INFO [T11] qlty_check::processor (12.8 MB): Processed 0 issue results in 0.00s
+  | 2026-12-07T11:34:41Z INFO [T1] qlty::commands::build (9.0 MB): Reporting 12 issues...
+  | 2026-12-07T11:34:41Z INFO [T1] qlty::commands::build (9.0 MB): Reporting 47 stats...
+  | 2026-12-07T11:34:41Z INFO [T1] qlty::export::analysis (9.1 MB): Exporting analysis to: .qlty/builds/01a25047-fc95-7517-88ee-5123420a7429
+  | 2026-12-07T11:34:41Z INFO [T1] qlty (8.5 MB): Command executed successfully in 1.54s: qlty build
+  | Running Qlty build...
+  | Final build command: qlty build
+  | Note: Copied logs to .qlty directory
+  | ✓ Qlty build completed successfully
+✓ Run build completed in 1.6s
+→ Generate results archive
+  | Creating archive of .qlty...
+  | Excluding patterns: bin/*, cache/*, plugin_cachedir/*
+  | Archive created: /tmp/qlty-results-01a25047-fc95-7517-88ee-5123420a7429.zip
+  | Archive size: 0.01 MB
+  | ✓ Archive created successfully
+✓ Generate results archive completed in 0.1s
+→ Upload results artifact
+  | Uploading artifact 'qlty-results-01a25047-fc95-7517-88ee-5123420a7429.zip' to S3...
+  |   Source: /tmp/qlty-results-01a25047-fc95-7517-88ee-5123420a7429.zip
+  |   Destination: s3://production.analysis/year=2026/month=12/day=07/project=2ee4d2c6-ac14-41c5-b73b-492bc69fb9ad/build=01a25047-fc95-7517-88ee-5123420a7429/qlty-results-01a25047-fc95-7517-88ee-5123420a7429.zip
+  | Completed 13.5 KiB/13.5 KiB (174.9 KiB/s) with 1 file(s) remaining
+  | upload: ../../../../tmp/qlty-results-01a25047-fc95-7517-88ee-5123420a7429.zip to s3://production.analysis/year=2026/month=12/day=07/project=2ee4d2c6-ac14-41c5-b73b-492bc69fb9ad/build=01a25047-fc95-7517-88ee-5123420a7429/qlty-results-01a25047-fc95-7517-88ee-5123420a7429.zip
+  | 
+  | ✓ Artifact uploaded successfully to s3://production.analysis/year=2026/month=12/day=07/project=2ee4d2c6-ac14-41c5-b73b-492bc69fb9ad/build=01a25047-fc95-7517-88ee-5123420a7429/qlty-results-01a25047-fc95-7517-88ee-5123420a7429.zip
+✓ Upload results artifact completed in 1.0s
+================================================================
+✓ WORKFLOW COMPLETED SUCCESSFULLY
+================================================================
+Duration: 8.7s
+Steps: 10 passed, 1 skipped
+Finished: 2026-12-07T11:34:42.[REDACTED]+00:00
+================================================================

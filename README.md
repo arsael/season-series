@@ -56,7 +56,7 @@ npm run db:backup
 
 ## Качество
 
-**Qlty Cloud: Maintainability A**, 12 замечаний, technical debt ratio 2,05%, duplication 0,0%. [Результат анализа](https://qlty.sh/gh/arsael/projects/season-series). Это внешний рейтинг сопровождаемости; результаты ESLint, интеграционных тестов и измеренного покрытия проверяются отдельно в CI.
+**Qlty Cloud: Maintainability A**, 12 замечаний, technical debt ratio 2,10%, duplication 0,0%. [Результат анализа](https://qlty.sh/gh/arsael/projects/season-series). Это внешний рейтинг сопровождаемости; результаты ESLint, интеграционных тестов и измеренного покрытия проверяются отдельно в CI.
 
 Код распространяется под MIT. Источник метаданных и постеров — [TVmaze](https://www.tvmaze.com/api); данные TVmaze — CC BY-SA 4.0, изображения сохраняют права владельцев. Источники и условия перечислены в [THIRD_PARTY.md](THIRD_PARTY.md).
 
