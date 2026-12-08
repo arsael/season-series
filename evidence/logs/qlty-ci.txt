@@ -1,0 +1,153 @@
+﻿2026-12-08T15:00:25.6414614Z Current runner version: '2.338.2'
+2026-12-08T15:00:25.6440154Z ##[group]Runner Image Provisioner
+2026-12-08T15:00:25.6441006Z Hosted Compute Agent
+2026-12-08T15:00:25.6441647Z Version: 20261111.635
+2026-12-08T15:00:25.6442327Z Commit: b8a594ea514ff44cadb5342986c68b1eac6e22ed
+2026-12-08T15:00:25.6443019Z Build Date: 2026-11-11T01:49:01Z
+2026-12-08T15:00:25.6443791Z Worker ID: {c814510c-c3bd-4739-90b2-bc59dd11c718}
+2026-12-08T15:00:25.6444489Z Region: westus2
+2026-12-08T15:00:25.6445053Z Cloud: Azure
+2026-12-08T15:00:25.6445592Z ##[endgroup]
+2026-12-08T15:00:25.6447012Z ##[group]Operating System
+2026-12-08T15:00:25.6447754Z Ubuntu
+2026-12-08T15:00:25.6448261Z 26.04.1
+2026-12-08T15:00:25.6448928Z LTS
+2026-12-08T15:00:25.6449508Z ##[endgroup]
+2026-12-08T15:00:25.6450077Z ##[group]Runner Image
+2026-12-08T15:00:25.6450753Z Image: ubuntu-26.04
+2026-12-08T15:00:25.6451313Z Version: 20261129.15.1
+2026-12-08T15:00:25.6452605Z Included Software: https://github.com/actions/runner-images/blob/ubuntu26/20261129.15/images/ubuntu/Ubuntu2604-Readme.md
+2026-12-08T15:00:25.6454132Z Image Release: https://github.com/actions/runner-images/releases/tag/ubuntu26%2F20261129.15
+2026-12-08T15:00:25.6455177Z ##[endgroup]
+2026-12-08T15:00:25.6456256Z ##[group]GITHUB_TOKEN Permissions
+2026-12-08T15:00:25.6458286Z Contents: read
+2026-12-08T15:00:25.6459118Z Metadata: read
+2026-12-08T15:00:25.6460078Z ##[endgroup]
+2026-12-08T15:00:25.6462289Z Secret source: Actions
+2026-12-08T15:00:25.6463205Z Cache mode: write
+2026-12-08T15:00:25.6463977Z Prepare workflow directory
+2026-12-08T15:00:25.6933522Z Prepare all required actions
+2026-12-08T15:00:25.7003400Z Getting action download info
+2026-12-08T15:00:26.0613744Z Download action repository 'actions/checkout@v4' (SHA:11d5960a326750d5838078e36cf38b85af677262)
+2026-12-08T15:00:26.1744973Z Download action repository 'qltysh/qlty-action@v2.7.0' (SHA:0ff2178667bf8eb28ed0013a7ef54857a24d4056)
+2026-12-08T15:00:27.0021118Z Complete job name: quality
+2026-12-08T15:00:27.1109113Z ##[group]Run actions/checkout@v4
+2026-12-08T15:00:27.1110699Z with:
+2026-12-08T15:00:27.1111660Z   repository: arsael/season-series
+2026-12-08T15:00:27.1121229Z   token: ***
+2026-12-08T15:00:27.1122179Z   ssh-strict: true
+2026-12-08T15:00:27.1123145Z   ssh-user: git
+2026-12-08T15:00:27.1124125Z   persist-credentials: true
+2026-12-08T15:00:27.1125212Z   clean: true
+2026-12-08T15:00:27.1126181Z   sparse-checkout-cone-mode: true
+2026-12-08T15:00:27.1127341Z   fetch-depth: 1
+2026-12-08T15:00:27.1128284Z   fetch-tags: false
+2026-12-08T15:00:27.1129383Z   show-progress: true
+2026-12-08T15:00:27.1130374Z   lfs: false
+2026-12-08T15:00:27.1131295Z   submodules: false
+2026-12-08T15:00:27.1132287Z   set-safe-directory: true
+2026-12-08T15:00:27.1133413Z   allow-unsafe-pr-checkout: false
+2026-12-08T15:00:27.1134840Z env:
+2026-12-08T15:00:27.1135730Z   QLTY_TELEMETRY: off
+2026-12-08T15:00:27.1136860Z ##[endgroup]
+2026-12-08T15:00:27.3970046Z Syncing repository: arsael/season-series
+2026-12-08T15:00:27.3975712Z ##[group]Getting Git version info
+2026-12-08T15:00:27.3978892Z Working directory is '/home/runner/work/season-series/season-series'
+2026-12-08T15:00:27.3983648Z [command]/usr/bin/git version
+2026-12-08T15:00:27.3985851Z git version 2.56.1
+2026-12-08T15:00:27.3993372Z ##[endgroup]
+2026-12-08T15:00:27.4003857Z Temporarily overriding HOME='/home/runner/work/_temp/5a22cf9e-d909-4f83-91b8-6ed18baf8ffd' before making global git config changes
+2026-12-08T15:00:27.4008834Z Adding repository directory to the temporary git global config as a safe directory
+2026-12-08T15:00:27.4013686Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/season-series/season-series
+2026-12-08T15:00:27.4076474Z Deleting the contents of '/home/runner/work/season-series/season-series'
+2026-12-08T15:00:27.4081830Z ##[group]Initializing the repository
+2026-12-08T15:00:27.4086196Z [command]/usr/bin/git init /home/runner/work/season-series/season-series
+2026-12-08T15:00:27.4192282Z hint: Using 'master' as the name for the initial branch. This default branch name
+2026-12-08T15:00:27.4195580Z hint: will change to "main" in Git 3.0. To configure the initial branch name
+2026-12-08T15:00:27.4198767Z hint: to use in all of your new repositories, which will suppress this warning,
+2026-12-08T15:00:27.4203138Z hint: call:
+2026-12-08T15:00:27.4204838Z hint:
+2026-12-08T15:00:27.4206930Z hint: 	git config --global init.defaultBranch <name>
+2026-12-08T15:00:27.4209596Z hint:
+2026-12-08T15:00:27.4211822Z hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+2026-12-08T15:00:27.4214998Z hint: 'development'. The just-created branch can be renamed via this command:
+2026-12-08T15:00:27.4217323Z hint:
+2026-12-08T15:00:27.4218979Z hint: 	git branch -m <name>
+2026-12-08T15:00:27.4220390Z hint:
+2026-12-08T15:00:27.4222124Z hint: Disable this message with "git config set advice.defaultBranchName false"
+2026-12-08T15:00:27.4226026Z Initialized empty Git repository in /home/runner/work/season-series/season-series/.git/
+2026-12-08T15:00:27.4232631Z [command]/usr/bin/git remote add origin https://github.com/arsael/season-series
+2026-12-08T15:00:27.4274718Z ##[endgroup]
+2026-12-08T15:00:27.4276850Z ##[group]Disabling automatic garbage collection
+2026-12-08T15:00:27.4279968Z [command]/usr/bin/git config --local gc.auto 0
+2026-12-08T15:00:27.4319365Z ##[endgroup]
+2026-12-08T15:00:27.4321348Z ##[group]Setting up auth
+2026-12-08T15:00:27.4326518Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+2026-12-08T15:00:27.4365424Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+2026-12-08T15:00:27.4888679Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+2026-12-08T15:00:27.4956149Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+2026-12-08T15:00:27.5261905Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+2026-12-08T15:00:27.5299226Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+2026-12-08T15:00:27.5581185Z [command]/usr/bin/git config --local http.https://github.com/.extraheader AUTHORIZATION: basic ***
+2026-12-08T15:00:27.5625502Z ##[endgroup]
+2026-12-08T15:00:27.5629260Z ##[group]Fetching the repository
+2026-12-08T15:00:27.5639480Z [command]/usr/bin/git -c protocol.version=2 fetch --no-tags --prune --no-recurse-submodules --depth=1 origin +6bd340bdcb26050a937ff79fb34704c85a7d81a3:refs/remotes/origin/main
+2026-12-08T15:00:27.9389673Z From https://github.com/arsael/season-series
+2026-12-08T15:00:27.9393745Z  * [new ref]         6bd340bdcb26050a937ff79fb34704c85a7d81a3 -> origin/main
+2026-12-08T15:00:27.9402712Z ##[endgroup]
+2026-12-08T15:00:27.9406654Z ##[group]Determining the checkout info
+2026-12-08T15:00:27.9411647Z ##[endgroup]
+2026-12-08T15:00:27.9413939Z [command]/usr/bin/git sparse-checkout disable
+2026-12-08T15:00:27.9474038Z [command]/usr/bin/git config --local --unset-all extensions.worktreeConfig
+2026-12-08T15:00:27.9517042Z ##[group]Checking out the ref
+2026-12-08T15:00:27.9520580Z [command]/usr/bin/git checkout --progress --force -B main refs/remotes/origin/main
+2026-12-08T15:00:27.9723743Z Switched to a new branch 'main'
+2026-12-08T15:00:27.9730894Z branch 'main' set up to track 'origin/main'.
+2026-12-08T15:00:27.9739493Z ##[endgroup]
+2026-12-08T15:00:27.9788375Z [command]/usr/bin/git log -1 --format=%H
+2026-12-08T15:00:27.9816624Z 6bd340bdcb26050a937ff79fb34704c85a7d81a3
+2026-12-08T15:00:28.0109455Z ##[group]Run qltysh/qlty-action/install@v2.7.0
+2026-12-08T15:00:28.0110803Z with:
+2026-12-08T15:00:28.0119781Z   github-token: ***
+2026-12-08T15:00:28.0120699Z env:
+2026-12-08T15:00:28.0121545Z   QLTY_TELEMETRY: off
+2026-12-08T15:00:28.0122480Z ##[endgroup]
+2026-12-08T15:00:29.0798303Z Attempting to verify the Qlty CLI's Sigstore attestation...
+2026-12-08T15:00:30.7442066Z [command]/usr/bin/gh attestation verify /home/runner/work/_temp/93a8446b-3126-4f6b-af2d-2127860756ec --owner qltysh --hostname github.com
+2026-12-08T15:00:35.3350091Z Attestation verified successfully
+2026-12-08T15:00:35.3440378Z [command]/usr/bin/tar x --warning=no-unknown-keyword --overwrite -C /home/runner/work/_temp/900467de-0b01-4742-ae37-fa2d649faa17 -f /home/runner/work/_temp/93a8446b-3126-4f6b-af2d-2127860756ec
+2026-12-08T15:00:35.9933120Z Qlty CLI installed successfully: qlty
+2026-12-08T15:00:36.0156383Z ##[group]Run qlty smells --all --no-upgrade-check --sarif > /tmp/season-smells.json
+2026-12-08T15:00:36.0157067Z qlty smells --all --no-upgrade-check --sarif > /tmp/season-smells.json
+2026-12-08T15:00:36.0157519Z node --input-type=module - <<'JS'
+2026-12-08T15:00:36.0157811Z import fs from 'node:fs';
+2026-12-08T15:00:36.0158228Z const report = JSON.parse(fs.readFileSync('/tmp/season-smells.json', 'utf8'));
+2026-12-08T15:00:36.0159106Z const findings = report.runs.flatMap(run => run.results || []);
+2026-12-08T15:00:36.0159556Z console.log(`Qlty: ${findings.length} code smells`);
+2026-12-08T15:00:36.0159916Z if (findings.length) process.exit(1);
+2026-12-08T15:00:36.0160196Z JS
+2026-12-08T15:00:36.0199919Z shell: /usr/bin/bash -e {0}
+2026-12-08T15:00:36.0200206Z env:
+2026-12-08T15:00:36.0200429Z   QLTY_TELEMETRY: off
+2026-12-08T15:00:36.0200649Z ##[endgroup]
+2026-12-08T15:00:36.0445629Z      [0/3] 🔍  Analyzing all targets... 0.01s
+2026-12-08T15:00:36.8263943Z      [1/3] 👀  Checking structure of 43 files...  0.78s
+2026-12-08T15:00:36.9279971Z      [2/3] 🤔  Looking for duplication across 43 files...  0.10s
+2026-12-08T15:00:37.1202466Z Qlty: 0 code smells
+2026-12-08T15:00:37.1259245Z      [3/3] ✨  Reporting...  
+2026-12-08T15:00:37.1386956Z Post job cleanup.
+2026-12-08T15:00:37.2311630Z [command]/usr/bin/git version
+2026-12-08T15:00:37.2358617Z git version 2.56.1
+2026-12-08T15:00:37.2403896Z Temporarily overriding HOME='/home/runner/work/_temp/4ff4893b-a1e8-4ba5-9e25-5c055f8f3826' before making global git config changes
+2026-12-08T15:00:37.2404954Z Adding repository directory to the temporary git global config as a safe directory
+2026-12-08T15:00:37.2410215Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/season-series/season-series
+2026-12-08T15:00:37.2454203Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+2026-12-08T15:00:37.2492527Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+2026-12-08T15:00:37.2809689Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+2026-12-08T15:00:37.2838988Z http.https://github.com/.extraheader
+2026-12-08T15:00:37.2851658Z [command]/usr/bin/git config --local --unset-all http.https://github.com/.extraheader
+2026-12-08T15:00:37.2912964Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+2026-12-08T15:00:37.3237113Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+2026-12-08T15:00:37.3319919Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+2026-12-08T15:00:37.3800128Z Cleaning up orphan processes
+2026-12-08T15:00:37.4188079Z ##[warning]Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: actions/checkout@v4. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/

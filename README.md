@@ -56,6 +56,6 @@ npm run db:backup
 
 ## Качество
 
-**Qlty Cloud: Maintainability A**. После рефакторинга локальный анализ Qlty не обнаруживает замечаний сложности и дублирования. [Результат анализа](https://qlty.sh/gh/arsael/projects/season-series). Это внешний рейтинг сопровождаемости; результаты ESLint, интеграционных тестов и измеренного покрытия проверяются отдельно в CI.
+**Qlty Cloud: Maintainability A**. После рефакторинга Qlty CLI и независимая [проверка CI](https://github.com/arsael/season-series/actions/runs/48088177684) не обнаруживают замечаний сложности и дублирования: **0 code smells**. [Результат анализа](https://qlty.sh/gh/arsael/projects/season-series). Это внешний рейтинг сопровождаемости; результаты ESLint, интеграционных тестов и измеренного покрытия проверяются отдельно в CI.
 
 Код распространяется под MIT. Источник метаданных и постеров — [TVmaze](https://www.tvmaze.com/api); данные TVmaze — CC BY-SA 4.0, изображения сохраняют права владельцев. Источники и условия перечислены в [THIRD_PARTY.md](THIRD_PARTY.md).

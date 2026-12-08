@@ -1,16 +1,17 @@
 {
   "project": "https://qlty.sh/gh/arsael/projects/season-series",
-  "build": "https://qlty.sh/gh/arsael/projects/season-series/builds/01a25047-fc95-7517-88ee-5123420a7429",
-  "commit": "466235ce981ba6c3587d08bbeae0b8f0db401314",
-  "startedAt": "2026-12-07T11:34:34Z",
-  "workflowResult": "completed successfully",
   "maintainability": "A",
-  "codeSmells": 12,
-  "technicalDebtRatioPercent": 2.10,
-  "duplicationPercent": 0.0,
-  "complexityPerKloc": 112,
-  "filesAnalyzed": 41,
-  "externalPluginInvocations": 0,
-  "coverageConfigured": false,
-  "scope": "Core structure, metrics, smells and duplication; external SAST/SCA plugins did not run."
+  "badge": "https://qlty.sh/gh/arsael/projects/season-series/maintainability.svg",
+  "badgeVerifiedAt": "2026-12-08T15:06:15.908588+00:00",
+  "currentAnalysis": {
+    "tool": "Qlty CLI",
+    "codeSmells": 0,
+    "scope": "All project sources; complexity and duplication; thresholds and exclusions unchanged",
+    "report": "evidence/qlty-smells.json",
+    "independentCI": "https://github.com/arsael/season-series/actions/runs/48088177684",
+    "commit": "6bd340bdcb26050a937ff79fb34704c85a7d81a3",
+    "result": "success"
+  },
+  "externalSastScaPluginsRun": false,
+  "coverageConfigured": false
 }
