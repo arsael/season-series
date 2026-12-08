@@ -5,13 +5,13 @@
 
 SEASON помогает выбрать сериал и сохранить личную коллекцию: что посмотреть, что уже смотрите и на какой серии остановились. Поиск понимает русское и оригинальное название; каталог можно отфильтровать по жанру, году и рейтингу. В карточке доступны сезоны, прогресс, заметка и реакция, а редактор может изменять сведения о сериале. Проект развивает учебное API из [Test-Driven Development with Node, Postgres and Knex](https://mherman.org/blog/test-driven-development-with-node/), выбранное из [Project Based Learning → Node.js](https://github.com/practical-tutorials/project-based-learning#nodejs).
 
-[Открыть сайт](https://retired.invalid/) · [Технический паспорт](docs/PASSPORT.md) · [Соответствие функций](docs/TRACEABILITY.md)
+[Открыть сайт](https://season-series-arsael-ovvl.onreza.app/) · [Технический паспорт](docs/PASSPORT.md) · [Соответствие функций](docs/TRACEABILITY.md)
 
 ## Стек
 
 - Frontend: JavaScript, React 19, Vite, CSS, Lucide, локальный Manrope.
-- Backend: Node.js 24 / Express 5; в облаке — совместимость Node.js в Cloudflare Workers.
-- База: PostgreSQL 17, Knex migrations, SQL и PL/pgSQL; Supabase Free + Cloudflare Hyperdrive.
+- Backend: Node.js 24 / Express 5; облачный сервер в ONREZA.
+- База: PostgreSQL 17, Knex migrations, SQL и PL/pgSQL; Supabase Free, серверный TLS-пул pg.
 - Проверка: Node test runner, Supertest, ESLint, Prettier, GitHub Actions.
 
 ## Демонстрационные доступы
@@ -52,12 +52,10 @@ npm run db:backup
 
 ## Документация и примеры
 
-[Архитектура](docs/ARCHITECTURE.md), [модели БД](docs/DATABASE.md), [Use Case](docs/USE_CASES.md), [API](docs/API.md), [отладка](docs/DEBUGGING.md), [инспектирование](docs/CODE_REVIEW.md), [тестирование](docs/TESTING.md), [безопасность](docs/SECURITY.md), [деплой](docs/DEPLOYMENT.md). Реальные журналы, снимки экранов и [запись asciinema](evidence/demo.cast) перечислены в [evidence](evidence/README.md). [Открыть запись в браузере](https://retired.invalid/demo/).
+[Архитектура](docs/ARCHITECTURE.md), [модели БД](docs/DATABASE.md), [Use Case](docs/USE_CASES.md), [API](docs/API.md), [отладка](docs/DEBUGGING.md), [инспектирование](docs/CODE_REVIEW.md), [тестирование](docs/TESTING.md), [безопасность](docs/SECURITY.md), [деплой](docs/DEPLOYMENT.md). Реальные журналы, снимки экранов и [запись asciinema](evidence/demo.cast) перечислены в [evidence](evidence/README.md). [Открыть запись в браузере](https://season-series-arsael-ovvl.onreza.app/demo/).
 
 ## Качество
 
-**Qlty Cloud: Maintainability A**, 12 замечаний, technical debt ratio 2,10%, duplication 0,0%. [Результат анализа](https://qlty.sh/gh/arsael/projects/season-series). Это внешний рейтинг сопровождаемости; результаты ESLint, интеграционных тестов и измеренного покрытия проверяются отдельно в CI.
+**Qlty Cloud: Maintainability A**. После рефакторинга локальный анализ Qlty не обнаруживает замечаний сложности и дублирования. [Результат анализа](https://qlty.sh/gh/arsael/projects/season-series). Это внешний рейтинг сопровождаемости; результаты ESLint, интеграционных тестов и измеренного покрытия проверяются отдельно в CI.
 
 Код распространяется под MIT. Источник метаданных и постеров — [TVmaze](https://www.tvmaze.com/api); данные TVmaze — CC BY-SA 4.0, изображения сохраняют права владельцев. Источники и условия перечислены в [THIRD_PARTY.md](THIRD_PARTY.md).
-
-> The obsolete deployment address in this historical revision has been redacted. See the latest revision for the working site.

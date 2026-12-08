@@ -7,10 +7,7 @@
   },
   "servers": [
     {
-      "url": "https://retired.invalid/api"
-    },
-    {
-      "url": "http://127.0.0.1:4318/api"
+      "url": "https://season-series-arsael-ovvl.onreza.app/api"
     }
   ],
   "components": {
@@ -35,7 +32,10 @@
             "maxLength": 128
           }
         },
-        "required": ["email", "password"],
+        "required": [
+          "email",
+          "password"
+        ],
         "additionalProperties": false
       },
       "Register": {
@@ -56,7 +56,11 @@
             "maxLength": 60
           }
         },
-        "required": ["email", "password", "name"],
+        "required": [
+          "email",
+          "password",
+          "name"
+        ],
         "additionalProperties": false
       },
       "Library": {
@@ -64,7 +68,12 @@
         "properties": {
           "status": {
             "type": "string",
-            "enum": ["planned", "watching", "completed", "dropped"]
+            "enum": [
+              "planned",
+              "watching",
+              "completed",
+              "dropped"
+            ]
           },
           "progress": {
             "type": "integer",
@@ -75,7 +84,9 @@
             "maxLength": 500
           }
         },
-        "required": ["status"],
+        "required": [
+          "status"
+        ],
         "additionalProperties": false
       },
       "Reaction": {
@@ -83,10 +94,16 @@
         "properties": {
           "value": {
             "type": "integer",
-            "enum": [-1, 0, 1]
+            "enum": [
+              -1,
+              0,
+              1
+            ]
           }
         },
-        "required": ["value"],
+        "required": [
+          "value"
+        ],
         "additionalProperties": false
       },
       "EditShow": {
@@ -104,10 +121,20 @@
           },
           "age_limit": {
             "type": "integer",
-            "enum": [0, 6, 12, 16, 18]
+            "enum": [
+              0,
+              6,
+              12,
+              16,
+              18
+            ]
           }
         },
-        "required": ["title", "summary", "age_limit"],
+        "required": [
+          "title",
+          "summary",
+          "age_limit"
+        ],
         "additionalProperties": false
       }
     }
@@ -124,7 +151,9 @@
               "application/json": {
                 "schema": {
                   "type": "object",
-                  "required": ["data"],
+                  "required": [
+                    "data"
+                  ],
                   "properties": {
                     "data": {}
                   }
@@ -149,7 +178,9 @@
               "application/json": {
                 "schema": {
                   "type": "object",
-                  "required": ["data"],
+                  "required": [
+                    "data"
+                  ],
                   "properties": {
                     "data": {}
                   }
@@ -206,7 +237,11 @@
             "in": "query",
             "schema": {
               "type": "string",
-              "enum": ["running", "ended", "upcoming"]
+              "enum": [
+                "running",
+                "ended",
+                "upcoming"
+              ]
             }
           },
           {
@@ -230,7 +265,12 @@
             "in": "query",
             "schema": {
               "type": "string",
-              "enum": ["recommended", "rating", "newest", "title"]
+              "enum": [
+                "recommended",
+                "rating",
+                "newest",
+                "title"
+              ]
             }
           },
           {
@@ -259,7 +299,9 @@
               "application/json": {
                 "schema": {
                   "type": "object",
-                  "required": ["data"],
+                  "required": [
+                    "data"
+                  ],
                   "properties": {
                     "data": {}
                   }
@@ -294,7 +336,9 @@
               "application/json": {
                 "schema": {
                   "type": "object",
-                  "required": ["data"],
+                  "required": [
+                    "data"
+                  ],
                   "properties": {
                     "data": {}
                   }
@@ -319,7 +363,9 @@
               "application/json": {
                 "schema": {
                   "type": "object",
-                  "required": ["data"],
+                  "required": [
+                    "data"
+                  ],
                   "properties": {
                     "data": {}
                   }
@@ -354,7 +400,9 @@
               "application/json": {
                 "schema": {
                   "type": "object",
-                  "required": ["data"],
+                  "required": [
+                    "data"
+                  ],
                   "properties": {
                     "data": {}
                   }
@@ -389,7 +437,9 @@
               "application/json": {
                 "schema": {
                   "type": "object",
-                  "required": ["data"],
+                  "required": [
+                    "data"
+                  ],
                   "properties": {
                     "data": {}
                   }
@@ -414,7 +464,9 @@
               "application/json": {
                 "schema": {
                   "type": "object",
-                  "required": ["data"],
+                  "required": [
+                    "data"
+                  ],
                   "properties": {
                     "data": {}
                   }
@@ -443,7 +495,9 @@
               "application/json": {
                 "schema": {
                   "type": "object",
-                  "required": ["data"],
+                  "required": [
+                    "data"
+                  ],
                   "properties": {
                     "data": {}
                   }
@@ -492,7 +546,9 @@
               "application/json": {
                 "schema": {
                   "type": "object",
-                  "required": ["data"],
+                  "required": [
+                    "data"
+                  ],
                   "properties": {
                     "data": {}
                   }
@@ -529,7 +585,9 @@
               "application/json": {
                 "schema": {
                   "type": "object",
-                  "required": ["data"],
+                  "required": [
+                    "data"
+                  ],
                   "properties": {
                     "data": {}
                   }
@@ -578,7 +636,9 @@
               "application/json": {
                 "schema": {
                   "type": "object",
-                  "required": ["data"],
+                  "required": [
+                    "data"
+                  ],
                   "properties": {
                     "data": {}
                   }
@@ -607,7 +667,9 @@
               "application/json": {
                 "schema": {
                   "type": "object",
-                  "required": ["data"],
+                  "required": [
+                    "data"
+                  ],
                   "properties": {
                     "data": {}
                   }
@@ -656,7 +718,9 @@
               "application/json": {
                 "schema": {
                   "type": "object",
-                  "required": ["data"],
+                  "required": [
+                    "data"
+                  ],
                   "properties": {
                     "data": {}
                   }

@@ -7,7 +7,8 @@
   "scripts": {
     "dev": "node scripts/dev.mjs",
     "start": "node server/index.mjs",
-    "build": "vite build && node scripts/build-worker.mjs",
+    "build": "vite build && node scripts/build-onreza.mjs && node scripts/build-worker.mjs",
+    "build:onreza": "vite build && node scripts/build-onreza.mjs",
     "db:local": "node scripts/local-postgres.mjs",
     "db:migrate": "node scripts/migrate.mjs",
     "db:seed": "node scripts/seed.mjs",

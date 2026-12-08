@@ -1,6 +1,6 @@
 # Контракт HTTP API
 
-Базовый адрес: `https://retired.invalid/api`. JSON-контракт описан также в [openapi.json](openapi.json). Тело успешного ответа — `{ "data": ... }`; ошибка обычно содержит `{ "error": { "code", "message", "requestId" } }`. Ошибка входа имеет HTTP 401 и `{ "data": { "loginError": "Неверный email или пароль" } }`. Сессионная cookie — HttpOnly, SameSite=Lax, Secure на HTTPS, срок семь дней; токен в БД хранится в виде SHA-256.
+Базовый адрес: `https://season-series-arsael-ovvl.onreza.app/api`. JSON-контракт описан также в [openapi.json](openapi.json). Тело успешного ответа — `{ "data": ... }`; ошибка обычно содержит `{ "error": { "code", "message", "requestId" } }`. Ошибка входа имеет HTTP 401 и `{ "data": { "loginError": "Неверный email или пароль" } }`. Сессионная cookie — HttpOnly, SameSite=Lax, Secure на HTTPS, срок семь дней; токен в БД хранится в виде SHA-256.
 
 | Метод и путь                 | Доступ                       | Назначение                                                   |
 | ---------------------------- | ---------------------------- | ------------------------------------------------------------ |
@@ -41,7 +41,7 @@ GET /api/catalog?q=Severance&sort=rating&limit=5&page=1
 ```http
 POST /api/auth/login
 Content-Type: application/json
-Origin: https://retired.invalid
+Origin: https://season-series-arsael-ovvl.onreza.app
 
 {"email":"viewer@season.example","password":"SeasonDemo2026!"}
 ```
@@ -72,5 +72,3 @@ Content-Type: application/json
 ```
 
 Управляемые коды: 400 — неверный формат/диапазон; 401 — нет сессии/неверный пароль; 403 — роль/Origin; 404 — отсутствующая запись; 409 — конфликт уникальности; 413 — тело больше 32 KB; 415 — ожидается application/json; 422 — нарушение CHECK, например прогресс больше количества эпизодов; 429 — превышено число неуспешных входов. Внутренние ошибки 500 не возвращают SQL, пароль или stack trace клиенту; requestId связывает ответ с журналом.
-
-> The obsolete deployment address in this historical revision has been redacted. See the latest revision for the working site.

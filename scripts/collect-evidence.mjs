@@ -2,10 +2,9 @@ import assert from "node:assert/strict";
 import { mkdir, writeFile } from "node:fs/promises";
 import { setTimeout as delay } from "node:timers/promises";
 const origin =
-  process.env.SEASON_ORIGIN ||
-  "https://retired.invalid";
+  process.env.SEASON_ORIGIN || "https://season-series-arsael-ovvl.onreza.app";
 if (
-  !/^https:\/\/(season-series\.arsael\.workers\.dev|season-series\.pages\.dev|retired\.invalid)$/.test(
+  !/^https:\/\/(season-series-arsael-ovvl\.onreza\.app|season-series\.arsael\.workers\.dev|season-series\.pages\.dev)$/.test(
     origin,
   )
 )

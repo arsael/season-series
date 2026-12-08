@@ -1,72 +1,104 @@
+
+> season-series-practice@1.0.0 check
+> npm run lint && npm run test:coverage
+
+
+> season-series-practice@1.0.0 lint
+> eslint .
+
+
+> season-series-practice@1.0.0 pretest:coverage
+> npm run build
+
+
+> season-series-practice@1.0.0 build
+> vite build && node scripts/build-worker.mjs
+
+vite v6.4.6 building for production...
+transforming...
+✓ 1592 modules transformed.
+rendering chunks...
+computing gzip size...
+dist/client/index.html                                              0.70 kB │ gzip:  0.47 kB
+dist/client/assets/manrope-vietnamese-wght-normal-CYN2vEce.woff2    8.39 kB
+dist/client/assets/manrope-greek-wght-normal-DYTlBpHj.woff2         9.27 kB
+dist/client/assets/manrope-cyrillic-wght-normal-DfGDO6bq.woff2     14.35 kB
+dist/client/assets/manrope-latin-ext-wght-normal-C-cYlMBm.woff2    15.16 kB
+dist/client/assets/manrope-latin-wght-normal-B6Sd7_ZV.woff2        24.53 kB
+dist/client/assets/index-D6ResoA8.css                              37.55 kB │ gzip: 11.30 kB
+dist/client/assets/index-Ix79h28o.js                              267.95 kB │ gzip: 82.15 kB │ map: 1,171.50 kB
+✓ built in 732ms
+{"event":"worker_built","assets":38,"sourceMap":"dist/server/worker.mjs.map"}
+
 > season-series-practice@1.0.0 test:coverage
 > node --experimental-test-coverage --test-coverage-exclude=".runtime/**" --test-coverage-exclude="tests/**" --test --test-concurrency=1 tests/*.test.mjs
 
-✔ public gateway rejects foreign-origin writes before contacting backend (11.709291ms)
-✔ public gateway forwards same-origin session and returns HttpOnly cookie (0.536291ms)
-✔ public gateway preserves query parameters and read responses (0.663333ms)
-✔ public gateway sanitizes upstream connection failures (0.259292ms)
-✔ static delivery has CSP, ETag and a bodyless HEAD (0.322792ms)
-✔ cached JPEG is delivered as binary and unknown assets return 404 (1.322833ms)
-✔ health confirms PostgreSQL and a restricted runtime role (376.28975ms)
-✔ public catalogue contains actual seeded series (2.1395ms)
-✔ search resolves both Russian and original names (3.134208ms)
-✔ filters combine genre, year and rating (1.732375ms)
-✔ SQL injection search is a literal value and cannot destroy tables (1.744958ms)
-✔ SQL wildcard search does not unexpectedly match every title (1.368875ms)
-✔ pagination has stable disjoint boundaries (2.597584ms)
-✔ detail includes seasons and episodes in their actual order (0.086083ms)
-✔ unknown series returns a controlled 404 (1.538791ms)
-✔ invalid pagination returns a controlled 400 (1.004ms)
-✔ unauthenticated personal writes return 401 (0.809958ms)
-✔ login sets HttpOnly and SameSite cookie (9.027459ms)
-✔ incorrect password does not create a session (8.832709ms)
-✔ registration creates a viewer and prevents duplicate email (16.486542ms)
-✔ registration validates email and password length (1.096083ms)
-✔ origin mismatch is rejected before a database mutation (0.897166ms)
-✔ add and update personal collection are persisted (5.017917ms)
-✔ upsert does not duplicate a collection entry (3.020792ms)
-✔ progress update and private note survive a subsequent read (2.922667ms)
-✔ second user and anonymous visitors cannot read first user private data (2.696958ms)
-✔ second user cannot mutate the first users entry by sending an actor id (5.107833ms)
-✔ progress beyond the episode count is rejected by PostgreSQL and rolled back (4.109458ms)
-✔ completed state fills progress using the database trigger (1.347208ms)
-✔ notes exceeding the limit are rejected (0.964542ms)
-✔ unknown collection status is rejected (1.055792ms)
-✔ foreign key prevents adding a nonexistent series (1.237917ms)
-✔ reaction is unique and can be changed or removed (7.702417ms)
-✔ concurrent identical reactions cannot create duplicate rows (12.147875ms)
-✔ viewer cannot open editor endpoints (0.934917ms)
-✔ editor can update a card and public read reflects it (3.52675ms)
-✔ database RLS is enabled and forced for both private tables (0.41025ms)
-✔ runtime role cannot read audit trail or create tables (1.004875ms)
-✔ row-level security rejects direct cross-user insert even outside the API (1.79225ms)
-✔ database trigger writes a minimal audit event without note contents (0.213583ms)
-✔ collection statistics only describe the signed-in user (1.310667ms)
-✔ remove only affects the current users collection (3.853625ms)
-✔ logout invalidates the session token (11.318458ms)
-✔ unknown API methods return a JSON 404 (0.715458ms)
-✔ password is salted, can be verified and rejects a different password (31.348708ms)
-✔ tokens use 256 random bits and only their hash is persisted (0.496166ms)
-✔ integer rejects invalid input null (0.210625ms)
-✔ integer rejects invalid input true (0.029041ms)
-✔ integer rejects invalid input {} (0.028916ms)
-✔ integer rejects invalid input [] (0.022542ms)
-✔ integer rejects invalid input [2] (0.0285ms)
-✔ integer rejects invalid input "" (0.039833ms)
-✔ integer rejects invalid input " " (0.050458ms)
-✔ integer rejects invalid input undefined (0.031667ms)
-✔ integer rejects invalid input "1.5" (0.022167ms)
-✔ integer rejects invalid input -1 (0.025042ms)
-✔ integer rejects invalid input null (0.020708ms)
-✔ integer rejects invalid input null (0.023833ms)
-✔ integer accepts a bounded number or its unambiguous string representation (0.069334ms)
-✔ text has explicit type and length limits (0.067166ms)
-✔ cookie parsing does not require browser APIs (0.383458ms)
-✔ SQL wildcard characters are treated as literal search characters (0.054875ms)
-✔ catalog filter parameterizes untrusted search and genre values (0.098209ms)
-✔ unknown sort cannot become a SQL expression (0.032625ms)
-✔ private collection requires a session (0.029958ms)
-✔ page size is bounded (0.02825ms)
+✔ public gateway rejects foreign-origin writes before contacting backend (12.340833ms)
+✔ public gateway forwards same-origin session and returns HttpOnly cookie (0.742417ms)
+✔ public gateway preserves query parameters and read responses (0.817125ms)
+✔ public gateway sanitizes upstream connection failures (0.233708ms)
+✔ static delivery has CSP, ETag and a bodyless HEAD (0.326667ms)
+✔ cached JPEG is delivered as binary and unknown assets return 404 (1.68ms)
+✔ health confirms PostgreSQL and a restricted runtime role (365.556792ms)
+✔ public catalogue contains actual seeded series (2.357167ms)
+✔ search resolves both Russian and original names (3.495209ms)
+✔ filters combine genre, year and rating (1.84575ms)
+✔ SQL injection search is a literal value and cannot destroy tables (1.833792ms)
+✔ SQL wildcard search does not unexpectedly match every title (1.46175ms)
+✔ pagination has stable disjoint boundaries (3.033875ms)
+✔ detail includes seasons and episodes in their actual order (0.093542ms)
+✔ unknown series returns a controlled 404 (1.485708ms)
+✔ invalid pagination returns a controlled 400 (1.30375ms)
+✔ unauthenticated personal writes return 401 (0.859875ms)
+✔ login sets HttpOnly and SameSite cookie (8.790084ms)
+✔ incorrect password does not create a session (8.837416ms)
+✔ registration creates a viewer and prevents duplicate email (16.668292ms)
+✔ registration validates email and password length (1.201334ms)
+✔ origin mismatch is rejected before a database mutation (1.055083ms)
+✔ add and update personal collection are persisted (5.791541ms)
+✔ upsert does not duplicate a collection entry (3.539583ms)
+✔ progress update and private note survive a subsequent read (3.221ms)
+✔ second user and anonymous visitors cannot read first user private data (3.086167ms)
+✔ second user cannot mutate the first users entry by sending an actor id (5.107042ms)
+✔ progress beyond the episode count is rejected by PostgreSQL and rolled back (4.249875ms)
+✔ completed state fills progress using the database trigger (1.429833ms)
+✔ notes exceeding the limit are rejected (1.148417ms)
+✔ unknown collection status is rejected (1.036875ms)
+✔ foreign key prevents adding a nonexistent series (1.309625ms)
+✔ reaction is unique and can be changed or removed (10.462458ms)
+✔ concurrent identical reactions cannot create duplicate rows (12.579209ms)
+✔ viewer cannot open editor endpoints (0.98175ms)
+✔ editor can update a card and public read reflects it (3.949417ms)
+✔ database RLS is enabled and forced for both private tables (0.485875ms)
+✔ runtime role cannot read audit trail or create tables (1.041875ms)
+✔ row-level security rejects direct cross-user insert even outside the API (1.972958ms)
+✔ database trigger writes a minimal audit event without note contents (0.237416ms)
+✔ collection statistics only describe the signed-in user (1.5155ms)
+✔ remove only affects the current users collection (4.798084ms)
+✔ logout invalidates the session token (11.732666ms)
+✔ unknown API methods return a JSON 404 (0.693167ms)
+✔ password is salted, can be verified and rejects a different password (30.850125ms)
+✔ tokens use 256 random bits and only their hash is persisted (0.548375ms)
+✔ integer rejects invalid input null (0.264959ms)
+✔ integer rejects invalid input true (0.033709ms)
+✔ integer rejects invalid input {} (0.031708ms)
+✔ integer rejects invalid input [] (0.030125ms)
+✔ integer rejects invalid input [2] (0.03125ms)
+✔ integer rejects invalid input "" (0.0415ms)
+✔ integer rejects invalid input " " (0.051333ms)
+✔ integer rejects invalid input undefined (0.040875ms)
+✔ integer rejects invalid input "1.5" (0.025ms)
+✔ integer rejects invalid input -1 (0.032292ms)
+✔ integer rejects invalid input null (0.021875ms)
+✔ integer rejects invalid input null (0.031167ms)
+✔ integer accepts a bounded number or its unambiguous string representation (0.031334ms)
+✔ text has explicit type and length limits (0.06575ms)
+✔ cookie parsing does not require browser APIs (0.398625ms)
+✔ SQL wildcard characters are treated as literal search characters (0.056959ms)
+✔ catalog filter parameterizes untrusted search and genre values (0.118333ms)
+✔ unknown sort cannot become a SQL expression (0.032541ms)
+✔ private collection requires a session (0.033208ms)
+✔ page size is bounded (0.028917ms)
 ℹ tests 66
 ℹ suites 0
 ℹ pass 66
@@ -74,11 +106,11 @@
 ℹ cancelled 0
 ℹ skipped 0
 ℹ todo 0
-ℹ duration_ms 742.525
+ℹ duration_ms 751.015
 ℹ start of coverage report
-ℹ ---------------------------------------------------------------------------------------------------------
+ℹ -----------------------------------------------------------------------------------------------------------
 ℹ file                         | line % | branch % | funcs % | uncovered lines
-ℹ ---------------------------------------------------------------------------------------------------------
+ℹ -----------------------------------------------------------------------------------------------------------
 ℹ db                           |        |          |         | 
 ℹ  migrations                  |        |          |         | 
 ℹ   001_initial.mjs            |  77.78 |   100.00 |   50.00 | 8-9
@@ -89,12 +121,12 @@
 ℹ  migrate.mjs                 |  95.83 |    33.33 |  100.00 | 20-21
 ℹ  seed.mjs                    |  98.08 |    80.00 |  100.00 | 100-101
 ℹ server                       |        |          |         | 
-ℹ  app.mjs                     |  91.51 |    85.00 |   92.00 | 50-51 64-67 112-118 147-150 356-359 361-371
-ℹ  catalog.mjs                 |  95.68 |    88.24 |  100.00 | 53-56 70-71
-ℹ  database.mjs                | 100.00 |    95.00 |  100.00 | 
+ℹ  app.mjs                     |  91.83 |    85.48 |   92.59 | 79-85 112-115 295-296 307-308 347-350 352-362
+ℹ  catalog.mjs                 |  95.92 |    88.57 |  100.00 | 107-108 143-146
+ℹ  database.mjs                | 100.00 |    90.48 |  100.00 | 
 ℹ  security.mjs                | 100.00 |    93.75 |  100.00 | 
-ℹ  site-worker.mjs             | 100.00 |    97.67 |  100.00 | 
-ℹ ---------------------------------------------------------------------------------------------------------
-ℹ all files                    |  94.55 |    89.72 |   91.94 | 
-ℹ ---------------------------------------------------------------------------------------------------------
+ℹ  site-worker.mjs             | 100.00 |   100.00 |  100.00 | 
+ℹ -----------------------------------------------------------------------------------------------------------
+ℹ all files                    |  94.79 |    89.81 |   93.06 | 
+ℹ -----------------------------------------------------------------------------------------------------------
 ℹ end of coverage report

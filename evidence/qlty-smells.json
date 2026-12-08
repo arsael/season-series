@@ -1,0 +1,25 @@
+{
+  "$schema": "https://docs.oasis-open.org/sarif/sarif/v2.1.0/errata01/os/schemas/sarif-schema-2.1.0.json",
+  "version": "2.1.0",
+  "runs": [
+    {
+      "tool": {
+        "driver": {
+          "name": "qlty",
+          "informationUri": "https://github.com/qltysh/qlty",
+          "semanticVersion": "0.675.0",
+          "version": "0.675.0 macos-arm64 (3d23f9d 2026-11-30)",
+          "releaseDateUtc": "2026-11-30",
+          "rules": []
+        }
+      },
+      "invocations": [
+        {
+          "executionSuccessful": true
+        }
+      ],
+      "columnKind": "utf16CodeUnits",
+      "results": []
+    }
+  ]
+}

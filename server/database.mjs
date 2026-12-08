@@ -1,10 +1,11 @@
 import pg from "pg";
 import { digest, parseCookies, HttpError } from "./security.mjs";
 
-export function nodeDatabase(connectionString) {
+export function nodeDatabase(connectionString, { max = 8, ssl } = {}) {
   const pool = new pg.Pool({
     connectionString,
-    max: 8,
+    ...(ssl ? { ssl } : {}),
+    max,
     connectionTimeoutMillis: 10000,
     idleTimeoutMillis: 10000,
   });

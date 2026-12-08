@@ -1,0 +1,17 @@
+#:schema https://docs.onreza.ru/schemas/onreza-project-v1.schema.json
+[project]
+id = "01a255c7-f047-738b-855e-e09358c780eb"
+name = "SEASON"
+workspace = "arsael-ovvl"
+
+[build]
+command = "npm run build:onreza"
+output_directory = "dist/onreza"
+
+[deploy]
+compute = "process"
+entry = "index.mjs"
+health_check_path = "/api/health"
+
+[env.declarations]
+DATABASE_URL = "sensitive"

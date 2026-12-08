@@ -24,56 +24,8 @@ export function catalogFilter(query, user) {
     params.push(value);
     return `$${params.length}`;
   };
-  const q = typeof query.q === "string" ? query.q.trim() : "";
-  if (q.length > 100)
-    throw new HttpError(400, "Поисковый запрос слишком длинный");
-  if (q) {
-    const p = add(literalSearch(q));
-    conditions.push(
-      `(s.title ILIKE ${p} OR s.original_title ILIKE ${p} OR EXISTS(SELECT 1 FROM aliases a WHERE a.show_id=s.id AND a.name ILIKE ${p}))`,
-    );
-  }
-  if (query.genre) {
-    const p = add(String(query.genre));
-    conditions.push(
-      `EXISTS(SELECT 1 FROM show_genres sg JOIN genres g ON g.id=sg.genre_id WHERE sg.show_id=s.id AND g.name=${p})`,
-    );
-  }
-  if (query.year) {
-    conditions.push(
-      `s.year>=${add(integer(query.year, { min: 1900, max: 2100, name: "Год" }))}`,
-    );
-  }
-  if (query.rating) {
-    conditions.push(
-      `s.rating>=${add(integer(query.rating, { min: 0, max: 10, name: "Рейтинг" }))}`,
-    );
-  }
-  if (query.status) {
-    if (!["running", "ended", "upcoming"].includes(query.status))
-      throw new HttpError(400, "Неизвестный статус сериала");
-    conditions.push(`s.status=${add(query.status)}`);
-  }
-  const collection = query.collection || "all";
-  if (!collectionValues.includes(collection))
-    throw new HttpError(400, "Неизвестный список");
-  if (collection !== "all") {
-    if (!user)
-      throw new HttpError(
-        401,
-        "Войдите, чтобы открыть свою коллекцию",
-        "unauthorized",
-      );
-    const u = add(user.id);
-    if (["liked", "disliked"].includes(collection))
-      conditions.push(
-        `EXISTS(SELECT 1 FROM reactions r WHERE r.show_id=s.id AND r.user_id=${u} AND r.value=${add(collection === "liked" ? 1 : -1)})`,
-      );
-    else
-      conditions.push(
-        `EXISTS(SELECT 1 FROM library l WHERE l.show_id=s.id AND l.user_id=${u} AND l.status=${add(collection)})`,
-      );
-  }
+  addSearchFilters(query, conditions, add);
+  addCollectionFilter(query, user, conditions, add);
   if (query.sort && !Object.hasOwn(sortOptions, query.sort))
     throw new HttpError(400, "Неизвестная сортировка");
   return {
@@ -136,4 +88,60 @@ export async function showDetail(client, slug) {
     season.episodes.push(episode);
   }
   return { ...show, seasons };
+}
+
+function addCollectionFilter(query, user, conditions, add) {
+  const collection = query.collection || "all";
+  if (!collectionValues.includes(collection))
+    throw new HttpError(400, "Неизвестный список");
+  if (collection !== "all") {
+    if (!user)
+      throw new HttpError(
+        401,
+        "Войдите, чтобы открыть свою коллекцию",
+        "unauthorized",
+      );
+    const u = add(user.id);
+    if (["liked", "disliked"].includes(collection))
+      conditions.push(
+        `EXISTS(SELECT 1 FROM reactions r WHERE r.show_id=s.id AND r.user_id=${u} AND r.value=${add(collection === "liked" ? 1 : -1)})`,
+      );
+    else
+      conditions.push(
+        `EXISTS(SELECT 1 FROM library l WHERE l.show_id=s.id AND l.user_id=${u} AND l.status=${add(collection)})`,
+      );
+  }
+}
+
+function addSearchFilters(query, conditions, add) {
+  const q = typeof query.q === "string" ? query.q.trim() : "";
+  if (q.length > 100)
+    throw new HttpError(400, "Поисковый запрос слишком длинный");
+  if (q) {
+    const p = add(literalSearch(q));
+    conditions.push(
+      `(s.title ILIKE ${p} OR s.original_title ILIKE ${p} OR EXISTS(SELECT 1 FROM aliases a WHERE a.show_id=s.id AND a.name ILIKE ${p}))`,
+    );
+  }
+  if (query.genre) {
+    const p = add(String(query.genre));
+    conditions.push(
+      `EXISTS(SELECT 1 FROM show_genres sg JOIN genres g ON g.id=sg.genre_id WHERE sg.show_id=s.id AND g.name=${p})`,
+    );
+  }
+  if (query.year) {
+    conditions.push(
+      `s.year>=${add(integer(query.year, { min: 1900, max: 2100, name: "Год" }))}`,
+    );
+  }
+  if (query.rating) {
+    conditions.push(
+      `s.rating>=${add(integer(query.rating, { min: 0, max: 10, name: "Рейтинг" }))}`,
+    );
+  }
+  if (query.status) {
+    if (!["running", "ended", "upcoming"].includes(query.status))
+      throw new HttpError(400, "Неизвестный статус сериала");
+    conditions.push(`s.status=${add(query.status)}`);
+  }
 }

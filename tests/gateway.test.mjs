@@ -1,7 +1,7 @@
 import { test, mock } from "node:test";
 import assert from "node:assert/strict";
 import gateway from "../server/site-worker.mjs";
-const origin = "https://retired.invalid";
+const origin = "https://season-series-arsael-ovvl.onreza.app";
 
 test("public gateway rejects foreign-origin writes before contacting backend", async () => {
   const fetch = mock.method(globalThis, "fetch", () => {

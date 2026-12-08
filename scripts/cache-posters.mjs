@@ -25,39 +25,7 @@ for (const show of catalog.shows) {
       bytes = await readFile(new URL(entry.name, base));
     } catch {}
     if (!bytes || bytes.at(-2) !== 255 || bytes.at(-1) !== 217) {
-      const chunks = [];
-      let total = 8192;
-      for (let offset = 0; offset < total; offset += 8192) {
-        const headers = new URL("../../.local/poster-range.headers", base);
-        const { stdout } = await exec(
-          "curl",
-          [
-            "--fail",
-            "--silent",
-            "--show-error",
-            "--retry",
-            "2",
-            "--connect-timeout",
-            "5",
-            "--max-time",
-            "12",
-            "--range",
-            `${offset}-${offset + 8191}`,
-            "--dump-header",
-            fileURLToPath(headers),
-            entry.url,
-          ],
-          { encoding: "buffer", maxBuffer: 3000000 },
-        );
-        const info = await readFile(headers, "utf8");
-        const range = info.match(/content-range: bytes \d+-\d+\/(\d+)/i);
-        if (range) total = Number(range[1]);
-        else if (offset === 0) total = stdout.length;
-        else throw Error("Range response changed");
-        chunks.push(stdout);
-      }
-      bytes = Buffer.concat(chunks);
-      if (bytes.length !== total) throw Error("Incomplete poster");
+      bytes = await downloadPoster(entry.url);
     }
     if (bytes[0] !== 255 || bytes[1] !== 216 || bytes.length > 3000000)
       throw Error("Unexpected image format or size");
@@ -91,3 +59,40 @@ console.log(
     bytes: entries.reduce((n, e) => n + e.bytes, 0),
   }),
 );
+
+async function downloadPoster(url) {
+  const chunks = [];
+  let total = 8192;
+  for (let offset = 0; offset < total; offset += 8192) {
+    const headers = new URL("../../.local/poster-range.headers", base);
+    const { stdout } = await exec(
+      "curl",
+      [
+        "--fail",
+        "--silent",
+        "--show-error",
+        "--retry",
+        "2",
+        "--connect-timeout",
+        "5",
+        "--max-time",
+        "12",
+        "--range",
+        `${offset}-${offset + 8191}`,
+        "--dump-header",
+        fileURLToPath(headers),
+        url,
+      ],
+      { encoding: "buffer", maxBuffer: 3000000 },
+    );
+    const info = await readFile(headers, "utf8");
+    const range = info.match(/content-range: bytes \d+-\d+\/(\d+)/i);
+    if (range) total = Number(range[1]);
+    else if (offset === 0) total = stdout.length;
+    else throw Error("Range response changed");
+    chunks.push(stdout);
+  }
+  const bytes = Buffer.concat(chunks);
+  if (bytes.length !== total) throw Error("Incomplete poster");
+  return bytes;
+}

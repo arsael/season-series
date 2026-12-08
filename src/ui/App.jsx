@@ -81,11 +81,7 @@ export function App() {
           method: "PUT",
           body: { status, ...extra },
         }),
-      extra.note !== undefined
-        ? "Заметка сохранена"
-        : extra.progress !== undefined
-          ? "Прогресс обновлён"
-          : `«${show.title}» · ${statuses[status].toLowerCase()}`,
+      saveMessage(show, status, extra),
     );
   const remove = (show) =>
     mutate(
@@ -95,11 +91,7 @@ export function App() {
   const reaction = (show, value) =>
     mutate(
       () => api(`/me/reactions/${show.id}`, { method: "PUT", body: { value } }),
-      value === 1
-        ? "Сохранили: вам нравится"
-        : value === -1
-          ? "Сохранили: вам не нравится"
-          : "Оценка убрана",
+      reactionMessage(value),
     );
   async function logout() {
     try {
@@ -128,104 +120,26 @@ export function App() {
       >
         Перейти к содержимому
       </a>
-      <header className="site-header">
-        <div className="header-inner">
-          <a href="#catalog" className="wordmark" aria-label="SEASON — главная">
-            <span className="brand-symbol">s</span>SEASON
-            <span className="brand-dot">.</span>
-          </a>
-          <nav className="main-nav" aria-label="Основная навигация">
-            <a
-              href="#catalog"
-              className={!collection && route !== "editor" ? "active" : ""}
-            >
-              Каталог
-            </a>
-            <a
-              href="#collection/planned"
-              className={collection ? "active" : ""}
-            >
-              Моя коллекция
-            </a>
-            {user?.role === "editor" && (
-              <a href="#editor" className={route === "editor" ? "active" : ""}>
-                Редакторская
-              </a>
-            )}
-          </nav>
-          <div className="header-right">
-            <span className="header-motto">ONE MORE GOOD STORY</span>
-            {user ? (
-              <div className="profile-wrap">
-                <button
-                  className="profile-button"
-                  aria-expanded={profile}
-                  onClick={() => setProfile(!profile)}
-                >
-                  <span className="avatar">
-                    {user.name.slice(0, 1).toUpperCase()}
-                  </span>
-                  <span>{user.name}</span>
-                  <ChevronDown size={14} />
-                </button>
-                {profile && (
-                  <div className="profile-menu">
-                    <strong>{user.name}</strong>
-                    <span>{user.email}</span>
-                    <button onClick={logout}>
-                      <LogOut size={16} />
-                      Выйти
-                    </button>
-                  </div>
-                )}
-              </div>
-            ) : (
-              <button
-                className="button header-login"
-                onClick={() => setAuth(true)}
-              >
-                <UserRound size={16} />
-                Войти
-              </button>
-            )}
-          </div>
-        </div>
-      </header>
+      <AppHeader
+        {...{ route, collection, user, profile, setProfile, logout, setAuth }}
+      />
       <main id="main" tabIndex={-1} className="main-container">
-        {!sessionReady ? (
-          <Loading />
-        ) : detail ? (
-          <Detail
-            slug={route.slice(5)}
-            {...{ user, revision }}
-            onAuth={() => setAuth(true)}
-            onSave={save}
-            onRemove={remove}
-            onReaction={reaction}
-          />
-        ) : route === "editor" ? (
-          <Editor
-            {...{ user, revision }}
-            onAuth={() => setAuth(true)}
-            onChanged={changed}
-          />
-        ) : (
-          <Catalog
-            key={
-              collection
-                ? "collection"
-                : `catalog-${location.hash.split("?")[1] || ""}`
-            }
-            {...{ meta, collection, user, revision }}
-            onAuth={() => setAuth(true)}
-            onSave={(...args) => {
-              save(...args)?.catch(() => {});
-            }}
-            onRemove={(...args) => {
-              remove(...args)?.catch(() => {});
-            }}
-          />
-        )}
+        <AppContent
+          {...{
+            sessionReady,
+            detail,
+            route,
+            collection,
+            user,
+            revision,
+            meta,
+            save,
+            remove,
+            reaction,
+            changed,
+            setAuth,
+          }}
+        />
       </main>
       <footer className="site-footer">
         <div>
@@ -264,4 +178,139 @@ export function App() {
       )}
     </>
   );
+}
+
+function AppHeader({
+  route,
+  collection,
+  user,
+  profile,
+  setProfile,
+  logout,
+  setAuth,
+}) {
+  return (
+    <header className="site-header">
+      <div className="header-inner">
+        <a href="#catalog" className="wordmark" aria-label="SEASON — главная">
+          <span className="brand-symbol">s</span>SEASON
+          <span className="brand-dot">.</span>
+        </a>
+        <nav className="main-nav" aria-label="Основная навигация">
+          <a
+            href="#catalog"
+            className={!collection && route !== "editor" ? "active" : ""}
+          >
+            Каталог
+          </a>
+          <a href="#collection/planned" className={collection ? "active" : ""}>
+            Моя коллекция
+          </a>
+          {user?.role === "editor" && (
+            <a href="#editor" className={route === "editor" ? "active" : ""}>
+              Редакторская
+            </a>
+          )}
+        </nav>
+        <div className="header-right">
+          <span className="header-motto">ONE MORE GOOD STORY</span>
+          {user ? (
+            <div className="profile-wrap">
+              <button
+                className="profile-button"
+                aria-expanded={profile}
+                onClick={() => setProfile(!profile)}
+              >
+                <span className="avatar">
+                  {user.name.slice(0, 1).toUpperCase()}
+                </span>
+                <span>{user.name}</span>
+                <ChevronDown size={14} />
+              </button>
+              {profile && (
+                <div className="profile-menu">
+                  <strong>{user.name}</strong>
+                  <span>{user.email}</span>
+                  <button onClick={logout}>
+                    <LogOut size={16} />
+                    Выйти
+                  </button>
+                </div>
+              )}
+            </div>
+          ) : (
+            <button
+              className="button header-login"
+              onClick={() => setAuth(true)}
+            >
+              <UserRound size={16} />
+              Войти
+            </button>
+          )}
+        </div>
+      </div>
+    </header>
+  );
+}
+function AppContent({
+  sessionReady,
+  detail,
+  route,
+  collection,
+  user,
+  revision,
+  meta,
+  save,
+  remove,
+  reaction,
+  changed,
+  setAuth,
+}) {
+  return !sessionReady ? (
+    <Loading />
+  ) : detail ? (
+    <Detail
+      slug={route.slice(5)}
+      {...{ user, revision }}
+      onAuth={() => setAuth(true)}
+      onSave={save}
+      onRemove={remove}
+      onReaction={reaction}
+    />
+  ) : route === "editor" ? (
+    <Editor
+      {...{ user, revision }}
+      onAuth={() => setAuth(true)}
+      onChanged={changed}
+    />
+  ) : (
+    <Catalog
+      key={
+        collection
+          ? "collection"
+          : `catalog-${location.hash.split("?")[1] || ""}`
+      }
+      {...{ meta, collection, user, revision }}
+      onAuth={() => setAuth(true)}
+      onSave={(...args) => {
+        save(...args)?.catch(() => {});
+      }}
+      onRemove={(...args) => {
+        remove(...args)?.catch(() => {});
+      }}
+    />
+  );
+}
+
+function saveMessage(show, status, extra) {
+  if (extra.note !== undefined) return "Заметка сохранена";
+  if (extra.progress !== undefined) return "Прогресс обновлён";
+  return `«${show.title}» · ${statuses[status].toLowerCase()}`;
+}
+function reactionMessage(value) {
+  return {
+    1: "Сохранили: вам нравится",
+    [-1]: "Сохранили: вам не нравится",
+    0: "Оценка убрана",
+  }[value];
 }

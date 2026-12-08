@@ -54,11 +54,6 @@ export function Detail({
   if (error)
     return <ErrorState message={error} onRetry={() => setRetry(retry + 1)} />;
   if (!show) return <Loading />;
-  const selected =
-    show.seasons.find((s) => s.number === season) || show.seasons[0];
-  const offset = show.seasons
-    .filter((s) => s.number < (selected?.number || 1))
-    .reduce((sum, s) => sum + s.episodes.length, 0);
   const progress = show.library?.progress || 0;
   async function action(work) {
     if (!user) {
@@ -123,61 +118,9 @@ export function Detail({
             ))}
           </div>
           <p className="detail-summary">{show.summary}</p>
-          <div className="detail-actions">
-            <label className="button primary status-select">
-              <Bookmark size={17} />
-              <select
-                aria-label="Статус в моей коллекции"
-                value={show.library?.status || ""}
-                disabled={busy}
-                onChange={(event) =>
-                  action(() => onSave(show, event.target.value))
-                }
-              >
-                <option value="" disabled>
-                  В мою коллекцию
-                </option>
-                {Object.entries(statuses).map(([key, label]) => (
-                  <option key={key} value={key}>
-                    {label}
-                  </option>
-                ))}
-              </select>
-              <ChevronDown size={17} />
-            </label>
-            <button
-              aria-pressed={show.reaction === 1}
-              aria-label="Мне нравится"
-              className={`reaction-button ${show.reaction === 1 ? "active" : ""}`}
-              disabled={busy}
-              onClick={() =>
-                action(() => onReaction(show, show.reaction === 1 ? 0 : 1))
-              }
-            >
-              <ThumbsUp size={20} />
-            </button>
-            <button
-              aria-pressed={show.reaction === -1}
-              aria-label="Мне не нравится"
-              className={`reaction-button ${show.reaction === -1 ? "active" : ""}`}
-              disabled={busy}
-              onClick={() =>
-                action(() => onReaction(show, show.reaction === -1 ? 0 : -1))
-              }
-            >
-              <ThumbsDown size={20} />
-            </button>
-            {show.library && (
-              <button
-                className="icon-button remove-library"
-                aria-label="Убрать из коллекции"
-                disabled={busy}
-                onClick={() => action(() => onRemove(show))}
-              >
-                <X size={19} />
-              </button>
-            )}
-          </div>
+          <ShowActions
+            {...{ show, busy, action, onSave, onReaction, onRemove }}
+          />
           {show.library && (
             <div className="progress-block">
               <div>
@@ -212,69 +155,9 @@ export function Detail({
         </div>
       </section>
       <div className="detail-lower">
-        <section className="episodes-section">
-          <div className="section-label">ЕЩЁ ОДНА СЕРИЯ?</div>
-          <h2>По сезонам</h2>
-          <div className="season-tabs" role="tablist" aria-label="Сезоны">
-            {show.seasons.map((s) => (
-              <button
-                role="tab"
-                aria-selected={selected?.number === s.number}
-                key={s.number}
-                className={selected?.number === s.number ? "active" : ""}
-                onClick={() => setSeason(s.number)}
-              >
-                Сезон {s.number}
-                <span>{s.episodes.length}</span>
-              </button>
-            ))}
-          </div>
-          <div
-            className="episode-list"
-            role="tabpanel"
-            aria-label={`Сезон ${selected?.number}`}
-          >
-            {selected?.episodes.map((episode, index) => {
-              const viewed = offset + index + 1 <= progress;
-              return (
-                <button
-                  key={episode.id}
-                  className={`episode-row ${viewed ? "viewed" : ""}`}
-                  disabled={busy}
-                  onClick={() =>
-                    action(() =>
-                      onSave(show, "watching", {
-                        progress: viewed ? offset + index : offset + index + 1,
-                      }),
-                    )
-                  }
-                  aria-label={`${viewed ? "Отменить просмотр до" : "Отметить просмотр до"} серии ${episode.number}: ${episode.name}`}
-                >
-                  <span className="episode-number">
-                    {String(episode.number).padStart(2, "0")}
-                  </span>
-                  <div>
-                    <strong>{episode.name}</strong>
-                    <span>
-                      {new Date(episode.airdate).toLocaleDateString("ru-RU", {
-                        year: "numeric",
-                        month: "short",
-                        day: "numeric",
-                      })}{" "}
-                      · {episode.runtime} мин
-                    </span>
-                  </div>
-                  <span className="episode-check">
-                    {viewed ? <Check size={17} /> : <Plus size={17} />}
-                  </span>
-                </button>
-              );
-            })}
-          </div>
-          <p className="muted tiny">
-            Отметка серии сохраняет просмотр до неё включительно.
-          </p>
-        </section>
+        <EpisodesSection
+          {...{ show, season, setSeason, progress, busy, action, onSave }}
+        />
         <aside className="note-panel">
           <div className="section-label">НА ПАМЯТЬ</div>
           <h2>Личная заметка</h2>
@@ -323,5 +206,143 @@ export function Detail({
         </aside>
       </div>
     </>
+  );
+}
+
+function EpisodesSection({
+  show,
+  season,
+  setSeason,
+  progress,
+  busy,
+  action,
+  onSave,
+}) {
+  const selected =
+    show.seasons.find((s) => s.number === season) || show.seasons[0];
+  const offset = show.seasons
+    .filter((s) => s.number < (selected?.number || 1))
+    .reduce((sum, s) => sum + s.episodes.length, 0);
+  return (
+    <section className="episodes-section">
+      <div className="section-label">ЕЩЁ ОДНА СЕРИЯ?</div>
+      <h2>По сезонам</h2>
+      <div className="season-tabs" role="tablist" aria-label="Сезоны">
+        {show.seasons.map((s) => (
+          <button
+            role="tab"
+            aria-selected={selected?.number === s.number}
+            key={s.number}
+            className={selected?.number === s.number ? "active" : ""}
+            onClick={() => setSeason(s.number)}
+          >
+            Сезон {s.number}
+            <span>{s.episodes.length}</span>
+          </button>
+        ))}
+      </div>
+      <div
+        className="episode-list"
+        role="tabpanel"
+        aria-label={`Сезон ${selected?.number}`}
+      >
+        {selected?.episodes.map((episode, index) => {
+          const viewed = offset + index + 1 <= progress;
+          return (
+            <button
+              key={episode.id}
+              className={`episode-row ${viewed ? "viewed" : ""}`}
+              disabled={busy}
+              onClick={() =>
+                action(() =>
+                  onSave(show, "watching", {
+                    progress: viewed ? offset + index : offset + index + 1,
+                  }),
+                )
+              }
+              aria-label={`${viewed ? "Отменить просмотр до" : "Отметить просмотр до"} серии ${episode.number}: ${episode.name}`}
+            >
+              <span className="episode-number">
+                {String(episode.number).padStart(2, "0")}
+              </span>
+              <div>
+                <strong>{episode.name}</strong>
+                <span>
+                  {new Date(episode.airdate).toLocaleDateString("ru-RU", {
+                    year: "numeric",
+                    month: "short",
+                    day: "numeric",
+                  })}{" "}
+                  · {episode.runtime} мин
+                </span>
+              </div>
+              <span className="episode-check">
+                {viewed ? <Check size={17} /> : <Plus size={17} />}
+              </span>
+            </button>
+          );
+        })}
+      </div>
+      <p className="muted tiny">
+        Отметка серии сохраняет просмотр до неё включительно.
+      </p>
+    </section>
+  );
+}
+function ShowActions({ show, busy, action, onSave, onReaction, onRemove }) {
+  return (
+    <div className="detail-actions">
+      <label className="button primary status-select">
+        <Bookmark size={17} />
+        <select
+          aria-label="Статус в моей коллекции"
+          value={show.library?.status || ""}
+          disabled={busy}
+          onChange={(event) => action(() => onSave(show, event.target.value))}
+        >
+          <option value="" disabled>
+            В мою коллекцию
+          </option>
+          {Object.entries(statuses).map(([key, label]) => (
+            <option key={key} value={key}>
+              {label}
+            </option>
+          ))}
+        </select>
+        <ChevronDown size={17} />
+      </label>
+      <button
+        aria-pressed={show.reaction === 1}
+        aria-label="Мне нравится"
+        className={`reaction-button ${show.reaction === 1 ? "active" : ""}`}
+        disabled={busy}
+        onClick={() =>
+          action(() => onReaction(show, show.reaction === 1 ? 0 : 1))
+        }
+      >
+        <ThumbsUp size={20} />
+      </button>
+      <button
+        aria-pressed={show.reaction === -1}
+        aria-label="Мне не нравится"
+        className={`reaction-button ${show.reaction === -1 ? "active" : ""}`}
+        disabled={busy}
+        onClick={() =>
+          action(() => onReaction(show, show.reaction === -1 ? 0 : -1))
+        }
+      >
+        <ThumbsDown size={20} />
+      </button>
+      {show.library && (
+        <button
+          className="icon-button remove-library"
+          aria-label="Убрать из коллекции"
+          disabled={busy}
+          onClick={() => action(() => onRemove(show))}
+        >
+          <X size={19} />
+        </button>
+      )}
+    </div>
   );
 }

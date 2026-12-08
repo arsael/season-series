@@ -10,3 +10,4 @@ evidence/private/
 *.dump
 *.log
 .DS_Store
+.onreza/
