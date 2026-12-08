@@ -1,0 +1,692 @@
+{
+  "at": "2026-12-07T08:43:45.172Z",
+  "database": "local season, demonstration data only",
+  "constraints": [
+    {
+      "table_name": "aliases",
+      "conname": "aliases_pkey",
+      "contype": "p",
+      "definition": "PRIMARY KEY (id)"
+    },
+    {
+      "table_name": "aliases",
+      "conname": "aliases_show_id_fkey",
+      "contype": "f",
+      "definition": "FOREIGN KEY (show_id) REFERENCES season.shows(id) ON DELETE CASCADE"
+    },
+    {
+      "table_name": "aliases",
+      "conname": "aliases_show_id_name_key",
+      "contype": "u",
+      "definition": "UNIQUE (show_id, name)"
+    },
+    {
+      "table_name": "audit_log",
+      "conname": "audit_log_pkey",
+      "contype": "p",
+      "definition": "PRIMARY KEY (id)"
+    },
+    {
+      "table_name": "episodes",
+      "conname": "episodes_number_check",
+      "contype": "c",
+      "definition": "CHECK ((number > 0))"
+    },
+    {
+      "table_name": "episodes",
+      "conname": "episodes_pkey",
+      "contype": "p",
+      "definition": "PRIMARY KEY (id)"
+    },
+    {
+      "table_name": "episodes",
+      "conname": "episodes_runtime_check",
+      "contype": "c",
+      "definition": "CHECK (((runtime >= 1) AND (runtime <= 240)))"
+    },
+    {
+      "table_name": "episodes",
+      "conname": "episodes_season_id_fkey",
+      "contype": "f",
+      "definition": "FOREIGN KEY (season_id) REFERENCES season.seasons(id) ON DELETE CASCADE"
+    },
+    {
+      "table_name": "episodes",
+      "conname": "episodes_season_id_number_key",
+      "contype": "u",
+      "definition": "UNIQUE (season_id, number)"
+    },
+    {
+      "table_name": "genres",
+      "conname": "genres_name_key",
+      "contype": "u",
+      "definition": "UNIQUE (name)"
+    },
+    {
+      "table_name": "genres",
+      "conname": "genres_pkey",
+      "contype": "p",
+      "definition": "PRIMARY KEY (id)"
+    },
+    {
+      "table_name": "library",
+      "conname": "library_note_check",
+      "contype": "c",
+      "definition": "CHECK ((length(note) <= 500))"
+    },
+    {
+      "table_name": "library",
+      "conname": "library_pkey",
+      "contype": "p",
+      "definition": "PRIMARY KEY (user_id, show_id)"
+    },
+    {
+      "table_name": "library",
+      "conname": "library_progress_check",
+      "contype": "c",
+      "definition": "CHECK ((progress >= 0))"
+    },
+    {
+      "table_name": "library",
+      "conname": "library_show_id_fkey",
+      "contype": "f",
+      "definition": "FOREIGN KEY (show_id) REFERENCES season.shows(id) ON DELETE CASCADE"
+    },
+    {
+      "table_name": "library",
+      "conname": "library_status_check",
+      "contype": "c",
+      "definition": "CHECK ((status = ANY (ARRAY['planned'::text, 'watching'::text, 'completed'::text, 'dropped'::text])))"
+    },
+    {
+      "table_name": "library",
+      "conname": "library_user_id_fkey",
+      "contype": "f",
+      "definition": "FOREIGN KEY (user_id) REFERENCES season.users(id) ON DELETE CASCADE"
+    },
+    {
+      "table_name": "login_attempts",
+      "conname": "login_attempts_attempts_check",
+      "contype": "c",
+      "definition": "CHECK ((attempts > 0))"
+    },
+    {
+      "table_name": "login_attempts",
+      "conname": "login_attempts_pkey",
+      "contype": "p",
+      "definition": "PRIMARY KEY (key_hash)"
+    },
+    {
+      "table_name": "reactions",
+      "conname": "reactions_pkey",
+      "contype": "p",
+      "definition": "PRIMARY KEY (user_id, show_id)"
+    },
+    {
+      "table_name": "reactions",
+      "conname": "reactions_show_id_fkey",
+      "contype": "f",
+      "definition": "FOREIGN KEY (show_id) REFERENCES season.shows(id) ON DELETE CASCADE"
+    },
+    {
+      "table_name": "reactions",
+      "conname": "reactions_user_id_fkey",
+      "contype": "f",
+      "definition": "FOREIGN KEY (user_id) REFERENCES season.users(id) ON DELETE CASCADE"
+    },
+    {
+      "table_name": "reactions",
+      "conname": "reactions_value_check",
+      "contype": "c",
+      "definition": "CHECK ((value = ANY (ARRAY['-1'::integer, 1])))"
+    },
+    {
+      "table_name": "seasons",
+      "conname": "seasons_number_check",
+      "contype": "c",
+      "definition": "CHECK ((number > 0))"
+    },
+    {
+      "table_name": "seasons",
+      "conname": "seasons_pkey",
+      "contype": "p",
+      "definition": "PRIMARY KEY (id)"
+    },
+    {
+      "table_name": "seasons",
+      "conname": "seasons_show_id_fkey",
+      "contype": "f",
+      "definition": "FOREIGN KEY (show_id) REFERENCES season.shows(id) ON DELETE CASCADE"
+    },
+    {
+      "table_name": "seasons",
+      "conname": "seasons_show_id_number_key",
+      "contype": "u",
+      "definition": "UNIQUE (show_id, number)"
+    },
+    {
+      "table_name": "sessions",
+      "conname": "sessions_pkey",
+      "contype": "p",
+      "definition": "PRIMARY KEY (token_hash)"
+    },
+    {
+      "table_name": "sessions",
+      "conname": "sessions_token_hash_check",
+      "contype": "c",
+      "definition": "CHECK ((length(token_hash) = 64))"
+    },
+    {
+      "table_name": "sessions",
+      "conname": "sessions_user_id_fkey",
+      "contype": "f",
+      "definition": "FOREIGN KEY (user_id) REFERENCES season.users(id) ON DELETE CASCADE"
+    },
+    {
+      "table_name": "show_genres",
+      "conname": "show_genres_genre_id_fkey",
+      "contype": "f",
+      "definition": "FOREIGN KEY (genre_id) REFERENCES season.genres(id) ON DELETE RESTRICT"
+    },
+    {
+      "table_name": "show_genres",
+      "conname": "show_genres_pkey",
+      "contype": "p",
+      "definition": "PRIMARY KEY (show_id, genre_id)"
+    },
+    {
+      "table_name": "show_genres",
+      "conname": "show_genres_show_id_fkey",
+      "contype": "f",
+      "definition": "FOREIGN KEY (show_id) REFERENCES season.shows(id) ON DELETE CASCADE"
+    },
+    {
+      "table_name": "shows",
+      "conname": "shows_age_limit_check",
+      "contype": "c",
+      "definition": "CHECK ((age_limit = ANY (ARRAY[0, 6, 12, 16, 18])))"
+    },
+    {
+      "table_name": "shows",
+      "conname": "shows_image_url_check",
+      "contype": "c",
+      "definition": "CHECK ((image_url ~~ 'https://%'::text))"
+    },
+    {
+      "table_name": "shows",
+      "conname": "shows_pkey",
+      "contype": "p",
+      "definition": "PRIMARY KEY (id)"
+    },
+    {
+      "table_name": "shows",
+      "conname": "shows_rating_check",
+      "contype": "c",
+      "definition": "CHECK (((rating >= (0)::numeric) AND (rating <= (10)::numeric)))"
+    },
+    {
+      "table_name": "shows",
+      "conname": "shows_runtime_check",
+      "contype": "c",
+      "definition": "CHECK (((runtime >= 1) AND (runtime <= 240)))"
+    },
+    {
+      "table_name": "shows",
+      "conname": "shows_slug_check",
+      "contype": "c",
+      "definition": "CHECK ((slug ~ '^[a-z0-9]+(-[a-z0-9]+)*$'::text))"
+    },
+    {
+      "table_name": "shows",
+      "conname": "shows_slug_key",
+      "contype": "u",
+      "definition": "UNIQUE (slug)"
+    },
+    {
+      "table_name": "shows",
+      "conname": "shows_source_url_check",
+      "contype": "c",
+      "definition": "CHECK ((source_url ~~ 'https://%'::text))"
+    },
+    {
+      "table_name": "shows",
+      "conname": "shows_status_check",
+      "contype": "c",
+      "definition": "CHECK ((status = ANY (ARRAY['running'::text, 'ended'::text, 'upcoming'::text])))"
+    },
+    {
+      "table_name": "shows",
+      "conname": "shows_summary_check",
+      "contype": "c",
+      "definition": "CHECK (((length(summary) >= 20) AND (length(summary) <= 2000)))"
+    },
+    {
+      "table_name": "shows",
+      "conname": "shows_title_check",
+      "contype": "c",
+      "definition": "CHECK (((length(title) >= 1) AND (length(title) <= 120)))"
+    },
+    {
+      "table_name": "shows",
+      "conname": "shows_year_check",
+      "contype": "c",
+      "definition": "CHECK (((year >= 1900) AND (year <= 2100)))"
+    },
+    {
+      "table_name": "users",
+      "conname": "users_email_check",
+      "contype": "c",
+      "definition": "CHECK (((email = lower(email)) AND ((length(email) >= 5) AND (length(email) <= 254))))"
+    },
+    {
+      "table_name": "users",
+      "conname": "users_email_key",
+      "contype": "u",
+      "definition": "UNIQUE (email)"
+    },
+    {
+      "table_name": "users",
+      "conname": "users_name_check",
+      "contype": "c",
+      "definition": "CHECK (((length(name) >= 2) AND (length(name) <= 60)))"
+    },
+    {
+      "table_name": "users",
+      "conname": "users_pkey",
+      "contype": "p",
+      "definition": "PRIMARY KEY (id)"
+    },
+    {
+      "table_name": "users",
+      "conname": "users_role_check",
+      "contype": "c",
+      "definition": "CHECK ((role = ANY (ARRAY['viewer'::text, 'editor'::text])))"
+    }
+  ],
+  "indexes": [
+    {
+      "tablename": "aliases",
+      "indexname": "aliases_pkey",
+      "indexdef": "CREATE UNIQUE INDEX aliases_pkey ON season.aliases USING btree (id)"
+    },
+    {
+      "tablename": "aliases",
+      "indexname": "aliases_show_id_name_key",
+      "indexdef": "CREATE UNIQUE INDEX aliases_show_id_name_key ON season.aliases USING btree (show_id, name)"
+    },
+    {
+      "tablename": "audit_log",
+      "indexname": "audit_log_pkey",
+      "indexdef": "CREATE UNIQUE INDEX audit_log_pkey ON season.audit_log USING btree (id)"
+    },
+    {
+      "tablename": "episodes",
+      "indexname": "episodes_pkey",
+      "indexdef": "CREATE UNIQUE INDEX episodes_pkey ON season.episodes USING btree (id)"
+    },
+    {
+      "tablename": "episodes",
+      "indexname": "episodes_season_id_number_key",
+      "indexdef": "CREATE UNIQUE INDEX episodes_season_id_number_key ON season.episodes USING btree (season_id, number)"
+    },
+    {
+      "tablename": "genres",
+      "indexname": "genres_name_key",
+      "indexdef": "CREATE UNIQUE INDEX genres_name_key ON season.genres USING btree (name)"
+    },
+    {
+      "tablename": "genres",
+      "indexname": "genres_pkey",
+      "indexdef": "CREATE UNIQUE INDEX genres_pkey ON season.genres USING btree (id)"
+    },
+    {
+      "tablename": "library",
+      "indexname": "library_pkey",
+      "indexdef": "CREATE UNIQUE INDEX library_pkey ON season.library USING btree (user_id, show_id)"
+    },
+    {
+      "tablename": "login_attempts",
+      "indexname": "login_attempts_pkey",
+      "indexdef": "CREATE UNIQUE INDEX login_attempts_pkey ON season.login_attempts USING btree (key_hash)"
+    },
+    {
+      "tablename": "reactions",
+      "indexname": "reactions_pkey",
+      "indexdef": "CREATE UNIQUE INDEX reactions_pkey ON season.reactions USING btree (user_id, show_id)"
+    },
+    {
+      "tablename": "seasons",
+      "indexname": "seasons_pkey",
+      "indexdef": "CREATE UNIQUE INDEX seasons_pkey ON season.seasons USING btree (id)"
+    },
+    {
+      "tablename": "seasons",
+      "indexname": "seasons_show_id_number_key",
+      "indexdef": "CREATE UNIQUE INDEX seasons_show_id_number_key ON season.seasons USING btree (show_id, number)"
+    },
+    {
+      "tablename": "sessions",
+      "indexname": "sessions_expiry_idx",
+      "indexdef": "CREATE INDEX sessions_expiry_idx ON season.sessions USING btree (expires_at)"
+    },
+    {
+      "tablename": "sessions",
+      "indexname": "sessions_pkey",
+      "indexdef": "CREATE UNIQUE INDEX sessions_pkey ON season.sessions USING btree (token_hash)"
+    },
+    {
+      "tablename": "show_genres",
+      "indexname": "show_genres_genre_idx",
+      "indexdef": "CREATE INDEX show_genres_genre_idx ON season.show_genres USING btree (genre_id, show_id)"
+    },
+    {
+      "tablename": "show_genres",
+      "indexname": "show_genres_pkey",
+      "indexdef": "CREATE UNIQUE INDEX show_genres_pkey ON season.show_genres USING btree (show_id, genre_id)"
+    },
+    {
+      "tablename": "shows",
+      "indexname": "shows_pkey",
+      "indexdef": "CREATE UNIQUE INDEX shows_pkey ON season.shows USING btree (id)"
+    },
+    {
+      "tablename": "shows",
+      "indexname": "shows_rating_idx",
+      "indexdef": "CREATE INDEX shows_rating_idx ON season.shows USING btree (rating DESC NULLS LAST)"
+    },
+    {
+      "tablename": "shows",
+      "indexname": "shows_slug_key",
+      "indexdef": "CREATE UNIQUE INDEX shows_slug_key ON season.shows USING btree (slug)"
+    },
+    {
+      "tablename": "shows",
+      "indexname": "shows_year_idx",
+      "indexdef": "CREATE INDEX shows_year_idx ON season.shows USING btree (year DESC)"
+    },
+    {
+      "tablename": "users",
+      "indexname": "users_email_key",
+      "indexdef": "CREATE UNIQUE INDEX users_email_key ON season.users USING btree (email)"
+    },
+    {
+      "tablename": "users",
+      "indexname": "users_pkey",
+      "indexdef": "CREATE UNIQUE INDEX users_pkey ON season.users USING btree (id)"
+    }
+  ],
+  "plans": [
+    {
+      "name": "catalog_by_year",
+      "sql": "SELECT id,title,year FROM season.shows WHERE year>=2020 ORDER BY year DESC LIMIT 5",
+      "plan": [
+        {
+          "Plan": {
+            "Node Type": "Limit",
+            "Parallel Aware": false,
+            "Async Capable": false,
+            "Startup Cost": 0.14,
+            "Total Cost": 2.98,
+            "Plan Rows": 5,
+            "Plan Width": 40,
+            "Actual Startup Time": 0.006,
+            "Actual Total Time": 0.009,
+            "Actual Rows": 5,
+            "Actual Loops": 1,
+            "Shared Hit Blocks": 5,
+            "Shared Read Blocks": 0,
+            "Shared Dirtied Blocks": 0,
+            "Shared Written Blocks": 0,
+            "Local Hit Blocks": 0,
+            "Local Read Blocks": 0,
+            "Local Dirtied Blocks": 0,
+            "Local Written Blocks": 0,
+            "Temp Read Blocks": 0,
+            "Temp Written Blocks": 0,
+            "Plans": [
+              {
+                "Node Type": "Index Scan",
+                "Parent Relationship": "Outer",
+                "Parallel Aware": false,
+                "Async Capable": false,
+                "Scan Direction": "Forward",
+                "Index Name": "shows_year_idx",
+                "Relation Name": "shows",
+                "Alias": "shows",
+                "Startup Cost": 0.14,
+                "Total Cost": 45.55,
+                "Plan Rows": 80,
+                "Plan Width": 40,
+                "Actual Startup Time": 0.005,
+                "Actual Total Time": 0.008,
+                "Actual Rows": 5,
+                "Actual Loops": 1,
+                "Index Cond": "(year >= 2020)",
+                "Rows Removed by Index Recheck": 0,
+                "Shared Hit Blocks": 5,
+                "Shared Read Blocks": 0,
+                "Shared Dirtied Blocks": 0,
+                "Shared Written Blocks": 0,
+                "Local Hit Blocks": 0,
+                "Local Read Blocks": 0,
+                "Local Dirtied Blocks": 0,
+                "Local Written Blocks": 0,
+                "Temp Read Blocks": 0,
+                "Temp Written Blocks": 0
+              }
+            ]
+          },
+          "Planning": {
+            "Shared Hit Blocks": 106,
+            "Shared Read Blocks": 0,
+            "Shared Dirtied Blocks": 0,
+            "Shared Written Blocks": 0,
+            "Local Hit Blocks": 0,
+            "Local Read Blocks": 0,
+            "Local Dirtied Blocks": 0,
+            "Local Written Blocks": 0,
+            "Temp Read Blocks": 0,
+            "Temp Written Blocks": 0
+          },
+          "Planning Time": 0.204,
+          "Triggers": [],
+          "Execution Time": 0.013
+        }
+      ]
+    },
+    {
+      "name": "genre_join",
+      "sql": "SELECT s.id,s.title FROM season.shows s JOIN season.show_genres sg ON sg.show_id=s.id JOIN season.genres g ON g.id=sg.genre_id WHERE g.name='Драма'",
+      "plan": [
+        {
+          "Plan": {
+            "Node Type": "Nested Loop",
+            "Parallel Aware": false,
+            "Async Capable": false,
+            "Join Type": "Inner",
+            "Startup Cost": 1.36,
+            "Total Cost": 6.21,
+            "Plan Rows": 3,
+            "Plan Width": 36,
+            "Actual Startup Time": 0.007,
+            "Actual Total Time": 0.015,
+            "Actual Rows": 15,
+            "Actual Loops": 1,
+            "Inner Unique": true,
+            "Shared Hit Blocks": 32,
+            "Shared Read Blocks": 0,
+            "Shared Dirtied Blocks": 0,
+            "Shared Written Blocks": 0,
+            "Local Hit Blocks": 0,
+            "Local Read Blocks": 0,
+            "Local Dirtied Blocks": 0,
+            "Local Written Blocks": 0,
+            "Temp Read Blocks": 0,
+            "Temp Written Blocks": 0,
+            "Plans": [
+              {
+                "Node Type": "Hash Join",
+                "Parent Relationship": "Outer",
+                "Parallel Aware": false,
+                "Async Capable": false,
+                "Join Type": "Inner",
+                "Startup Cost": 1.21,
+                "Total Cost": 2.89,
+                "Plan Rows": 3,
+                "Plan Width": 4,
+                "Actual Startup Time": 0.006,
+                "Actual Total Time": 0.009,
+                "Actual Rows": 15,
+                "Actual Loops": 1,
+                "Inner Unique": true,
+                "Hash Cond": "(sg.genre_id = g.id)",
+                "Shared Hit Blocks": 2,
+                "Shared Read Blocks": 0,
+                "Shared Dirtied Blocks": 0,
+                "Shared Written Blocks": 0,
+                "Local Hit Blocks": 0,
+                "Local Read Blocks": 0,
+                "Local Dirtied Blocks": 0,
+                "Local Written Blocks": 0,
+                "Temp Read Blocks": 0,
+                "Temp Written Blocks": 0,
+                "Plans": [
+                  {
+                    "Node Type": "Seq Scan",
+                    "Parent Relationship": "Outer",
+                    "Parallel Aware": false,
+                    "Async Capable": false,
+                    "Relation Name": "show_genres",
+                    "Alias": "sg",
+                    "Startup Cost": 0,
+                    "Total Cost": 1.51,
+                    "Plan Rows": 51,
+                    "Plan Width": 8,
+                    "Actual Startup Time": 0.002,
+                    "Actual Total Time": 0.002,
+                    "Actual Rows": 51,
+                    "Actual Loops": 1,
+                    "Shared Hit Blocks": 1,
+                    "Shared Read Blocks": 0,
+                    "Shared Dirtied Blocks": 0,
+                    "Shared Written Blocks": 0,
+                    "Local Hit Blocks": 0,
+                    "Local Read Blocks": 0,
+                    "Local Dirtied Blocks": 0,
+                    "Local Written Blocks": 0,
+                    "Temp Read Blocks": 0,
+                    "Temp Written Blocks": 0
+                  },
+                  {
+                    "Node Type": "Hash",
+                    "Parent Relationship": "Inner",
+                    "Parallel Aware": false,
+                    "Async Capable": false,
+                    "Startup Cost": 1.2,
+                    "Total Cost": 1.2,
+                    "Plan Rows": 1,
+                    "Plan Width": 4,
+                    "Actual Startup Time": 0.003,
+                    "Actual Total Time": 0.003,
+                    "Actual Rows": 1,
+                    "Actual Loops": 1,
+                    "Hash Buckets": 1024,
+                    "Original Hash Buckets": 1024,
+                    "Hash Batches": 1,
+                    "Original Hash Batches": 1,
+                    "Peak Memory Usage": 9,
+                    "Shared Hit Blocks": 1,
+                    "Shared Read Blocks": 0,
+                    "Shared Dirtied Blocks": 0,
+                    "Shared Written Blocks": 0,
+                    "Local Hit Blocks": 0,
+                    "Local Read Blocks": 0,
+                    "Local Dirtied Blocks": 0,
+                    "Local Written Blocks": 0,
+                    "Temp Read Blocks": 0,
+                    "Temp Written Blocks": 0,
+                    "Plans": [
+                      {
+                        "Node Type": "Seq Scan",
+                        "Parent Relationship": "Outer",
+                        "Parallel Aware": false,
+                        "Async Capable": false,
+                        "Relation Name": "genres",
+                        "Alias": "g",
+                        "Startup Cost": 0,
+                        "Total Cost": 1.2,
+                        "Plan Rows": 1,
+                        "Plan Width": 4,
+                        "Actual Startup Time": 0.002,
+                        "Actual Total Time": 0.002,
+                        "Actual Rows": 1,
+                        "Actual Loops": 1,
+                        "Filter": "(name = 'Драма'::text)",
+                        "Rows Removed by Filter": 15,
+                        "Shared Hit Blocks": 1,
+                        "Shared Read Blocks": 0,
+                        "Shared Dirtied Blocks": 0,
+                        "Shared Written Blocks": 0,
+                        "Local Hit Blocks": 0,
+                        "Local Read Blocks": 0,
+                        "Local Dirtied Blocks": 0,
+                        "Local Written Blocks": 0,
+                        "Temp Read Blocks": 0,
+                        "Temp Written Blocks": 0
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "Node Type": "Index Scan",
+                "Parent Relationship": "Inner",
+                "Parallel Aware": false,
+                "Async Capable": false,
+                "Scan Direction": "Forward",
+                "Index Name": "shows_pkey",
+                "Relation Name": "shows",
+                "Alias": "s",
+                "Startup Cost": 0.14,
+                "Total Cost": 1.1,
+                "Plan Rows": 1,
+                "Plan Width": 36,
+                "Actual Startup Time": 0,
+                "Actual Total Time": 0,
+                "Actual Rows": 1,
+                "Actual Loops": 15,
+                "Index Cond": "(id = sg.show_id)",
+                "Rows Removed by Index Recheck": 0,
+                "Shared Hit Blocks": 30,
+                "Shared Read Blocks": 0,
+                "Shared Dirtied Blocks": 0,
+                "Shared Written Blocks": 0,
+                "Local Hit Blocks": 0,
+                "Local Read Blocks": 0,
+                "Local Dirtied Blocks": 0,
+                "Local Written Blocks": 0,
+                "Temp Read Blocks": 0,
+                "Temp Written Blocks": 0
+              }
+            ]
+          },
+          "Planning": {
+            "Shared Hit Blocks": 81,
+            "Shared Read Blocks": 0,
+            "Shared Dirtied Blocks": 0,
+            "Shared Written Blocks": 0,
+            "Local Hit Blocks": 0,
+            "Local Read Blocks": 0,
+            "Local Dirtied Blocks": 0,
+            "Local Written Blocks": 0,
+            "Temp Read Blocks": 0,
+            "Temp Written Blocks": 0
+          },
+          "Planning Time": 0.241,
+          "Triggers": [],
+          "Execution Time": 0.02
+        }
+      ]
+    }
+  ]
+}

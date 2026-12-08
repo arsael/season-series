@@ -81,8 +81,9 @@ export default {
         headers: security,
       });
     const file =
-      assets[url.pathname] ||
-      (url.pathname === "/" ? assets["/index.html"] : null);
+      assets[
+        url.pathname.endsWith("/") ? url.pathname + "index.html" : url.pathname
+      ] || (url.pathname === "/" ? assets["/index.html"] : null);
     if (!file)
       return new Response("Not found", { status: 404, headers: security });
     const headers = {

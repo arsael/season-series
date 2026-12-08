@@ -1,6 +1,6 @@
 {
-  "started_at": "2026-12-07T07:36:02.858Z",
-  "finished_at": "2026-12-07T07:36:05.114Z",
+  "started_at": "2026-12-07T08:42:59.473Z",
+  "finished_at": "2026-12-07T08:42:59.683Z",
   "command": [
     "node",
     "scripts/backup-restore.mjs"
@@ -9,7 +9,7 @@
 }
 
 {
-  "at": "2026-12-07T07:36:05.108Z",
+  "at": "2026-12-07T08:42:59.677Z",
   "method": "pg_dump custom format + pg_restore into independent database",
   "postgres": "PostgreSQL 17.9 on x86_64-apple-darwin24.6.0, compiled by Apple clang version 17.0.0 (clang-1700.6.3.2), 64-bit",
   "tables": [
@@ -100,41 +100,53 @@
     {
       "table": "sessions",
       "source": {
-        "rows": 0,
-        "digest": "d41d8cd98f00b204e9800998ecf8427e"
+        "rows": 2,
+        "digest": "ae711daf61eb36dce4821a95ba18dba6"
       },
       "restored": {
-        "rows": 0,
-        "digest": "d41d8cd98f00b204e9800998ecf8427e"
+        "rows": 2,
+        "digest": "ae711daf61eb36dce4821a95ba18dba6"
       },
       "match": true
     },
     {
       "table": "library",
       "source": {
-        "rows": 0,
-        "digest": "d41d8cd98f00b204e9800998ecf8427e"
+        "rows": 1,
+        "digest": "60c635fea59efa35a28fa26b479ba101"
       },
       "restored": {
-        "rows": 0,
-        "digest": "d41d8cd98f00b204e9800998ecf8427e"
+        "rows": 1,
+        "digest": "60c635fea59efa35a28fa26b479ba101"
       },
       "match": true
     },
     {
       "table": "reactions",
       "source": {
-        "rows": 0,
-        "digest": "d41d8cd98f00b204e9800998ecf8427e"
+        "rows": 1,
+        "digest": "8c9aa781335e27de3d5f5212e6faa160"
       },
       "restored": {
-        "rows": 0,
-        "digest": "d41d8cd98f00b204e9800998ecf8427e"
+        "rows": 1,
+        "digest": "8c9aa781335e27de3d5f5212e6faa160"
       },
       "match": true
     },
     {
       "table": "audit_log",
+      "source": {
+        "rows": 4,
+        "digest": "2553fa5c07e541c0e7061f00f99271ee"
+      },
+      "restored": {
+        "rows": 4,
+        "digest": "2553fa5c07e541c0e7061f00f99271ee"
+      },
+      "match": true
+    },
+    {
+      "table": "login_attempts",
       "source": {
         "rows": 0,
         "digest": "d41d8cd98f00b204e9800998ecf8427e"
@@ -147,5 +159,5 @@
     }
   ],
   "allMatch": true,
-  "dumpBytes": 53773
+  "dumpBytes": 54263
 }

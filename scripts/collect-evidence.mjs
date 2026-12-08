@@ -2,9 +2,10 @@ import assert from "node:assert/strict";
 import { mkdir, writeFile } from "node:fs/promises";
 import { setTimeout as delay } from "node:timers/promises";
 const origin =
-  process.env.SEASON_ORIGIN || "https://season-series.arsael.workers.dev";
+  process.env.SEASON_ORIGIN ||
+  "https://retired.invalid";
 if (
-  !/^https:\/\/(season-series\.arsael\.workers\.dev|season-series\.pages\.dev)$/.test(
+  !/^https:\/\/(season-series\.arsael\.workers\.dev|season-series\.pages\.dev|retired\.invalid)$/.test(
     origin,
   )
 )
@@ -42,7 +43,9 @@ async function call(
     expected,
     `${method} ${path}: ${JSON.stringify(json)}`,
   );
-  const setCookie = response.headers.get("set-cookie");
+  const setCookie = response.headers
+    .getSetCookie()
+    .find((value) => value.startsWith("season_session="));
   if (setCookie && !anonymous) cookie = setCookie.split(";")[0];
   const result = {
     method,

@@ -1,0 +1,518 @@
+{
+  "at": "2026-12-07T08:48:45.235Z",
+  "source": "PostgreSQL pg_catalog, actual local season schema",
+  "tables": {
+    "aliases": [
+      {
+        "table_name": "aliases",
+        "name": "id",
+        "type": "integer",
+        "required": true,
+        "pk": true,
+        "fk": false
+      },
+      {
+        "table_name": "aliases",
+        "name": "show_id",
+        "type": "integer",
+        "required": true,
+        "pk": false,
+        "fk": true
+      },
+      {
+        "table_name": "aliases",
+        "name": "name",
+        "type": "text",
+        "required": true,
+        "pk": false,
+        "fk": false
+      }
+    ],
+    "audit_log": [
+      {
+        "table_name": "audit_log",
+        "name": "id",
+        "type": "bigint",
+        "required": true,
+        "pk": true,
+        "fk": false
+      },
+      {
+        "table_name": "audit_log",
+        "name": "actor_id",
+        "type": "uuid",
+        "required": false,
+        "pk": false,
+        "fk": false
+      },
+      {
+        "table_name": "audit_log",
+        "name": "entity",
+        "type": "text",
+        "required": true,
+        "pk": false,
+        "fk": false
+      },
+      {
+        "table_name": "audit_log",
+        "name": "action",
+        "type": "text",
+        "required": true,
+        "pk": false,
+        "fk": false
+      },
+      {
+        "table_name": "audit_log",
+        "name": "row_key",
+        "type": "text",
+        "required": true,
+        "pk": false,
+        "fk": false
+      },
+      {
+        "table_name": "audit_log",
+        "name": "created_at",
+        "type": "timestamp with time zone",
+        "required": true,
+        "pk": false,
+        "fk": false
+      }
+    ],
+    "episodes": [
+      {
+        "table_name": "episodes",
+        "name": "id",
+        "type": "integer",
+        "required": true,
+        "pk": true,
+        "fk": false
+      },
+      {
+        "table_name": "episodes",
+        "name": "season_id",
+        "type": "integer",
+        "required": true,
+        "pk": false,
+        "fk": true
+      },
+      {
+        "table_name": "episodes",
+        "name": "number",
+        "type": "integer",
+        "required": true,
+        "pk": false,
+        "fk": false
+      },
+      {
+        "table_name": "episodes",
+        "name": "name",
+        "type": "text",
+        "required": true,
+        "pk": false,
+        "fk": false
+      },
+      {
+        "table_name": "episodes",
+        "name": "airdate",
+        "type": "date",
+        "required": false,
+        "pk": false,
+        "fk": false
+      },
+      {
+        "table_name": "episodes",
+        "name": "runtime",
+        "type": "integer",
+        "required": true,
+        "pk": false,
+        "fk": false
+      }
+    ],
+    "genres": [
+      {
+        "table_name": "genres",
+        "name": "id",
+        "type": "integer",
+        "required": true,
+        "pk": true,
+        "fk": false
+      },
+      {
+        "table_name": "genres",
+        "name": "name",
+        "type": "text",
+        "required": true,
+        "pk": false,
+        "fk": false
+      }
+    ],
+    "library": [
+      {
+        "table_name": "library",
+        "name": "user_id",
+        "type": "uuid",
+        "required": true,
+        "pk": true,
+        "fk": true
+      },
+      {
+        "table_name": "library",
+        "name": "show_id",
+        "type": "integer",
+        "required": true,
+        "pk": true,
+        "fk": true
+      },
+      {
+        "table_name": "library",
+        "name": "status",
+        "type": "text",
+        "required": true,
+        "pk": false,
+        "fk": false
+      },
+      {
+        "table_name": "library",
+        "name": "progress",
+        "type": "integer",
+        "required": true,
+        "pk": false,
+        "fk": false
+      },
+      {
+        "table_name": "library",
+        "name": "note",
+        "type": "text",
+        "required": true,
+        "pk": false,
+        "fk": false
+      },
+      {
+        "table_name": "library",
+        "name": "updated_at",
+        "type": "timestamp with time zone",
+        "required": true,
+        "pk": false,
+        "fk": false
+      }
+    ],
+    "login_attempts": [
+      {
+        "table_name": "login_attempts",
+        "name": "key_hash",
+        "type": "text",
+        "required": true,
+        "pk": true,
+        "fk": false
+      },
+      {
+        "table_name": "login_attempts",
+        "name": "attempts",
+        "type": "integer",
+        "required": true,
+        "pk": false,
+        "fk": false
+      },
+      {
+        "table_name": "login_attempts",
+        "name": "started_at",
+        "type": "timestamp with time zone",
+        "required": true,
+        "pk": false,
+        "fk": false
+      }
+    ],
+    "reactions": [
+      {
+        "table_name": "reactions",
+        "name": "user_id",
+        "type": "uuid",
+        "required": true,
+        "pk": true,
+        "fk": true
+      },
+      {
+        "table_name": "reactions",
+        "name": "show_id",
+        "type": "integer",
+        "required": true,
+        "pk": true,
+        "fk": true
+      },
+      {
+        "table_name": "reactions",
+        "name": "value",
+        "type": "smallint",
+        "required": true,
+        "pk": false,
+        "fk": false
+      },
+      {
+        "table_name": "reactions",
+        "name": "updated_at",
+        "type": "timestamp with time zone",
+        "required": true,
+        "pk": false,
+        "fk": false
+      }
+    ],
+    "seasons": [
+      {
+        "table_name": "seasons",
+        "name": "id",
+        "type": "integer",
+        "required": true,
+        "pk": true,
+        "fk": false
+      },
+      {
+        "table_name": "seasons",
+        "name": "show_id",
+        "type": "integer",
+        "required": true,
+        "pk": false,
+        "fk": true
+      },
+      {
+        "table_name": "seasons",
+        "name": "number",
+        "type": "integer",
+        "required": true,
+        "pk": false,
+        "fk": false
+      }
+    ],
+    "sessions": [
+      {
+        "table_name": "sessions",
+        "name": "token_hash",
+        "type": "text",
+        "required": true,
+        "pk": true,
+        "fk": false
+      },
+      {
+        "table_name": "sessions",
+        "name": "user_id",
+        "type": "uuid",
+        "required": true,
+        "pk": false,
+        "fk": true
+      },
+      {
+        "table_name": "sessions",
+        "name": "expires_at",
+        "type": "timestamp with time zone",
+        "required": true,
+        "pk": false,
+        "fk": false
+      },
+      {
+        "table_name": "sessions",
+        "name": "created_at",
+        "type": "timestamp with time zone",
+        "required": true,
+        "pk": false,
+        "fk": false
+      }
+    ],
+    "show_genres": [
+      {
+        "table_name": "show_genres",
+        "name": "show_id",
+        "type": "integer",
+        "required": true,
+        "pk": true,
+        "fk": true
+      },
+      {
+        "table_name": "show_genres",
+        "name": "genre_id",
+        "type": "integer",
+        "required": true,
+        "pk": true,
+        "fk": true
+      }
+    ],
+    "shows": [
+      {
+        "table_name": "shows",
+        "name": "id",
+        "type": "integer",
+        "required": true,
+        "pk": true,
+        "fk": false
+      },
+      {
+        "table_name": "shows",
+        "name": "slug",
+        "type": "text",
+        "required": true,
+        "pk": false,
+        "fk": false
+      },
+      {
+        "table_name": "shows",
+        "name": "title",
+        "type": "text",
+        "required": true,
+        "pk": false,
+        "fk": false
+      },
+      {
+        "table_name": "shows",
+        "name": "original_title",
+        "type": "text",
+        "required": true,
+        "pk": false,
+        "fk": false
+      },
+      {
+        "table_name": "shows",
+        "name": "summary",
+        "type": "text",
+        "required": true,
+        "pk": false,
+        "fk": false
+      },
+      {
+        "table_name": "shows",
+        "name": "year",
+        "type": "integer",
+        "required": true,
+        "pk": false,
+        "fk": false
+      },
+      {
+        "table_name": "shows",
+        "name": "status",
+        "type": "text",
+        "required": true,
+        "pk": false,
+        "fk": false
+      },
+      {
+        "table_name": "shows",
+        "name": "country",
+        "type": "text",
+        "required": true,
+        "pk": false,
+        "fk": false
+      },
+      {
+        "table_name": "shows",
+        "name": "runtime",
+        "type": "integer",
+        "required": true,
+        "pk": false,
+        "fk": false
+      },
+      {
+        "table_name": "shows",
+        "name": "age_limit",
+        "type": "integer",
+        "required": true,
+        "pk": false,
+        "fk": false
+      },
+      {
+        "table_name": "shows",
+        "name": "rating",
+        "type": "numeric(3,1)",
+        "required": false,
+        "pk": false,
+        "fk": false
+      },
+      {
+        "table_name": "shows",
+        "name": "image_url",
+        "type": "text",
+        "required": true,
+        "pk": false,
+        "fk": false
+      },
+      {
+        "table_name": "shows",
+        "name": "source_url",
+        "type": "text",
+        "required": true,
+        "pk": false,
+        "fk": false
+      },
+      {
+        "table_name": "shows",
+        "name": "featured",
+        "type": "boolean",
+        "required": true,
+        "pk": false,
+        "fk": false
+      },
+      {
+        "table_name": "shows",
+        "name": "created_at",
+        "type": "timestamp with time zone",
+        "required": true,
+        "pk": false,
+        "fk": false
+      },
+      {
+        "table_name": "shows",
+        "name": "updated_at",
+        "type": "timestamp with time zone",
+        "required": true,
+        "pk": false,
+        "fk": false
+      }
+    ],
+    "users": [
+      {
+        "table_name": "users",
+        "name": "id",
+        "type": "uuid",
+        "required": true,
+        "pk": true,
+        "fk": false
+      },
+      {
+        "table_name": "users",
+        "name": "email",
+        "type": "text",
+        "required": true,
+        "pk": false,
+        "fk": false
+      },
+      {
+        "table_name": "users",
+        "name": "name",
+        "type": "text",
+        "required": true,
+        "pk": false,
+        "fk": false
+      },
+      {
+        "table_name": "users",
+        "name": "password_hash",
+        "type": "text",
+        "required": true,
+        "pk": false,
+        "fk": false
+      },
+      {
+        "table_name": "users",
+        "name": "role",
+        "type": "text",
+        "required": true,
+        "pk": false,
+        "fk": false
+      },
+      {
+        "table_name": "users",
+        "name": "created_at",
+        "type": "timestamp with time zone",
+        "required": true,
+        "pk": false,
+        "fk": false
+      }
+    ]
+  }
+}
