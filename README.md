@@ -3,7 +3,7 @@
 [![CI](https://github.com/arsael/season-series/actions/workflows/ci.yml/badge.svg)](https://github.com/arsael/season-series/actions/workflows/ci.yml)
 [![Maintainability](https://qlty.sh/gh/arsael/projects/season-series/maintainability.svg)](https://qlty.sh/gh/arsael/projects/season-series)
 
-SEASON помогает выбрать сериал и сохранить личную коллекцию: что посмотреть, что уже смотрите и на какой серии остановились. Поиск понимает русское и оригинальное название; каталог можно отфильтровать по жанру, году и рейтингу. В карточке доступны сезоны, прогресс, заметка и реакция, а редактор может изменять сведения о сериале. Проект развивает учебное API из [Test-Driven Development with Node, Postgres and Knex](https://mherman.org/blog/test-driven-development-with-node/), выбранное из [Project Based Learning → Node.js](https://github.com/practical-tutorials/project-based-learning#nodejs).
+SEASON помогает выбрать сериал и сохранить личную коллекцию: что посмотреть, что уже смотрите и на какой серии остановились. Поиск понимает русское и оригинальное название; каталог можно отфильтровать по жанру, году и рейтингу. В карточке доступны сезоны, прогресс, заметка и реакция, а редактор может изменять сведения о сериале. Проект развивает учебное API из [Test-Driven Development with Node, Postgres and Knex](https://mherman.org/blog/test-driven-development-with-node/), выбранное из [Project Based Learning → Node.js](https://github.com/practical-tutorials/project-based-learning#node).
 
 [Открыть сайт](https://season-series-arsael-ovvl.onreza.app/) · [Технический паспорт](docs/PASSPORT.md) · [Соответствие функций](docs/TRACEABILITY.md)
 

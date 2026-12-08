@@ -1,6 +1,6 @@
 # Выбранный проект и границы разработки
 
-Основа проекта — [Node.js → Test-Driven Development with Node, Postgres and Knex](https://github.com/practical-tutorials/project-based-learning#nodejs), [сам учебник](https://mherman.org/blog/test-driven-development-with-node/). В учебнике разрабатывается серверное API сериалов на Node, PostgreSQL и Knex. SEASON развивает предметную область и API исходного учебника.
+Основа проекта — [Node.js → Test-Driven Development with Node, Postgres and Knex](https://github.com/practical-tutorials/project-based-learning#node), [сам учебник](https://mherman.org/blog/test-driven-development-with-node/). В учебнике разрабатывается серверное API сериалов на Node, PostgreSQL и Knex. SEASON развивает предметную область и API исходного учебника.
 
 SEASON сохраняет предметную область и основу стека, но реализация расширена и адаптирована к актуальным версиям инструментов. Исходный проект не содержал современного React-интерфейса, пользовательских коллекций, прогресса эпизодов и применённой здесь модели изоляции данных. Исходники SEASON опубликованы отдельно под лицензией MIT.
 

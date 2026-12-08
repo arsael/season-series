@@ -3,7 +3,7 @@
 | Параметр               | Значение                                                                                                            |
 | ---------------------- | ------------------------------------------------------------------------------------------------------------------- |
 | Проект                 | SEASON — каталог сериалов и личная коллекция                                                                        |
-| Каталог                | [Project Based Learning, Node.js](https://github.com/practical-tutorials/project-based-learning#nodejs)             |
+| Каталог                | [Project Based Learning, Node.js](https://github.com/practical-tutorials/project-based-learning#node)             |
 | Выбранный учебник      | [Test-Driven Development with Node, Postgres and Knex](https://mherman.org/blog/test-driven-development-with-node/) |
 | Исходники              | https://github.com/arsael/season-series                                                                             |
 | Публикация             | https://season-series-arsael-ovvl.onreza.app/                                                              |
