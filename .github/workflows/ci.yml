@@ -28,3 +28,20 @@ jobs:
       - run: npm ci
       - run: npm run lint
       - run: npm run test:coverage
+  quality:
+    runs-on: ubuntu-latest
+    env:
+      QLTY_TELEMETRY: off
+    steps:
+      - uses: actions/checkout@v4
+      - uses: qltysh/qlty-action/install@v2.7.0
+      - name: Check complexity and duplication
+        run: |
+          qlty smells --all --no-upgrade-check --sarif > /tmp/season-smells.json
+          node --input-type=module - <<'JS'
+          import fs from 'node:fs';
+          const report = JSON.parse(fs.readFileSync('/tmp/season-smells.json', 'utf8'));
+          const findings = report.runs.flatMap(run => run.results || []);
+          console.log(`Qlty: ${findings.length} code smells`);
+          if (findings.length) process.exit(1);
+          JS
