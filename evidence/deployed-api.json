@@ -1,9 +1,9 @@
 {
-  "at": "2026-12-07T07:51:21.493Z",
-  "origin": "https://season-series.arsael.workers.dev",
+  "at": "2026-12-07T09:08:06.612Z",
+  "origin": "https://retired.invalid",
   "checks": 18,
   "passed": true,
-  "durationSeconds": 23.746,
+  "durationSeconds": 24.894,
   "records": [
     {
       "method": "GET",
@@ -133,7 +133,7 @@
             "source_url": "https://www.tvmaze.com/shows/44933/severance",
             "featured": true,
             "created_at": "2026-12-07T07:33:03.306Z",
-            "updated_at": "2026-12-07T07:33:03.306Z",
+            "updated_at": "2026-12-07T07:51:17.789Z",
             "genres": [
               "Детектив",
               "Драма",
@@ -170,7 +170,7 @@
         "source_url": "https://www.tvmaze.com/shows/44933/severance",
         "featured": true,
         "created_at": "2026-12-07T07:33:03.306Z",
-        "updated_at": "2026-12-07T07:33:03.306Z",
+        "updated_at": "2026-12-07T07:51:17.789Z",
         "genres": [
           "Детектив",
           "Драма",
@@ -369,7 +369,7 @@
         "status": "watching",
         "progress": 3,
         "note": "Демо: остановился на третьей серии.",
-        "updated_at": "2026-12-07T07:51:04.815Z"
+        "updated_at": "2026-12-07T09:07:49.138Z"
       }
     },
     {
@@ -401,7 +401,7 @@
         "source_url": "https://www.tvmaze.com/shows/44933/severance",
         "featured": true,
         "created_at": "2026-12-07T07:33:03.306Z",
-        "updated_at": "2026-12-07T07:33:03.306Z",
+        "updated_at": "2026-12-07T07:51:17.789Z",
         "genres": [
           "Детектив",
           "Драма",
@@ -415,7 +415,7 @@
           "status": "watching",
           "progress": 3,
           "note": "Демо: остановился на третьей серии.",
-          "updated_at": "2026-12-07T07:51:04.815985+00:00"
+          "updated_at": "2026-12-07T09:07:49.138351+00:00"
         },
         "reaction": 1,
         "seasons": [
@@ -606,7 +606,7 @@
             "source_url": "https://www.tvmaze.com/shows/44933/severance",
             "featured": true,
             "created_at": "2026-12-07T07:33:03.306Z",
-            "updated_at": "2026-12-07T07:33:03.306Z",
+            "updated_at": "2026-12-07T07:51:17.789Z",
             "genres": [
               "Детектив",
               "Драма",
@@ -620,7 +620,7 @@
               "status": "watching",
               "progress": 3,
               "note": "Демо: остановился на третьей серии.",
-              "updated_at": "2026-12-07T07:51:04.815985+00:00"
+              "updated_at": "2026-12-07T09:07:49.138351+00:00"
             },
             "reaction": 1
           }
@@ -650,7 +650,7 @@
         "source_url": "https://www.tvmaze.com/shows/44933/severance",
         "featured": true,
         "created_at": "2026-12-07T07:33:03.306Z",
-        "updated_at": "2026-12-07T07:33:03.306Z",
+        "updated_at": "2026-12-07T07:51:17.789Z",
         "genres": [
           "Детектив",
           "Драма",
@@ -833,7 +833,7 @@
       "data": {
         "code": "forbidden",
         "message": "Этот раздел доступен редактору каталога",
-        "requestId": "e9f61348-c7df-43d2-b0b6-7db251bbfa0d"
+        "requestId": "d4abf95a-5250-4517-b180-869327e460a7"
       }
     },
     {
@@ -843,7 +843,7 @@
       "data": {
         "code": "constraint_violation",
         "message": "Значение нарушает ограничения данных. Проверьте число эпизодов и остальные поля",
-        "requestId": "747f239a-2560-4883-b736-8dd560c97de7"
+        "requestId": "3c6fb87a-327a-4029-a7d2-f85a1a563fc6"
       }
     },
     {
@@ -866,7 +866,7 @@
         "source_url": "https://www.tvmaze.com/shows/44933/severance",
         "featured": true,
         "created_at": "2026-12-07T07:33:03.306Z",
-        "updated_at": "2026-12-07T07:33:03.306Z",
+        "updated_at": "2026-12-07T07:51:17.789Z",
         "genres": [
           "Детектив",
           "Драма",
@@ -880,7 +880,7 @@
           "status": "watching",
           "progress": 3,
           "note": "Демо: остановился на третьей серии.",
-          "updated_at": "2026-12-07T07:51:04.815985+00:00"
+          "updated_at": "2026-12-07T09:07:49.138351+00:00"
         },
         "reaction": 1,
         "seasons": [
@@ -1097,8 +1097,9 @@
       "data": {
         "code": "unauthorized",
         "message": "Войдите, чтобы сохранить изменения",
-        "requestId": "66a7cd23-679c-425f-b1ac-1ba1cd55d422"
+        "requestId": "c6fc2ad3-00ab-4404-9f3e-2227f0eafeea"
       }
     }
-  ]
+  ],
+  "archivedAddressRedacted": true
 }

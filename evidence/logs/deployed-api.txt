@@ -1,6 +1,6 @@
 {
-  "started_at": "2026-12-07T07:50:57.721Z",
-  "finished_at": "2026-12-07T07:51:21.499Z",
+  "started_at": "2026-12-07T09:07:41.695Z",
+  "finished_at": "2026-12-07T09:08:06.626Z",
   "command": [
     "node",
     "scripts/collect-evidence.mjs"
@@ -9,7 +9,7 @@
 }
 
 SEASON · реальная проверка опубликованного API
-https://season-series.arsael.workers.dev
+https://retired.invalid
 $ GET /api/health
 HTTP 200  {"status":"ok","service":"season","database":"PostgreSQL","runtimeRole":"season_runtime","version":"PostgreSQL 17.12"}
 $ GET /api/meta
@@ -21,7 +21,7 @@ HTTP 200  {"id":44933,"slug":"severance","title":"Разделение","origina
 $ POST /api/auth/login
 HTTP 200  {"user":{"id":"60eaa7b3-b2fc-41c6-9079-a91e8a5e90b2","email":"viewer@season.example","name":"Алекс","role":"viewer"}}
 $ PUT /api/me/library/44933
-HTTP 200  {"user_id":"60eaa7b3-b2fc-41c6-9079-a91e8a5e90b2","show_id":44933,"status":"watching","progress":3,"note":"Демо: остановился на третьей серии.","updated_at":"2026-12-07T07:51:04.815Z"}
+HTTP 200  {"user_id":"60eaa7b3-b2fc-41c6-9079-a91e8a5e90b2","show_id":44933,"status":"watching","progress":3,"note":"Демо: остановился на третьей серии.","updated_at":"2026-12-07T09:07:49.138Z"}
 $ PUT /api/me/reactions/44933
 HTTP 200  {"show_id":44933,"value":1}
 $ GET /api/shows/severance
@@ -31,9 +31,9 @@ HTTP 200  {"items":[{"id":44933,"slug":"severance","title":"Разделение
 $ GET /api/shows/severance
 HTTP 200  {"id":44933,"slug":"severance","title":"Разделение","original_title":"Severance","summary":"Офисный сотрудник соглашается разделить воспоминания о работе и личной жизни. Странные события заставляют его искать ответ на вопрос: кем он становится по ту сторону лифта?","year":2022,"status":"running","country":"International","runtime":49,"age_limit":18,"rating":"7.7","image_url":"https://static.tvmaze.com/uploads/images/original_untouched/548/1371406.jpg","source_url":"https://www.tvmaze.com/shows/44933/severance","featured":true,"created_at":"2026-12-07T07:33:03.306Z","updated_at":"2026-12-07T07:
 $ GET /api/editor/shows
-HTTP 403  {"code":"forbidden","message":"Этот раздел доступен редактору каталога","requestId":"e9f61348-c7df-43d2-b0b6-7db251bbfa0d"}
+HTTP 403  {"code":"forbidden","message":"Этот раздел доступен редактору каталога","requestId":"d4abf95a-5250-4517-b180-869327e460a7"}
 $ PUT /api/me/library/44933
-HTTP 422  {"code":"constraint_violation","message":"Значение нарушает ограничения данных. Проверьте число эпизодов и остальные поля","requestId":"747f239a-2560-4883-b736-8dd560c97de7"}
+HTTP 422  {"code":"constraint_violation","message":"Значение нарушает ограничения данных. Проверьте число эпизодов и остальные поля","requestId":"3c6fb87a-327a-4029-a7d2-f85a1a563fc6"}
 $ GET /api/shows/severance
 HTTP 200  {"id":44933,"slug":"severance","title":"Разделение","original_title":"Severance","summary":"Офисный сотрудник соглашается разделить воспоминания о работе и личной жизни. Странные события заставляют его искать ответ на вопрос: кем он становится по ту сторону лифта?","year":2022,"status":"running","country":"International","runtime":49,"age_limit":18,"rating":"7.7","image_url":"https://static.tvmaze.com/uploads/images/original_untouched/548/1371406.jpg","source_url":"https://www.tvmaze.com/shows/44933/severance","featured":true,"created_at":"2026-12-07T07:33:03.306Z","updated_at":"2026-12-07T07:
 $ POST /api/auth/logout
@@ -45,6 +45,6 @@ HTTP 200  {"id":44933,"slug":"severance","title":"Разделение","summary
 $ POST /api/auth/logout
 HTTP 200  {"signedOut":true}
 $ GET /api/me/stats
-HTTP 401  {"code":"unauthorized","message":"Войдите, чтобы сохранить изменения","requestId":"66a7cd23-679c-425f-b1ac-1ba1cd55d422"}
+HTTP 401  {"code":"unauthorized","message":"Войдите, чтобы сохранить изменения","requestId":"c6fc2ad3-00ab-4404-9f3e-2227f0eafeea"}
 Проверено: поиск → вход → сохранение → чтение → изоляция → права → rollback.
-{"passed":true,"checks":18,"durationSeconds":23.746}
+{"passed":true,"checks":18,"durationSeconds":24.894}

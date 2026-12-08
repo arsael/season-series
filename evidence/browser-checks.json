@@ -1,0 +1,23 @@
+{
+  "checked_at": "2026-12-07T09:14:58.506407+00:00",
+  "origin": "https://retired.invalid",
+  "browser": "Browser UI, independent session; no provider sign-in required",
+  "checks": {
+    "public_catalog_18_shows": true,
+    "all_19_same_origin_images_loaded": true,
+    "search_original_title_one_result": true,
+    "demo_viewer_login": true,
+    "progress_4_and_note_persisted_after_reload": true,
+    "editor_login_and_role_navigation": true,
+    "editor_description_persisted_after_reload_and_restored": true,
+    "logout": true,
+    "mobile_390px_document_width_390px": true
+  },
+  "screenshots": [
+    "08-public-catalog.jpg",
+    "09-public-detail.jpg",
+    "10-public-mobile.jpg",
+    "11-public-editor.jpg"
+  ],
+  "archivedAddressRedacted": true
+}
