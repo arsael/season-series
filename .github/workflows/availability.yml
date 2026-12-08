@@ -1,0 +1,91 @@
+name: Availability
+
+on:
+  schedule:
+    # 00:17, 08:17 and 16:17 Moscow time. Avoid the busy start of each hour.
+    - cron: "17 5,13,21 * * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [.github/workflows/availability.yml]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: production-availability
+  cancel-in-progress: false
+
+jobs:
+  availability:
+    name: Site and database
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "24"
+      - name: Check production site, database and catalogue
+        run: |
+          node --input-type=module <<'JS'
+          import assert from 'node:assert/strict';
+          import { appendFileSync } from 'node:fs';
+          import { setTimeout as sleep } from 'node:timers/promises';
+
+          const base = 'https://season-series-arsael-ovvl.onreza.app';
+          async function request(path, json = true) {
+            const response = await fetch(new URL(path, base), {
+              signal: AbortSignal.timeout(30_000),
+              redirect: 'error',
+              headers: { 'Cache-Control': 'no-cache' },
+            });
+            assert.equal(response.status, 200, `${path}: HTTP ${response.status}`);
+            if (!json) return response.text();
+            assert.match(response.headers.get('content-type') || '', /application\/json/);
+            const body = await response.json();
+            assert.ok(body.data, `${path}: missing data`);
+            return body.data;
+          }
+
+          async function check() {
+            assert.match(await request('/', false), /<title>SEASON/);
+            const health = await request('/api/health');
+            assert.equal(health.status, 'ok');
+            assert.equal(health.database, 'PostgreSQL');
+            assert.equal(health.runtimeRole, 'season_runtime');
+            const catalogue = await request('/api/catalog?limit=1');
+            assert.ok(catalogue.total > 0, 'Catalogue is empty');
+            assert.ok(Array.isArray(catalogue.items), 'Missing catalogue items');
+            assert.equal(catalogue.items.length, 1);
+            const show = catalogue.items[0];
+            assert.ok(show.slug && show.title, 'Invalid catalogue entry');
+            const detail = await request(`/api/shows/${encodeURIComponent(show.slug)}`);
+            assert.equal(detail.id, show.id);
+            assert.ok(detail.seasons?.some(season => season.episodes?.length > 0),
+              'No episodes returned from database');
+            return catalogue.total;
+          }
+
+          let failure;
+          for (let attempt = 1; attempt <= 3; attempt++) {
+            try {
+              const total = await check();
+              const result = `PASS: site, PostgreSQL, catalogue (${total} shows) and episodes`;
+              console.log(`${new Date().toISOString()} ${result}`);
+              if (process.env.GITHUB_STEP_SUMMARY) {
+                appendFileSync(process.env.GITHUB_STEP_SUMMARY,
+                  `## Production availability\n\n${result}\n\nChecked: ${base}\n`);
+              }
+              failure = undefined;
+              break;
+            } catch (error) {
+              failure = error;
+              console.error(`Attempt ${attempt}/3: ${error.message}`);
+              if (attempt < 3) await sleep(attempt * 15_000);
+            }
+          }
+          if (failure) {
+            console.error('::error::Production site or database availability check failed');
+            process.exitCode = 1;
+          }
+          JS
