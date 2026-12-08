@@ -1,6 +1,7 @@
 # SEASON
 
 [![CI](https://github.com/arsael/season-series/actions/workflows/ci.yml/badge.svg)](https://github.com/arsael/season-series/actions/workflows/ci.yml)
+[![Maintainability](https://qlty.sh/gh/arsael/projects/season-series/maintainability.svg)](https://qlty.sh/gh/arsael/projects/season-series)
 
 SEASON помогает выбрать сериал и сохранить личную коллекцию: что посмотреть, что уже смотрите и на какой серии остановились. Поиск понимает русское и оригинальное название; каталог можно отфильтровать по жанру, году и рейтингу. В карточке доступны сезоны, прогресс, заметка и реакция, а редактор может изменять сведения о сериале. Проект развивает учебное API из [Test-Driven Development with Node, Postgres and Knex](https://mherman.org/blog/test-driven-development-with-node/), выбранное из [Project Based Learning → Node.js](https://github.com/practical-tutorials/project-based-learning#nodejs).
 
@@ -55,7 +56,7 @@ npm run db:backup
 
 ## Качество
 
-ESLint, интеграционные тесты и измеренное покрытие проверяются в CI. Результаты и область проверок описаны в документации проекта.
+**Qlty Cloud: Maintainability A**, 12 замечаний, technical debt ratio 2,05%, duplication 0,0%. [Результат анализа](https://qlty.sh/gh/arsael/projects/season-series). Это внешний рейтинг сопровождаемости; результаты ESLint, интеграционных тестов и измеренного покрытия проверяются отдельно в CI.
 
 Код распространяется под MIT. Источник метаданных и постеров — [TVmaze](https://www.tvmaze.com/api); данные TVmaze — CC BY-SA 4.0, изображения сохраняют права владельцев. Источники и условия перечислены в [THIRD_PARTY.md](THIRD_PARTY.md).
 
