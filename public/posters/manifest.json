@@ -1,0 +1,140 @@
+{
+  "retrieved_at": "2026-12-07T08:37:15.502Z",
+  "source": "https://www.tvmaze.com/api",
+  "license": "TVmaze data: CC BY-SA 4.0; images retain the rights of their respective owners. Cache permitted by TVmaze API documentation.",
+  "entries": [
+    {
+      "name": "44933.jpg",
+      "url": "https://static.tvmaze.com/uploads/images/medium_portrait/548/1371406.jpg",
+      "show": "https://www.tvmaze.com/shows/44933/severance",
+      "bytes": 15101,
+      "sha256": "e75d546bd866e50aea2abd4d8d27aa109c7231a40001143a7e4df5255fbea17a"
+    },
+    {
+      "name": "44933-hero.jpg",
+      "url": "https://static.tvmaze.com/uploads/images/original_untouched/548/1371406.jpg",
+      "show": "https://www.tvmaze.com/shows/44933/severance",
+      "bytes": 1348618,
+      "sha256": "91edbf1b64c23aacd25c751cd577eaa1897e09a9b0f563f4618bf4bf1c49de35"
+    },
+    {
+      "name": "17861.jpg",
+      "url": "https://static.tvmaze.com/uploads/images/medium_portrait/504/1262352.jpg",
+      "show": "https://www.tvmaze.com/shows/17861/dark",
+      "bytes": 21244,
+      "sha256": "07e88111701c9edd27c6a4e45e7277b1a593b2f2be5a8069457cebacb33f2330"
+    },
+    {
+      "name": "23470.jpg",
+      "url": "https://static.tvmaze.com/uploads/images/medium_portrait/453/1134275.jpg",
+      "show": "https://www.tvmaze.com/shows/23470/succession",
+      "bytes": 18389,
+      "sha256": "8013e9722ffe27afd08b20677d79bed588bf22610151e1601cf9ee2700f1b382"
+    },
+    {
+      "name": "54198.jpg",
+      "url": "https://static.tvmaze.com/uploads/images/medium_portrait/629/1574642.jpg",
+      "show": "https://www.tvmaze.com/shows/54198/the-bear",
+      "bytes": 18245,
+      "sha256": "81dcf9be69c928232bcf4feb6bdf609e944bf2a96d5b3d71523f559e658c0543"
+    },
+    {
+      "name": "55138.jpg",
+      "url": "https://static.tvmaze.com/uploads/images/medium_portrait/536/1340287.jpg",
+      "show": "https://www.tvmaze.com/shows/55138/arcane-league-of-legends",
+      "bytes": 13761,
+      "sha256": "0a5bd20f669cc7ca2285e4ed3e3b8b24f64aaf5391f2c1ba1f292cd79e0d3881"
+    },
+    {
+      "name": "52341.jpg",
+      "url": "https://static.tvmaze.com/uploads/images/medium_portrait/564/1411766.jpg",
+      "show": "https://www.tvmaze.com/shows/52341/andor",
+      "bytes": 18391,
+      "sha256": "89cf345bf0d5a0d57657cb61d3f6ecac442330573c35d66e31cdefdba310ba2f"
+    },
+    {
+      "name": "46562.jpg",
+      "url": "https://static.tvmaze.com/uploads/images/medium_portrait/563/1409008.jpg",
+      "show": "https://www.tvmaze.com/shows/46562/the-last-of-us",
+      "bytes": 16750,
+      "sha256": "235f77982d17354d71e54db76cd9bb7e63db80338db93492e1577f0dea542853"
+    },
+    {
+      "name": "30770.jpg",
+      "url": "https://static.tvmaze.com/uploads/images/medium_portrait/193/482599.jpg",
+      "show": "https://www.tvmaze.com/shows/30770/chernobyl",
+      "bytes": 8837,
+      "sha256": "31dde2f4e8a907b7185f4ff35334412f950bf7fa55e16ce78c6a785f06836d3c"
+    },
+    {
+      "name": "1825.jpg",
+      "url": "https://static.tvmaze.com/uploads/images/medium_portrait/445/1114081.jpg",
+      "show": "https://www.tvmaze.com/shows/1825/the-expanse",
+      "bytes": 22747,
+      "sha256": "ede5eb2f0868db1e152ac7ccac72a884da8e72353cc099542e5c658e411f6637"
+    },
+    {
+      "name": "5.jpg",
+      "url": "https://static.tvmaze.com/uploads/images/medium_portrait/490/1226764.jpg",
+      "show": "https://www.tvmaze.com/shows/5/true-detective",
+      "bytes": 18083,
+      "sha256": "51002968d124bff0d15f5466a4cfc4dbc0e0c0b9f9e413f3f7ef464d003797be"
+    },
+    {
+      "name": "45039.jpg",
+      "url": "https://static.tvmaze.com/uploads/images/medium_portrait/641/1604425.jpg",
+      "show": "https://www.tvmaze.com/shows/45039/slow-horses",
+      "bytes": 16629,
+      "sha256": "19966a26301b88a2e3a03f5786deb7c93bff94bb5c8ae4e9aa34ba5138dc0ea8"
+    },
+    {
+      "name": "51394.jpg",
+      "url": "https://static.tvmaze.com/uploads/images/medium_portrait/557/1393876.jpg",
+      "show": "https://www.tvmaze.com/shows/51394/the-white-lotus",
+      "bytes": 21700,
+      "sha256": "8e51c0d2e9673eb17760d74daf9c463a5d5cd7f44193750127dbfa0686957fb6"
+    },
+    {
+      "name": "2993.jpg",
+      "url": "https://static.tvmaze.com/uploads/images/medium_portrait/595/1489169.jpg",
+      "show": "https://www.tvmaze.com/shows/2993/stranger-things",
+      "bytes": 36926,
+      "sha256": "31e5a5ee0f20d7e4baf02bddd19b8bf71c381b35e5b16d3b3c8b131e93e67464"
+    },
+    {
+      "name": "37336.jpg",
+      "url": "https://static.tvmaze.com/uploads/images/medium_portrait/506/1265637.jpg",
+      "show": "https://www.tvmaze.com/shows/37336/shogun",
+      "bytes": 13992,
+      "sha256": "274ca35dc94e111062023dae1beccea633087d59859db73d3951b1def2ec149b"
+    },
+    {
+      "name": "49041.jpg",
+      "url": "https://static.tvmaze.com/uploads/images/medium_portrait/599/1499142.jpg",
+      "show": "https://www.tvmaze.com/shows/49041/fallout",
+      "bytes": 22765,
+      "sha256": "77c5f3b27f2e45ae0fb0c00480c6f5463dbdcee39d976660f339f74318044367"
+    },
+    {
+      "name": "38052.jpg",
+      "url": "https://static.tvmaze.com/uploads/images/medium_portrait/631/1577677.jpg",
+      "show": "https://www.tvmaze.com/shows/38052/silo",
+      "bytes": 14080,
+      "sha256": "22773882b251949eba36e7d4afe21e9edd80a1995e14bf00092f1b9d7c223708"
+    },
+    {
+      "name": "44458.jpg",
+      "url": "https://static.tvmaze.com/uploads/images/medium_portrait/634/1585930.jpg",
+      "show": "https://www.tvmaze.com/shows/44458/ted-lasso",
+      "bytes": 26127,
+      "sha256": "f34d5365afc3a693d43fb27269a0451ab57e76ef1d3182b985602e2f2c693fbe"
+    },
+    {
+      "name": "305.jpg",
+      "url": "https://static.tvmaze.com/uploads/images/medium_portrait/564/1411764.jpg",
+      "show": "https://www.tvmaze.com/shows/305/black-mirror",
+      "bytes": 27792,
+      "sha256": "b0e2e856125f9fba3f2d238e2f627b91a22e34b2dc400314bb82c98af514b8d7"
+    }
+  ]
+}

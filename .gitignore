@@ -1,4 +1,5 @@
 node_modules/
+hosting/season-gateway/
 dist/
 .env
 .env.*
